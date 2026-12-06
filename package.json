@@ -1,0 +1,12 @@
+{
+  "name": "sonaneo-blog-content",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Contenido del blog de Sonaneo: posts JSON con nodos i18n {es, en, pt, fr}",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "build-index": "node scripts/build-index.mjs",
+    "verificar": "node scripts/verificar.mjs"
+  }
+}
