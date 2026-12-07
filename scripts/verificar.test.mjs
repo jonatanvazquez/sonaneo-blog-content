@@ -102,3 +102,12 @@ test("carpeta: índice al día, slugs y tamaño", () => {
   writeFileSync(join(raiz, "posts", "grande.json"), " ".repeat(512 * 1024 + 1));
   assert.match(verificar(raiz).errores.join(), /grande.json: pasa de/);
 });
+
+test("un texto largo sin @ se revisa rápido (seg-20261207-192)", () => {
+  const p = base(); p.blocks = Array.from({ length: 10 }, () => ({ type: "paragraph", text: { es: "a".repeat(6000) } }));
+  const t0 = Date.now(); erroresPost(p, p.slug);
+  assert.ok(Date.now() - t0 < 1000, `tardó ${Date.now() - t0} ms`);
+  const largo = "a".repeat(40000); const t1 = Date.now();
+  assert.equal(/[A-Za-z0-9._%+-]{1,64}@[A-Za-z0-9.-]{1,253}\.[A-Za-z]{2,}/.test(largo), false);
+  assert.ok(Date.now() - t1 < 200, `tardó ${Date.now() - t1} ms`);
+});

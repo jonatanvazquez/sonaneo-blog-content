@@ -29,7 +29,8 @@ const CONTROL_RE = /[\u0000-\u0008\u000b\u000c\u000e-\u001f\u007f]/;
 
 // ─── Reglas de la guía (~/shared-out/sonaneo/blog-guia-editorial.md) ─────────
 export const AUTOR = "Equipo de Sonaneo";
-const CORREO_RE = /[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}/;
+// Acotada (seg-20261207-192, nit): sin límites es cuadrática con textos largos sin @.
+const CORREO_RE = /[A-Za-z0-9._%+-]{1,64}@[A-Za-z0-9.-]{1,253}\.[A-Za-z]{2,}/;
 // 8 o más dígitos seguidos o separados por espacio, guion, punto o paréntesis (un teléfono); un año o un precio no llegan.
 const TELEFONO_RE = /(?:\+\s?)?\d(?:[\s().-]{0,2}\d){7,}/;
 // Fechas ISO y cifras con separador de miles («10.000.000», «1,500,000») no son teléfonos.
