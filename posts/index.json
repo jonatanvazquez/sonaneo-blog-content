@@ -1,4 +1,19 @@
 {
-  "generatedAt": "2026-12-06T19:49:05.295Z",
-  "posts": []
+  "generatedAt": "2026-12-08T12:31:40.426Z",
+  "posts": [
+    {
+      "slug": "llamadas-fuera-de-horario",
+      "category": "guias",
+      "title": {
+        "es": "Cómo no perder pedidos y clientes por las llamadas fuera de horario",
+        "en": "How not to lose orders and customers to after-hours calls"
+      },
+      "excerpt": {
+        "es": "Por qué se pierden las llamadas cuando el negocio está cerrado, qué puedes hacer hoy sin cambiar nada y cómo ayuda un agente de voz con IA.",
+        "en": "Why calls get lost when the business is closed, what you can do today without changing anything, and how an AI voice agent helps."
+      },
+      "publishedAt": "2026-12-08",
+      "readingMinutes": 4
+    }
+  ]
 }

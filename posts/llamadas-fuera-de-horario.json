@@ -1,0 +1,210 @@
+{
+  "slug": "llamadas-fuera-de-horario",
+  "category": "guias",
+  "title": {
+    "es": "Cómo no perder pedidos y clientes por las llamadas fuera de horario",
+    "en": "How not to lose orders and customers to after-hours calls"
+  },
+  "excerpt": {
+    "es": "Por qué se pierden las llamadas cuando el negocio está cerrado, qué puedes hacer hoy sin cambiar nada y cómo ayuda un agente de voz con IA.",
+    "en": "Why calls get lost when the business is closed, what you can do today without changing anything, and how an AI voice agent helps."
+  },
+  "publishedAt": "2026-12-08",
+  "readingMinutes": 4,
+  "author": {
+    "name": "Equipo de Sonaneo"
+  },
+  "keywords": {
+    "es": [
+      "llamadas fuera de horario",
+      "llamadas perdidas",
+      "agente de voz",
+      "atención telefónica"
+    ],
+    "en": [
+      "after-hours calls",
+      "missed calls",
+      "voice agent",
+      "phone answering"
+    ]
+  },
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Muchos negocios pierden clientes sin enterarse. Alguien llama a las 9 de la noche para pedir un servicio, nadie contesta y marca al siguiente número de la búsqueda. Al día siguiente no queda rastro de esa llamada, ni de lo que esa persona quería.",
+        "en": "Many businesses lose customers without noticing. Someone calls at 9 p.m. to ask for a service, nobody answers, and they dial the next number in the search results. The next day there is no trace of that call, or of what that person wanted."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "En este artículo repasamos por qué pasa, qué se puede hacer con lo que ya tienes y cómo ayuda un agente de voz con inteligencia artificial cuando el negocio está cerrado.",
+        "en": "In this article we look at why it happens, what you can do with what you already have, and how an AI voice agent helps when the business is closed."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "por-que-se-pierden",
+      "text": {
+        "es": "Por qué se pierden esas llamadas",
+        "en": "Why those calls get lost"
+      }
+    },
+    {
+      "type": "list",
+      "style": "bullet",
+      "items": {
+        "es": [
+          "El horario de quien llama no es el tuyo: mucha gente busca servicios al salir del trabajo, de noche o en fin de semana.",
+          "Un buzón de voz genérico no convence: pocas personas dejan mensaje, y menos si no saben si alguien lo va a escuchar.",
+          "Las preguntas suelen ser sencillas (¿abren mañana?, ¿llegan a mi zona?, ¿cuánto tarda?), pero sin respuesta la persona busca otra opción.",
+          "Al día siguiente el equipo empieza con lo urgente y nadie revisa las llamadas perdidas."
+        ],
+        "en": [
+          "The caller's schedule is not yours: many people look for services after work, at night or on weekends.",
+          "A generic voicemail is not convincing: few people leave a message, and even fewer if they don't know whether anyone will listen.",
+          "The questions are usually simple (are you open tomorrow?, do you cover my area?, how long does it take?), but without an answer the person looks elsewhere.",
+          "The next day the team starts with what is urgent and nobody reviews the missed calls."
+        ]
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "que-hacer-hoy",
+      "text": {
+        "es": "Lo que puedes hacer hoy, sin cambiar nada",
+        "en": "What you can do today, without changing anything"
+      }
+    },
+    {
+      "type": "list",
+      "style": "number",
+      "items": {
+        "es": [
+          "Revisa cuántas llamadas recibes fuera de horario: tu operador o tu conmutador suele guardar el registro de llamadas perdidas.",
+          "Graba un mensaje de buzón que diga tu horario y cuándo devuelves las llamadas, en lugar del mensaje genérico.",
+          "Publica tu horario y tus zonas de servicio donde la gente te busca: tu web y tu ficha en los mapas.",
+          "Decide quién devuelve las llamadas perdidas cada mañana, y a qué hora."
+        ],
+        "en": [
+          "Check how many calls you get after hours: your carrier or phone system usually keeps a log of missed calls.",
+          "Record a voicemail greeting that states your hours and when you return calls, instead of the generic one.",
+          "Publish your hours and service areas where people look for you: your website and your maps listing.",
+          "Decide who returns missed calls each morning, and at what time."
+        ]
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "con-un-agente-de-voz",
+      "text": {
+        "es": "Qué cambia con un agente de voz",
+        "en": "What changes with a voice agent"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Un agente de voz contesta tus llamadas cuando tu equipo no puede, también de noche y en fin de semana. En Sonaneo es un asistente de inteligencia artificial y nunca lo oculta: si le preguntan, dice la verdad y, donde la ley lo pide, avisa al empezar de que es IA y de que la llamada se transcribe.",
+        "en": "A voice agent answers your calls when your team can't, including nights and weekends. At Sonaneo it is an artificial intelligence assistant and never hides it: if asked, it tells the truth and, where the law requires it, says at the start that it is AI and that the call is transcribed."
+      }
+    },
+    {
+      "type": "list",
+      "style": "bullet",
+      "items": {
+        "es": [
+          "Contesta con lo que tú le configuras: tu horario, tus servicios, tus zonas y las preguntas frecuentes de tu negocio.",
+          "Si no sabe algo, no lo inventa: lo dice con sencillez y ofrece pasar la pregunta a tu equipo, y te llega por correo para que le des seguimiento.",
+          "Cada llamada queda en tu panel con su resumen, para que al día siguiente sepas quién llamó y qué necesitaba."
+        ],
+        "en": [
+          "It answers with what you set up: your hours, your services, your service areas and the frequent questions of your business.",
+          "If it doesn't know something, it doesn't make it up: it says so plainly and offers to pass the question to your team, and it reaches you by email so you can follow up.",
+          "Every call is in your dashboard with its summary, so the next day you know who called and what they needed."
+        ]
+      }
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "text": {
+        "es": "Empieza por lo más preguntado. Si tu agente responde bien el horario, las zonas y cómo pedir el servicio, ya resuelve buena parte de las llamadas fuera de horario.",
+        "en": "Start with the most frequent questions. If your agent answers hours, service areas and how to request the service well, it already handles a good share of after-hours calls."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "ejemplo",
+      "text": {
+        "es": "Un ejemplo",
+        "en": "An example"
+      }
+    },
+    {
+      "type": "quote",
+      "text": {
+        "es": "Quien llama: «Hola, ¿mañana abren temprano? Necesito llevar el coche antes de las 8.» Agente: «Hola, soy el asistente de IA del taller. Mañana abrimos a las 8:00. Si quiere, paso su pregunta al equipo para que le confirmen si pueden recibirlo un poco antes.»",
+        "en": "Caller: \"Hi, are you open early tomorrow? I need to drop off my car before 8.\" Agent: \"Hi, I'm the shop's AI assistant. Tomorrow we open at 8:00. If you like, I can pass your question to the team so they can confirm whether they can take it a little earlier.\""
+      },
+      "attribution": {
+        "es": "Diálogo ilustrativo, inventado para este artículo",
+        "en": "Illustrative dialogue, made up for this article"
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "por-donde-empezar",
+      "text": {
+        "es": "Por dónde empezar",
+        "en": "Where to start"
+      }
+    },
+    {
+      "type": "list",
+      "style": "number",
+      "items": {
+        "es": [
+          "Escribe en una lista las diez preguntas que más te hacen por teléfono.",
+          "Anota tu horario real y las excepciones (festivos, temporadas).",
+          "Decide a qué correo quieres que lleguen las preguntas que el agente no sepa responder.",
+          "Prueba el agente tú mismo antes de dejarlo contestar a tus clientes."
+        ],
+        "en": [
+          "Write down the ten questions you are asked most often on the phone.",
+          "Note your real opening hours and the exceptions (holidays, seasons).",
+          "Decide which email address should receive the questions the agent can't answer.",
+          "Try the agent yourself before letting it answer your customers."
+        ]
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Este artículo se redactó con ayuda de inteligencia artificial y lo revisó el equipo de Sonaneo.",
+        "en": "This article was written with the help of artificial intelligence and reviewed by the Sonaneo team."
+      }
+    }
+  ],
+  "cta": {
+    "heading": {
+      "es": "Prueba Sonaneo",
+      "en": "Try Sonaneo"
+    },
+    "body": {
+      "es": "Configura tu agente con tu horario y tus preguntas frecuentes, y pruébalo antes de que conteste a tus clientes.",
+      "en": "Set up your agent with your hours and frequent questions, and try it before it answers your customers."
+    },
+    "buttonLabel": {
+      "es": "Prueba Sonaneo",
+      "en": "Try Sonaneo"
+    },
+    "buttonHref": "/registro"
+  }
+}
