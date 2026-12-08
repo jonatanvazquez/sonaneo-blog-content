@@ -119,12 +119,12 @@
       "items": {
         "es": [
           "Contesta con lo que tú le configuras: tu horario, tus servicios, tus zonas y las preguntas frecuentes de tu negocio.",
-          "Si no sabe algo, no lo inventa: lo dice con sencillez y ofrece pasar la pregunta a tu equipo, que da seguimiento por correo o por WhatsApp, según elijas.",
+          "Si no sabe algo, no lo inventa: lo dice con sencillez y ofrece pasar la pregunta a tu equipo, y te llega por correo para que le des seguimiento.",
           "Cada llamada queda en tu panel con su resumen, para que al día siguiente sepas quién llamó y qué necesitaba."
         ],
         "en": [
           "It answers with what you set up: your hours, your services, your service areas and the frequent questions of your business.",
-          "If it doesn't know something, it doesn't make it up: it says so plainly and offers to pass the question to your team, who follow up by email or WhatsApp, as you choose.",
+          "If it doesn't know something, it doesn't make it up: it says so plainly and offers to pass the question to your team, and it reaches you by email so you can follow up.",
           "Every call is in your dashboard with its summary, so the next day you know who called and what they needed."
         ]
       }
@@ -173,13 +173,13 @@
         "es": [
           "Escribe en una lista las diez preguntas que más te hacen por teléfono.",
           "Anota tu horario real y las excepciones (festivos, temporadas).",
-          "Decide a qué correo o WhatsApp quieres que lleguen las preguntas que el agente no sepa responder.",
+          "Decide a qué correo quieres que lleguen las preguntas que el agente no sepa responder.",
           "Prueba el agente tú mismo antes de dejarlo contestar a tus clientes."
         ],
         "en": [
           "Write down the ten questions you are asked most often on the phone.",
           "Note your real opening hours and the exceptions (holidays, seasons).",
-          "Decide which email address or WhatsApp number should receive the questions the agent can't answer.",
+          "Decide which email address should receive the questions the agent can't answer.",
           "Try the agent yourself before letting it answer your customers."
         ]
       }
