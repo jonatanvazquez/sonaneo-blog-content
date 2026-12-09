@@ -1,6 +1,20 @@
 {
-  "generatedAt": "2026-12-08T12:31:40.426Z",
+  "generatedAt": "2026-12-09T16:24:00.647Z",
   "posts": [
+    {
+      "slug": "central-de-taxis-horas-pico",
+      "category": "casos",
+      "title": {
+        "es": "Atender las horas pico de una central de taxis sin dejar llamadas en espera",
+        "en": "Handling a taxi dispatch's rush hours without leaving calls on hold"
+      },
+      "excerpt": {
+        "es": "Qué pasa con las llamadas cuando todos piden unidad a la vez, cómo preparar a tu central para esas horas y qué puede tomar un agente de voz con IA.",
+        "en": "What happens to calls when everyone asks for a ride at once, how to prepare your dispatch for those hours, and what an AI voice agent can take on."
+      },
+      "publishedAt": "2026-12-09",
+      "readingMinutes": 4
+    },
     {
       "slug": "llamadas-fuera-de-horario",
       "category": "guias",
