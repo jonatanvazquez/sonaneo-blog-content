@@ -1,0 +1,219 @@
+{
+  "slug": "central-de-taxis-horas-pico",
+  "category": "casos",
+  "title": {
+    "es": "Atender las horas pico de una central de taxis sin dejar llamadas en espera",
+    "en": "Handling a taxi dispatch's rush hours without leaving calls on hold"
+  },
+  "excerpt": {
+    "es": "Qué pasa con las llamadas cuando todos piden unidad a la vez, cómo preparar a tu central para esas horas y qué puede tomar un agente de voz con IA.",
+    "en": "What happens to calls when everyone asks for a ride at once, how to prepare your dispatch for those hours, and what an AI voice agent can take on."
+  },
+  "publishedAt": "2026-12-09",
+  "readingMinutes": 4,
+  "author": {
+    "name": "Equipo de Sonaneo"
+  },
+  "keywords": {
+    "es": [
+      "central de taxis",
+      "horas pico",
+      "llamadas en espera",
+      "agente de voz"
+    ],
+    "en": [
+      "taxi dispatch",
+      "rush hour",
+      "calls on hold",
+      "voice agent"
+    ]
+  },
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "En una central de taxis hay momentos en que todo el mundo llama a la vez: la salida de las oficinas, la lluvia, el cierre de un evento, la madrugada del fin de semana. Una sola persona en el teléfono no da abasto, y cada llamada que espera es un pasajero que puede colgar y pedir otro servicio.",
+        "en": "At a taxi dispatch there are moments when everyone calls at once: offices letting out, rain, the end of an event, early hours on the weekend. One person on the phone can't keep up, and every call left waiting is a passenger who may hang up and order another service."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Aquí repasamos qué llamadas llegan en esas horas, cómo prepararte con lo que ya tienes y qué parte puede tomar un agente de voz con inteligencia artificial.",
+        "en": "Here we look at which calls come in during those hours, how to get ready with what you already have, and which part an AI voice agent can take on."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "que-llamadas-llegan",
+      "text": {
+        "es": "Qué llamadas llegan en hora pico",
+        "en": "Which calls come in at rush hour"
+      }
+    },
+    {
+      "type": "list",
+      "style": "bullet",
+      "items": {
+        "es": [
+          "Pedir una unidad: dónde recoger, a dónde va y una referencia.",
+          "Preguntas rápidas: cuánto cuesta a tal zona, en cuánto llega, si aceptan tarjeta.",
+          "Seguimiento: «ya pedí un taxi, ¿dónde viene?».",
+          "Lo que no es urgente pero ocupa la línea: viajes para otro día, objetos olvidados, facturas."
+        ],
+        "en": [
+          "Ordering a ride: where to pick up, where to go and a landmark.",
+          "Quick questions: how much to a given area, how long it takes, whether cards are accepted.",
+          "Follow-up: \"I already ordered a taxi, where is it?\".",
+          "Things that are not urgent but tie up the line: rides for another day, lost items, invoices."
+        ]
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Muchas de esas llamadas se resuelven con la misma información de siempre: tus tarifas, tus zonas y tus tiempos. Si la persona del teléfono las contesta una y otra vez, no le queda tiempo para lo que sólo ella puede hacer: asignar unidades.",
+        "en": "Many of those calls are solved with the same information as always: your fares, your areas and your times. If the person on the phone answers them again and again, there is no time left for what only they can do: assigning cars."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "preparar-la-central",
+      "text": {
+        "es": "Cómo preparar tu central, sin cambiar nada",
+        "en": "How to prepare your dispatch, without changing anything"
+      }
+    },
+    {
+      "type": "list",
+      "style": "number",
+      "items": {
+        "es": [
+          "Identifica tus horas pico: el registro de llamadas de tu línea te dice a qué horas y qué días se acumulan.",
+          "Ten a la mano una tabla de tarifas y tiempos por zona, la misma para todo el equipo.",
+          "Pide siempre los mismos datos y en el mismo orden: punto de recogida, destino, referencia y número de pasajeros.",
+          "Deja lo que no es urgente (objetos olvidados, facturas, viajes de otro día) para después del pico, anotado para no perderlo."
+        ],
+        "en": [
+          "Identify your rush hours: your line's call log tells you at what times and on which days calls pile up.",
+          "Keep a table of fares and times by area at hand, the same one for the whole team.",
+          "Always ask for the same details in the same order: pickup point, destination, landmark and number of passengers.",
+          "Leave what is not urgent (lost items, invoices, rides for another day) for after the rush, written down so it isn't lost."
+        ]
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "con-un-agente-de-voz",
+      "text": {
+        "es": "Qué puede tomar un agente de voz",
+        "en": "What a voice agent can take on"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Un agente de voz contesta cuando tu operador está ocupado. En Sonaneo es un asistente de inteligencia artificial y nunca lo oculta: si le preguntan, dice la verdad y, donde la ley lo pide, avisa al empezar de que es IA y de que la llamada se transcribe.",
+        "en": "A voice agent answers when your operator is busy. At Sonaneo it is an artificial intelligence assistant and never hides it: if asked, it tells the truth and, where the law requires it, says at the start that it is AI and that the call is transcribed."
+      }
+    },
+    {
+      "type": "list",
+      "style": "bullet",
+      "items": {
+        "es": [
+          "Cada número conectado atiende hasta 3 llamadas al mismo tiempo. Si entra una cuarta, oye que lo intente en un momento.",
+          "Contesta con tus tarifas, tus zonas y tus tiempos, sin prometer de más.",
+          "Toma los datos de la solicitud y te la deja resumida en tu panel, para que tu operador asigne la unidad.",
+          "Si no sabe algo, no lo inventa: le dice a quien llama que queda anotado y a ti te avisa por correo."
+        ],
+        "en": [
+          "Each connected number handles up to 3 calls at the same time. If a fourth comes in, the caller hears a request to try again in a moment.",
+          "It answers with your fares, your areas and your times, without overpromising.",
+          "It takes the details of the request and leaves it summarized in your dashboard, so your operator can assign the car.",
+          "If it doesn't know something, it doesn't make it up: it tells the caller it has been noted and lets you know by email."
+        ]
+      }
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "text": {
+        "es": "El agente no asigna unidades: eso lo sigue haciendo tu central. Lo que hace es quitarle a tu operador las preguntas repetidas y dejarle cada solicitud ordenada.",
+        "en": "The agent does not assign cars: your dispatch still does that. What it does is take the repeated questions off your operator's hands and leave each request in order."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "ejemplo",
+      "text": {
+        "es": "Un ejemplo",
+        "en": "An example"
+      }
+    },
+    {
+      "type": "quote",
+      "text": {
+        "es": "Quien llama: «¿Cuánto me cobran del centro a la terminal de autobuses?» Agente: «Hola, soy el asistente de IA de la central. Del centro a la terminal son 90 pesos y la unidad llega en unos 15 minutos. ¿Quiere que le pida una? ¿Desde qué dirección?»",
+        "en": "Caller: \"How much is it from downtown to the bus terminal?\" Agent: \"Hi, I'm the dispatch's AI assistant. From downtown to the terminal it's 90 pesos and a car arrives in about 15 minutes. Would you like me to request one? From what address?\""
+      },
+      "attribution": {
+        "es": "Diálogo ilustrativo, inventado para este artículo; la tarifa y el tiempo son de ejemplo",
+        "en": "Illustrative dialogue, made up for this article; the fare and time are examples"
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "por-donde-empezar",
+      "text": {
+        "es": "Por dónde empezar",
+        "en": "Where to start"
+      }
+    },
+    {
+      "type": "list",
+      "style": "number",
+      "items": {
+        "es": [
+          "Escribe tus tarifas por zona, la nocturna y las formas de pago que aceptas.",
+          "Anota el tiempo de llegada que das a cada zona en hora normal y en hora pico.",
+          "Decide qué datos debe pedir el agente para cada solicitud.",
+          "Prueba el agente tú mismo antes de dejarlo contestar a tus pasajeros."
+        ],
+        "en": [
+          "Write down your fares by area, the night fare and the payment methods you accept.",
+          "Note the arrival time you give for each area at normal times and at rush hour.",
+          "Decide which details the agent should ask for in each request.",
+          "Try the agent yourself before letting it answer your passengers."
+        ]
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Este artículo se redactó con ayuda de inteligencia artificial y lo revisó el equipo de Sonaneo.",
+        "en": "This article was written with the help of artificial intelligence and reviewed by the Sonaneo team."
+      }
+    }
+  ],
+  "cta": {
+    "heading": {
+      "es": "Prueba Sonaneo",
+      "en": "Try Sonaneo"
+    },
+    "body": {
+      "es": "Mira cómo contesta un agente con una central de ejemplo y pruébalo con tus tarifas y tus zonas antes de que atienda a tus pasajeros.",
+      "en": "See how an agent answers with a sample dispatch and try it with your fares and areas before it takes your passengers' calls."
+    },
+    "buttonLabel": {
+      "es": "Prueba Sonaneo",
+      "en": "Try Sonaneo"
+    },
+    "buttonHref": "/registro"
+  }
+}
