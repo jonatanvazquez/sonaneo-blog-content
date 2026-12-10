@@ -1,6 +1,20 @@
 {
-  "generatedAt": "2026-12-09T16:24:00.647Z",
+  "generatedAt": "2026-12-10T18:29:19.244Z",
   "posts": [
+    {
+      "slug": "taller-primera-llamada",
+      "category": "casos",
+      "title": {
+        "es": "Qué datos pedir en la primera llamada a un taller mecánico",
+        "en": "What details to ask for on the first call to an auto repair shop"
+      },
+      "excerpt": {
+        "es": "Una lista corta de qué pedir en la primera llamada de un cliente a tu taller, en qué orden y qué dejar fuera, y qué puede tomar un agente de voz con IA.",
+        "en": "A short list of what to ask for on a customer's first call to your shop, in what order and what to leave out, and what an AI voice agent can take on."
+      },
+      "publishedAt": "2026-12-10",
+      "readingMinutes": 4
+    },
     {
       "slug": "central-de-taxis-horas-pico",
       "category": "casos",
