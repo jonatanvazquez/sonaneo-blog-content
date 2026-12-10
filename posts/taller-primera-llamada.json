@@ -1,0 +1,219 @@
+{
+  "slug": "taller-primera-llamada",
+  "category": "casos",
+  "title": {
+    "es": "Qué datos pedir en la primera llamada a un taller mecánico",
+    "en": "What details to ask for on the first call to an auto repair shop"
+  },
+  "excerpt": {
+    "es": "Una lista corta de qué pedir en la primera llamada de un cliente a tu taller, en qué orden y qué dejar fuera, y qué puede tomar un agente de voz con IA.",
+    "en": "A short list of what to ask for on a customer's first call to your shop, in what order and what to leave out, and what an AI voice agent can take on."
+  },
+  "publishedAt": "2026-12-10",
+  "readingMinutes": 4,
+  "author": {
+    "name": "Equipo de Sonaneo"
+  },
+  "keywords": {
+    "es": [
+      "taller mecánico",
+      "primera llamada",
+      "citas",
+      "agente de voz"
+    ],
+    "en": [
+      "auto repair shop",
+      "first call",
+      "appointments",
+      "voice agent"
+    ]
+  },
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "La primera llamada de un cliente nuevo a tu taller suele ser corta: «mi coche hace un ruido», «¿cuánto cuesta un servicio?». Si en esa llamada no se apunta lo necesario, después toca volver a llamar para preguntar el modelo del coche, cuándo lo puede traer o cómo avisarle.",
+        "en": "A new customer's first call to your shop is usually short: \"my car is making a noise\", \"how much is a service?\". If the right details aren't written down on that call, someone has to call back later to ask for the car model, when they can bring it in or how to reach them."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Aquí tienes una lista corta de qué pedir, en qué orden y qué dejar fuera, sirva para quien contesta en el mostrador o para un agente de voz.",
+        "en": "Here is a short list of what to ask for, in what order and what to leave out, whether it's the person at the front desk or a voice agent answering."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "que-pedir",
+      "text": {
+        "es": "Qué pedir, en este orden",
+        "en": "What to ask for, in this order"
+      }
+    },
+    {
+      "type": "list",
+      "style": "number",
+      "items": {
+        "es": [
+          "Qué necesita: un servicio de mantenimiento, una reparación, una revisión o sólo un precio.",
+          "El coche: marca, modelo y año. Con eso ya sabes si lo atiendes y qué refacciones podrías necesitar.",
+          "Qué le pasa, con sus palabras: qué nota, desde cuándo y si el coche se puede manejar. Se anota tal cual, sin diagnosticar.",
+          "Cuándo lo puede traer: el día y la franja que le quedan bien. La cita la confirma el taller.",
+          "Cómo prefiere que le avisen y a nombre de quién queda la solicitud."
+        ],
+        "en": [
+          "What they need: maintenance, a repair, an inspection or just a price.",
+          "The car: make, model and year. That already tells you whether you work on it and which parts you might need.",
+          "What is wrong, in their own words: what they notice, since when and whether the car can be driven. It's written down as is, without diagnosing.",
+          "When they can bring it in: the day and time window that suit them. The shop confirms the appointment.",
+          "How they prefer to be contacted and whose name the request goes under."
+        ]
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Pedir siempre lo mismo y en el mismo orden ayuda a todo el equipo: cualquiera que lea la nota entiende la solicitud sin volver a llamar.",
+        "en": "Always asking for the same things in the same order helps the whole team: anyone who reads the note understands the request without calling back."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "que-no-pedir",
+      "text": {
+        "es": "Qué no pedir por teléfono",
+        "en": "What not to ask for over the phone"
+      }
+    },
+    {
+      "type": "list",
+      "style": "bullet",
+      "items": {
+        "es": [
+          "Datos de tarjeta o de pago: se cobran en el taller, cuando el trabajo está hecho.",
+          "Más datos de los que necesitas para atender la solicitud.",
+          "Un diagnóstico «a ojo»: lo que tiene el coche lo dice el mecánico al revisarlo, no la persona que contesta."
+        ],
+        "en": [
+          "Card or payment details: payment happens at the shop, once the work is done.",
+          "More information than you need to handle the request.",
+          "A guess at the diagnosis: what is wrong with the car is for the mechanic to say after inspecting it, not the person answering."
+        ]
+      }
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "text": {
+        "es": "Un precio por teléfono es siempre orientativo. Dilo así («desde…, según el coche») y deja el precio final para cuando revises el coche.",
+        "en": "A price over the phone is always an estimate. Say it that way (\"from…, depending on the car\") and leave the final price for when you inspect the car."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "con-un-agente-de-voz",
+      "text": {
+        "es": "Si contesta un agente de voz",
+        "en": "If a voice agent answers"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Cuando estás bajo un coche o con el taller cerrado, un agente de voz puede tomar esa primera llamada. En Sonaneo es un asistente de inteligencia artificial y nunca lo oculta: si le preguntan, dice la verdad y, donde la ley lo pide, avisa al empezar de que es IA y de que la llamada se transcribe.",
+        "en": "When you're under a car or the shop is closed, a voice agent can take that first call. At Sonaneo it is an artificial intelligence assistant and never hides it: if asked, it tells the truth and, where the law requires it, says at the start that it is AI and that the call is transcribed."
+      }
+    },
+    {
+      "type": "list",
+      "style": "bullet",
+      "items": {
+        "es": [
+          "Pide los datos de la lista anterior y te deja la solicitud resumida en tu panel.",
+          "Da tus horarios y tus precios orientativos, con la información que tú le pones.",
+          "No dice qué tiene un coche ni si es seguro manejarlo: deja anotada la solicitud de revisión.",
+          "No confirma citas por su cuenta: toma el día que le queda bien al cliente y el taller la confirma."
+        ],
+        "en": [
+          "It asks for the details in the list above and leaves the request summarized in your dashboard.",
+          "It gives your hours and your estimated prices, using the information you give it.",
+          "It doesn't say what is wrong with a car or whether it is safe to drive: it writes down the inspection request.",
+          "It doesn't confirm appointments on its own: it takes the day that suits the customer and the shop confirms it."
+        ]
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "ejemplo",
+      "text": {
+        "es": "Un ejemplo",
+        "en": "An example"
+      }
+    },
+    {
+      "type": "quote",
+      "text": {
+        "es": "Quien llama: «Mi coche hace un ruido al frenar.» Agente: «Hola, soy el asistente de IA del taller. Por teléfono no puedo decirte qué tiene; eso lo ve el mecánico al revisarlo. ¿Qué coche es, de qué año, y qué día podrías traerlo?»",
+        "en": "Caller: \"My car makes a noise when I brake.\" Agent: \"Hi, I'm the shop's AI assistant. I can't tell you over the phone what's wrong; the mechanic will see that when they inspect it. What car is it, what year, and what day could you bring it in?\""
+      },
+      "attribution": {
+        "es": "Diálogo ilustrativo, inventado para este artículo",
+        "en": "Illustrative dialogue, made up for this article"
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "por-donde-empezar",
+      "text": {
+        "es": "Por dónde empezar",
+        "en": "Where to start"
+      }
+    },
+    {
+      "type": "list",
+      "style": "number",
+      "items": {
+        "es": [
+          "Escribe la lista de datos que quieres en cada solicitud, en el orden de arriba.",
+          "Ten a la mano tus horarios, tus servicios y sus precios orientativos.",
+          "Decide cómo vas a avisar al cliente para confirmar la cita.",
+          "Prueba el agente tú mismo antes de dejarlo contestar a tus clientes."
+        ],
+        "en": [
+          "Write down the list of details you want in each request, in the order above.",
+          "Keep your hours, your services and their estimated prices at hand.",
+          "Decide how you'll contact the customer to confirm the appointment.",
+          "Try the agent yourself before letting it answer your customers."
+        ]
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Este artículo se redactó con ayuda de inteligencia artificial y lo revisó el equipo de Sonaneo.",
+        "en": "This article was written with the help of artificial intelligence and reviewed by the Sonaneo team."
+      }
+    }
+  ],
+  "cta": {
+    "heading": {
+      "es": "Prueba Sonaneo",
+      "en": "Try Sonaneo"
+    },
+    "body": {
+      "es": "Mira cómo contesta un agente con un taller de ejemplo y pruébalo con tus servicios, tus horarios y tus precios orientativos antes de que atienda a tus clientes.",
+      "en": "See how an agent answers with a sample repair shop and try it with your services, hours and estimated prices before it answers your customers."
+    },
+    "buttonLabel": {
+      "es": "Prueba Sonaneo",
+      "en": "Try Sonaneo"
+    },
+    "buttonHref": "/talleres"
+  }
+}
