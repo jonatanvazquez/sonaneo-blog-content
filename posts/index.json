@@ -1,6 +1,20 @@
 {
-  "generatedAt": "2026-12-10T18:29:19.244Z",
+  "generatedAt": "2026-12-11T19:23:51.873Z",
   "posts": [
+    {
+      "slug": "inmobiliaria-preguntas-frecuentes",
+      "category": "casos",
+      "title": {
+        "es": "Las preguntas que más se repiten en las llamadas a una inmobiliaria (y cómo dejarlas resueltas)",
+        "en": "The questions that come up most on calls to a real estate agency (and how to get them answered)"
+      },
+      "excerpt": {
+        "es": "Qué preguntan casi siempre quienes llaman a una inmobiliaria, qué información tener lista para contestarlas, qué dejar a tus asesores y qué puede tomar un agente de voz con IA.",
+        "en": "What people calling a real estate agency ask almost every time, what information to have ready to answer, what to leave to your agents and what an AI voice agent can take on."
+      },
+      "publishedAt": "2026-12-11",
+      "readingMinutes": 4
+    },
     {
       "slug": "taller-primera-llamada",
       "category": "casos",

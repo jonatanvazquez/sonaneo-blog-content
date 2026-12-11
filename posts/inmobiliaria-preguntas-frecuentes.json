@@ -1,0 +1,221 @@
+{
+  "slug": "inmobiliaria-preguntas-frecuentes",
+  "category": "casos",
+  "title": {
+    "es": "Las preguntas que más se repiten en las llamadas a una inmobiliaria (y cómo dejarlas resueltas)",
+    "en": "The questions that come up most on calls to a real estate agency (and how to get them answered)"
+  },
+  "excerpt": {
+    "es": "Qué preguntan casi siempre quienes llaman a una inmobiliaria, qué información tener lista para contestarlas, qué dejar a tus asesores y qué puede tomar un agente de voz con IA.",
+    "en": "What people calling a real estate agency ask almost every time, what information to have ready to answer, what to leave to your agents and what an AI voice agent can take on."
+  },
+  "publishedAt": "2026-12-11",
+  "readingMinutes": 4,
+  "author": {
+    "name": "Equipo de Sonaneo"
+  },
+  "keywords": {
+    "es": [
+      "inmobiliaria",
+      "llamadas",
+      "preguntas frecuentes",
+      "agente de voz"
+    ],
+    "en": [
+      "real estate agency",
+      "calls",
+      "frequently asked questions",
+      "voice agent"
+    ]
+  },
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "En una inmobiliaria, buena parte de las llamadas se parecen: «¿sigue disponible?», «¿cuánto cuesta?», «¿cuándo la puedo ver?». Si cada vez hay que buscar los datos o devolver la llamada, se pierde tiempo y, a veces, a la persona interesada.",
+        "en": "At a real estate agency, many calls sound alike: \"is it still available?\", \"how much is it?\", \"when can I see it?\". If someone has to look up the details or call back every time, time is lost and, sometimes, the interested person too."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Aquí tienes las preguntas que más se repiten, qué tener listo para contestarlas y qué conviene dejar siempre a tus asesores.",
+        "en": "Here are the questions that come up most, what to have ready to answer them and what is always best left to your agents."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "las-preguntas",
+      "text": {
+        "es": "Las preguntas de siempre",
+        "en": "The usual questions"
+      }
+    },
+    {
+      "type": "list",
+      "style": "number",
+      "items": {
+        "es": [
+          "¿Sigue disponible? Ten al día la lista de propiedades publicadas y quita las que ya no están.",
+          "¿Cuánto cuesta y qué incluye? El precio de lista, las recámaras, la zona y lo que entra en el precio, tal como lo publicaste.",
+          "¿Qué requisitos piden? Para rentar o comprar: documentos, depósito, aval o lo que pidas, escrito de forma clara.",
+          "¿Tienen algo en esta zona? Las propiedades que tienes en cada zona, para contestar sin improvisar.",
+          "¿Cuándo la puedo ver? Qué propiedad, el día y la hora que le quedan bien. La visita la confirma un asesor.",
+          "Quiero vender o rentar mi propiedad. Se anota la zona, el tipo de propiedad y cómo prefiere que le contacten, y un asesor le llama."
+        ],
+        "en": [
+          "Is it still available? Keep the list of published properties up to date and remove the ones that are gone.",
+          "How much is it and what's included? The list price, bedrooms, area and what the price includes, exactly as you published it.",
+          "What are the requirements? To rent or buy: documents, deposit, guarantor or whatever you ask for, written clearly.",
+          "Do you have anything in this area? The properties you have in each area, so the answer isn't improvised.",
+          "When can I see it? Which property, and the day and time that suit them. An agent confirms the viewing.",
+          "I want to sell or rent out my property. The area, type of property and how they prefer to be contacted are noted, and an agent calls them."
+        ]
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Si esa información está escrita en un solo lugar, cualquiera del equipo contesta igual, y quien llama recibe la misma respuesta hable con quien hable.",
+        "en": "If that information is written down in one place, anyone on the team answers the same way, and the caller gets the same answer whoever they talk to."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "que-dejar-a-tus-asesores",
+      "text": {
+        "es": "Qué dejar a tus asesores",
+        "en": "What to leave to your agents"
+      }
+    },
+    {
+      "type": "list",
+      "style": "bullet",
+      "items": {
+        "es": [
+          "Negociar el precio, aceptar ofertas o apartar una propiedad: se anota lo que propone quien llama y un asesor le contesta.",
+          "Asesoría legal, fiscal o de créditos: la da quien sabe, no quien contesta el teléfono.",
+          "Confirmar la visita: la agenda la llevan tus asesores."
+        ],
+        "en": [
+          "Negotiating the price, accepting offers or holding a property: what the caller proposes is noted and an agent gets back to them.",
+          "Legal, tax or mortgage advice: it comes from someone qualified, not from whoever answers the phone.",
+          "Confirming the viewing: your agents keep the schedule."
+        ]
+      }
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "text": {
+        "es": "Contesta con los datos publicados y nada más. Si algo no está en tu información, es mejor decir «lo anoto y un asesor te confirma» que adivinar.",
+        "en": "Answer with the published details and nothing more. If something isn't in your information, \"I'll note it and an agent will confirm\" is better than guessing."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "con-un-agente-de-voz",
+      "text": {
+        "es": "Si contesta un agente de voz",
+        "en": "If a voice agent answers"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Cuando tus asesores están en una visita o la oficina está cerrada, un agente de voz puede contestar estas preguntas. En Sonaneo es un asistente de inteligencia artificial y nunca lo oculta: al saludar se presenta como IA, si le preguntan dice la verdad y, donde la ley lo pide, avisa además de que la llamada se transcribe.",
+        "en": "When your agents are out on a viewing or the office is closed, a voice agent can answer these questions. At Sonaneo it is an artificial intelligence assistant and never hides it: it introduces itself as AI when it greets, tells the truth if asked and, where the law requires it, also says that the call is transcribed."
+      }
+    },
+    {
+      "type": "list",
+      "style": "bullet",
+      "items": {
+        "es": [
+          "Da los datos de tus propiedades publicadas, tus requisitos y tus políticas, con la información que tú le pones.",
+          "Toma la solicitud de visita y te la deja resumida en tu panel para que un asesor la confirme.",
+          "No negocia, no acepta ofertas ni aparta propiedades: anota lo que proponen y te avisa por correo.",
+          "Hoy contesta las llamadas de WhatsApp; las del teléfono de la inmobiliaria, pronto."
+        ],
+        "en": [
+          "It gives the details of your published properties, your requirements and your policies, using the information you give it.",
+          "It takes the viewing request and leaves it summarized in your dashboard for an agent to confirm.",
+          "It doesn't negotiate, accept offers or hold properties: it notes what people propose and emails you.",
+          "Today it answers WhatsApp calls; calls to the agency's phone line are coming soon."
+        ]
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "ejemplo",
+      "text": {
+        "es": "Un ejemplo",
+        "en": "An example"
+      }
+    },
+    {
+      "type": "quote",
+      "text": {
+        "es": "Quien llama: «¿Sigue disponible el departamento de dos recámaras? ¿Lo puedo ver el sábado?» Agente: «Hola, soy el asistente de IA de la inmobiliaria. Sí, sigue publicado. Las visitas las confirma un asesor: ¿a qué hora te queda bien el sábado?»",
+        "en": "Caller: \"Is the two-bedroom apartment still available? Can I see it on Saturday?\" Agent: \"Hi, I'm the agency's AI assistant. Yes, it's still listed. Viewings are confirmed by an agent: what time on Saturday works for you?\""
+      },
+      "attribution": {
+        "es": "Diálogo ilustrativo, inventado para este artículo",
+        "en": "Illustrative dialogue, made up for this article"
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "por-donde-empezar",
+      "text": {
+        "es": "Por dónde empezar",
+        "en": "Where to start"
+      }
+    },
+    {
+      "type": "list",
+      "style": "number",
+      "items": {
+        "es": [
+          "Escribe las respuestas a las preguntas de la lista, con tus datos de hoy.",
+          "Ten al día tus propiedades publicadas, sus precios de lista y tus requisitos.",
+          "Decide quién confirma las visitas y cómo se avisa a quien llamó.",
+          "Prueba el agente tú mismo antes de dejarlo contestar a tus clientes."
+        ],
+        "en": [
+          "Write down the answers to the questions in the list, with today's details.",
+          "Keep your published properties, their list prices and your requirements up to date.",
+          "Decide who confirms viewings and how the caller is contacted.",
+          "Try the agent yourself before letting it answer your customers."
+        ]
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Este artículo se redactó con ayuda de inteligencia artificial y lo revisó el equipo de Sonaneo.",
+        "en": "This article was written with the help of artificial intelligence and reviewed by the Sonaneo team."
+      }
+    }
+  ],
+  "cta": {
+    "heading": {
+      "es": "Prueba Sonaneo",
+      "en": "Try Sonaneo"
+    },
+    "body": {
+      "es": "Mira cómo contesta un agente con una inmobiliaria de ejemplo y pruébalo con tus propiedades, tus requisitos y tus horarios antes de que atienda a tus clientes.",
+      "en": "See how an agent answers with a sample real estate agency and try it with your properties, requirements and hours before it answers your customers."
+    },
+    "buttonLabel": {
+      "es": "Prueba Sonaneo",
+      "en": "Try Sonaneo"
+    },
+    "buttonHref": "/inmobiliarias"
+  }
+}
