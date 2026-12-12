@@ -1,0 +1,223 @@
+{
+  "slug": "hotel-llamadas-de-reserva",
+  "category": "casos",
+  "title": {
+    "es": "Llamadas de reserva en un hotel pequeño: qué puede contestar un agente de voz y qué no",
+    "en": "Booking calls at a small hotel: what a voice agent can answer and what it can't"
+  },
+  "excerpt": {
+    "es": "Qué preguntan quienes llaman para reservar, qué datos tener escritos para contestar, qué debe quedarse siempre en recepción y qué puede tomar un agente de voz con IA.",
+    "en": "What people ask when they call to book, what information to have written down to answer, what should always stay with the front desk and what an AI voice agent can take on."
+  },
+  "publishedAt": "2026-12-12",
+  "readingMinutes": 4,
+  "author": {
+    "name": "Equipo de Sonaneo"
+  },
+  "keywords": {
+    "es": [
+      "hotel",
+      "reservaciones",
+      "llamadas",
+      "recepción",
+      "agente de voz"
+    ],
+    "en": [
+      "hotel",
+      "bookings",
+      "calls",
+      "front desk",
+      "voice agent"
+    ]
+  },
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "En un hotel pequeño, recepción hace de todo: registra a quien llega, contesta dudas en el mostrador y, a la vez, atiende el teléfono. Cuando entra una llamada para reservar en mal momento, o de madrugada, a veces nadie contesta y la persona busca otro hotel.",
+        "en": "At a small hotel, the front desk does everything: checks guests in, answers questions at the counter and, at the same time, picks up the phone. When a booking call comes in at a bad moment, or in the middle of the night, sometimes nobody answers and the caller looks for another hotel."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Aquí tienes lo que más se pregunta en esas llamadas, qué conviene tener escrito y dónde está el límite de lo que puede hacer un agente de voz.",
+        "en": "Here is what people ask most on those calls, what is worth having written down and where the limit is on what a voice agent can do."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "lo-que-preguntan",
+      "text": {
+        "es": "Lo que preguntan casi siempre",
+        "en": "What they almost always ask"
+      }
+    },
+    {
+      "type": "list",
+      "style": "number",
+      "items": {
+        "es": [
+          "¿Tienen habitación para estas fechas? Fechas de llegada y salida, cuántas personas y qué tipo de habitación.",
+          "¿Cuánto cuesta la noche? Tus tarifas de lista por habitación y lo que incluyen (desayuno, estacionamiento).",
+          "¿A qué hora es la entrada y la salida? Y qué pasa si alguien llega tarde o quiere salir más tarde.",
+          "¿Qué servicios tienen? Estacionamiento, wifi, alberca, restaurante o traslados.",
+          "¿Dónde están y cómo llego? Referencias claras, como las darías en el mostrador.",
+          "¿Qué pasa si cancelo? Tus políticas de cancelación, mascotas y menores, tal como las aplicas."
+        ],
+        "en": [
+          "Do you have a room for these dates? Arrival and departure dates, how many people and what type of room.",
+          "How much is a night? Your list rates per room and what they include (breakfast, parking).",
+          "What time are check-in and check-out? And what happens if someone arrives late or wants to leave later.",
+          "What services do you have? Parking, wifi, pool, restaurant or transfers.",
+          "Where are you and how do I get there? Clear directions, the way you would give them at the counter.",
+          "What happens if I cancel? Your cancellation, pet and children policies, the way you apply them."
+        ]
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Si esas respuestas están escritas en un solo lugar, cualquiera del equipo contesta igual, y quien llama recibe la misma información hable con quien hable.",
+        "en": "If those answers are written down in one place, anyone on the team answers the same way, and the caller gets the same information whoever they talk to."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "que-se-queda-en-recepcion",
+      "text": {
+        "es": "Lo que se queda siempre en recepción",
+        "en": "What always stays with the front desk"
+      }
+    },
+    {
+      "type": "list",
+      "style": "bullet",
+      "items": {
+        "es": [
+          "Confirmar la disponibilidad y apartar la habitación: lo hace quien ve tu sistema de reservas.",
+          "Cobrar o pedir datos de tarjeta: nunca por una llamada que contesta otra persona o un agente.",
+          "Descuentos, tarifas especiales o excepciones a tus políticas: los decide recepción o la gerencia."
+        ],
+        "en": [
+          "Confirming availability and holding the room: done by whoever sees your booking system.",
+          "Taking payment or asking for card details: never on a call answered by someone else or by an agent.",
+          "Discounts, special rates or exceptions to your policies: decided by the front desk or management."
+        ]
+      }
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "text": {
+        "es": "Contesta con tus datos de lista y nada más. Si algo no está escrito, es mejor decir «lo anoto y recepción te confirma» que adivinar.",
+        "en": "Answer with your list information and nothing more. If something isn't written down, it is better to say \"I'll note it and the front desk will confirm\" than to guess."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "con-un-agente-de-voz",
+      "text": {
+        "es": "Si contesta un agente de voz",
+        "en": "If a voice agent answers"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Cuando recepción está ocupada o es de madrugada, un agente de voz puede contestar estas preguntas. En Sonaneo es un asistente de inteligencia artificial y nunca lo oculta: al saludar se presenta como IA, si le preguntan dice la verdad y, donde la ley lo pide, avisa además de que la llamada se transcribe.",
+        "en": "When the front desk is busy or it is the middle of the night, a voice agent can answer these questions. At Sonaneo it is an artificial intelligence assistant and it never hides it: it introduces itself as an AI when it greets the caller, tells the truth if asked and, where the law requires it, also says that the call is transcribed."
+      }
+    },
+    {
+      "type": "list",
+      "style": "bullet",
+      "items": {
+        "es": [
+          "Da tus tarifas de lista, tus horarios de entrada y salida, tus servicios, cómo llegar y tus políticas, con la información que tú le pones. Lo que no sabe, no lo inventa.",
+          "Toma la solicitud de reservación (fechas, personas y tipo de habitación) y te la deja resumida en tu panel para que recepción confirme.",
+          "No ve tu disponibilidad, no aparta habitaciones y no toma pagos. Tampoco se conecta todavía con tu sistema de reservas.",
+          "Si alguien se queda esperando una respuesta, te avisa por correo para que le escribas.",
+          "Hoy contesta las llamadas de WhatsApp, en español; las del teléfono normal llegan pronto."
+        ],
+        "en": [
+          "It gives your list rates, your check-in and check-out times, your services, directions and your policies, using the information you give it. What it doesn't know, it doesn't make up.",
+          "It takes the booking request (dates, people and room type) and leaves it summarised in your dashboard for the front desk to confirm.",
+          "It doesn't see your availability, doesn't hold rooms and doesn't take payments. It doesn't connect to your booking system yet either.",
+          "If someone is left waiting for an answer, it lets you know by email so you can write to them.",
+          "Today it answers WhatsApp calls, in Spanish; regular phone lines are coming soon."
+        ]
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "ejemplo",
+      "text": {
+        "es": "Un ejemplo",
+        "en": "An example"
+      }
+    },
+    {
+      "type": "quote",
+      "text": {
+        "es": "Quien llama: «¿Tienen una doble para el viernes y el sábado? Somos dos.» Agente: «Hola, soy el asistente de IA del hotel. La habitación doble tiene una tarifa de lista por noche con desayuno incluido. La disponibilidad la confirma recepción: te dejo la solicitud para el viernes y el sábado, dos personas, y te contestan en cuanto la revisen.»",
+        "en": "Caller: \"Do you have a double for Friday and Saturday? There are two of us.\" Agent: \"Hi, I'm the hotel's AI assistant. The double room has a list rate per night with breakfast included. The front desk confirms availability: I'll leave the request for Friday and Saturday, two people, and they'll get back to you as soon as they check it.\""
+      },
+      "attribution": {
+        "es": "Diálogo ilustrativo, inventado para este artículo",
+        "en": "Illustrative dialogue, made up for this article"
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "por-donde-empezar",
+      "text": {
+        "es": "Por dónde empezar",
+        "en": "Where to start"
+      }
+    },
+    {
+      "type": "list",
+      "style": "number",
+      "items": {
+        "es": [
+          "Escribe las respuestas a las preguntas de la lista, con tus tarifas y políticas de hoy.",
+          "Decide quién revisa las solicitudes de reservación y cómo se le contesta a quien llamó.",
+          "Prueba el agente tú mismo antes de dejarlo contestar a tus huéspedes."
+        ],
+        "en": [
+          "Write down the answers to the questions on the list, with today's rates and policies.",
+          "Decide who reviews booking requests and how the caller gets an answer.",
+          "Try the agent yourself before letting it answer your guests."
+        ]
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Este artículo se redactó con ayuda de inteligencia artificial y lo revisó el equipo de Sonaneo.",
+        "en": "This article was written with the help of artificial intelligence and reviewed by the Sonaneo team."
+      }
+    }
+  ],
+  "cta": {
+    "heading": {
+      "es": "Prueba Sonaneo",
+      "en": "Try Sonaneo"
+    },
+    "body": {
+      "es": "Mira cómo contesta un agente con un hotel de ejemplo y pruébalo con tus tarifas, tus horarios y tus políticas antes de que atienda a tus huéspedes.",
+      "en": "See how an agent answers with a sample hotel and try it with your rates, your hours and your policies before it answers your guests."
+    },
+    "buttonLabel": {
+      "es": "Prueba Sonaneo",
+      "en": "Try Sonaneo"
+    },
+    "buttonHref": "/hoteles"
+  }
+}

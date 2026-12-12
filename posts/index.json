@@ -1,6 +1,20 @@
 {
-  "generatedAt": "2026-12-11T19:23:51.873Z",
+  "generatedAt": "2026-12-12T21:23:57.361Z",
   "posts": [
+    {
+      "slug": "hotel-llamadas-de-reserva",
+      "category": "casos",
+      "title": {
+        "es": "Llamadas de reserva en un hotel pequeño: qué puede contestar un agente de voz y qué no",
+        "en": "Booking calls at a small hotel: what a voice agent can answer and what it can't"
+      },
+      "excerpt": {
+        "es": "Qué preguntan quienes llaman para reservar, qué datos tener escritos para contestar, qué debe quedarse siempre en recepción y qué puede tomar un agente de voz con IA.",
+        "en": "What people ask when they call to book, what information to have written down to answer, what should always stay with the front desk and what an AI voice agent can take on."
+      },
+      "publishedAt": "2026-12-12",
+      "readingMinutes": 4
+    },
     {
       "slug": "inmobiliaria-preguntas-frecuentes",
       "category": "casos",
