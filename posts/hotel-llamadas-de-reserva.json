@@ -141,14 +141,14 @@
           "Toma la solicitud de reservación (fechas, personas y tipo de habitación) y te la deja resumida en tu panel para que recepción confirme.",
           "No ve tu disponibilidad, no aparta habitaciones y no toma pagos. Tampoco se conecta todavía con tu sistema de reservas.",
           "Si alguien se queda esperando una respuesta, te avisa por correo para que le escribas.",
-          "Hoy contesta las llamadas de WhatsApp, en español; las del teléfono normal llegan pronto."
+          "Hoy contesta, en español, las llamadas de WhatsApp y las de un número de EE. UU. que compras en el panel; las de tu línea de siempre y los números de México, más adelante."
         ],
         "en": [
           "It gives your list rates, your check-in and check-out times, your services, directions and your policies, using the information you give it. What it doesn't know, it doesn't make up.",
           "It takes the booking request (dates, people and room type) and leaves it summarised in your dashboard for the front desk to confirm.",
           "It doesn't see your availability, doesn't hold rooms and doesn't take payments. It doesn't connect to your booking system yet either.",
           "If someone is left waiting for an answer, it lets you know by email so you can write to them.",
-          "Today it answers WhatsApp calls, in Spanish; regular phone lines are coming soon."
+          "Today it answers, in Spanish, WhatsApp calls and calls to a US number you buy in your dashboard; your existing line and Mexican numbers are coming later."
         ]
       }
     },
