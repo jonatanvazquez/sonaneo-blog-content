@@ -1,6 +1,20 @@
 {
-  "generatedAt": "2026-12-12T21:23:57.361Z",
+  "generatedAt": "2026-12-14T15:24:11.266Z",
   "posts": [
+    {
+      "slug": "instrucciones-del-agente",
+      "category": "guias",
+      "title": {
+        "es": "Cómo escribir buenas instrucciones para tu agente de voz",
+        "en": "How to write good instructions for your voice agent"
+      },
+      "excerpt": {
+        "es": "Qué contarle a tu agente de voz sobre tu negocio, cómo escribirlo para que conteste bien y cómo probarlo antes de que atienda a tus clientes.",
+        "en": "What to tell your voice agent about your business, how to write it so it answers well, and how to test it before it answers your customers."
+      },
+      "publishedAt": "2026-12-14",
+      "readingMinutes": 4
+    },
     {
       "slug": "hotel-llamadas-de-reserva",
       "category": "casos",
