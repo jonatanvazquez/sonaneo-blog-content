@@ -1,0 +1,237 @@
+{
+  "slug": "instrucciones-del-agente",
+  "category": "guias",
+  "title": {
+    "es": "Cómo escribir buenas instrucciones para tu agente de voz",
+    "en": "How to write good instructions for your voice agent"
+  },
+  "excerpt": {
+    "es": "Qué contarle a tu agente de voz sobre tu negocio, cómo escribirlo para que conteste bien y cómo probarlo antes de que atienda a tus clientes.",
+    "en": "What to tell your voice agent about your business, how to write it so it answers well, and how to test it before it answers your customers."
+  },
+  "publishedAt": "2026-12-14",
+  "readingMinutes": 4,
+  "author": {
+    "name": "Equipo de Sonaneo"
+  },
+  "keywords": {
+    "es": [
+      "instrucciones agente de voz",
+      "configurar agente de voz",
+      "atención telefónica",
+      "asistente virtual"
+    ],
+    "en": [
+      "voice agent instructions",
+      "set up a voice agent",
+      "phone answering",
+      "virtual assistant"
+    ]
+  },
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Un agente de voz contesta tan bien como lo que le cuentas de tu negocio. Si le falta el horario, la zona donde trabajas o cómo se pide el servicio, no lo va a adivinar.",
+        "en": "A voice agent answers only as well as what you tell it about your business. If it is missing your hours, the area you serve or how to request the service, it will not guess."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "En esta guía repasamos qué escribir, cómo escribirlo y cómo comprobar que funciona, con lo que el panel de Sonaneo permite hoy.",
+        "en": "In this guide we go over what to write, how to write it and how to check that it works, using what the Sonaneo dashboard offers today."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "que-se-configura",
+      "text": {
+        "es": "Qué puedes configurar hoy",
+        "en": "What you can set up today"
+      }
+    },
+    {
+      "type": "list",
+      "style": "bullet",
+      "items": {
+        "es": [
+          "El nombre del agente y su voz: un nombre inventado, nunca el de una persona real, que vaya con la voz que elijas.",
+          "El saludo: lo primero que dice al contestar. Siempre empieza diciendo que es un asistente virtual de tu negocio; si tu saludo no lo dice, se lo agregamos.",
+          "Dónde das servicio: el país, las ciudades y zonas, una dirección o referencia y qué decir si alguien pide servicio fuera de tu zona.",
+          "El horario, con sus excepciones.",
+          "Lo que sabe de tu negocio: un texto libre, una página pública de tu web que importas cuando tú lo pides y documentos que subes (PDF, Word, txt o md).",
+          "A dónde te mandamos lo que el agente no pueda resolver: un correo o un WhatsApp."
+        ],
+        "en": [
+          "The agent's name and voice: a made-up name, never that of a real person, that matches the voice you choose.",
+          "The greeting: the first thing it says when it answers. It always starts by saying it is a virtual assistant for your business; if your greeting does not say so, we add it.",
+          "Where you provide service: the country, the cities and areas, an address or landmark, and what to say if someone asks for service outside your area.",
+          "Your hours, with their exceptions.",
+          "What it knows about your business: free text, a public page of your website that you import when you ask, and documents you upload (PDF, Word, txt or md).",
+          "Where we send what the agent cannot resolve: an email or a WhatsApp number."
+        ]
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Todo esto se puede escribir a mano en un formulario o conversando en Configurar, como se lo dirías a alguien («dile que sí damos factura»).",
+        "en": "You can fill all of this in by hand in a form, or by chatting in Configure, as you would tell someone (\"tell it that we do issue invoices\")."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "como-escribir",
+      "text": {
+        "es": "Cómo escribir lo que sabe",
+        "en": "How to write what it knows"
+      }
+    },
+    {
+      "type": "list",
+      "style": "number",
+      "items": {
+        "es": [
+          "Escribe como se lo explicarías a alguien nuevo en tu mostrador: frases cortas y una idea por frase.",
+          "Empieza por lo que más te preguntan por teléfono: horario, zonas, precios de lista, cómo pedir el servicio y cuánto tarda.",
+          "Sé concreto. «Lunes a viernes de 9 a 19 y sábados de 10 a 14» sirve más que «horario de oficina».",
+          "Di también lo que no haces. Si no das servicio a domicilio o no aceptas cierto pago, escríbelo: así el agente no deja a nadie esperando algo que no va a pasar.",
+          "Explica qué hacer cuando no sabe: por ejemplo, tomar el recado y pasarlo al equipo.",
+          "Mantén un solo dato por tema. Si el horario está en tu texto y en un documento viejo con otro horario, el agente puede dudar.",
+          "No pongas datos de tus clientes ni nada que no quieras que se diga por teléfono: el agente puede repetir lo que sabe a cualquiera que llame."
+        ],
+        "en": [
+          "Write as you would explain it to someone new at your front desk: short sentences, one idea per sentence.",
+          "Start with what you are asked most often by phone: hours, areas, list prices, how to request the service and how long it takes.",
+          "Be specific. \"Monday to Friday 9 to 7 and Saturdays 10 to 2\" helps more than \"office hours\".",
+          "Also say what you do not do. If you do not offer home service or do not take a certain payment method, write it down: that way the agent does not leave anyone waiting for something that will not happen.",
+          "Explain what to do when it does not know: for example, take a message and pass it to the team.",
+          "Keep one version of each fact. If your hours are in your text and also in an old document with different hours, the agent may hesitate.",
+          "Do not include your customers' data or anything you would not want said over the phone: the agent may repeat what it knows to anyone who calls."
+        ]
+      }
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "text": {
+        "es": "Si importas tu web o subes un documento, revisa que diga lo mismo que tu texto. Lo que esté desactualizado ahí, el agente también lo puede decir.",
+        "en": "If you import your website or upload a document, check that it says the same as your text. Whatever is out of date there, the agent may say too."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "ejemplo",
+      "text": {
+        "es": "Un ejemplo",
+        "en": "An example"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Este diálogo es ilustrativo, con un negocio inventado.",
+        "en": "This dialogue is illustrative, with a made-up business."
+      }
+    },
+    {
+      "type": "quote",
+      "text": {
+        "es": "Quien llama: «¿Hacen servicio en Coyoacán?» Agente: «Hola, soy el asistente virtual de la tintorería. Sí, recogemos y entregamos en Coyoacán, de lunes a sábado. Si quiere, paso sus datos al equipo para que le confirmen la hora.»",
+        "en": "Caller: \"Do you serve Coyoacán?\" Agent: \"Hi, I'm the dry cleaner's virtual assistant. Yes, we pick up and deliver in Coyoacán, Monday to Saturday. If you like, I can pass your details to the team so they can confirm the time.\""
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Para contestar así, al agente le bastó con tres datos bien escritos: la zona, los días y qué hacer con lo que no puede confirmar.",
+        "en": "To answer like that, the agent only needed three well-written facts: the area, the days, and what to do with what it cannot confirm."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "probar",
+      "text": {
+        "es": "Pruébalo antes de que conteste",
+        "en": "Test it before it answers"
+      }
+    },
+    {
+      "type": "list",
+      "style": "bullet",
+      "items": {
+        "es": [
+          "En Prueba tu agente le escribes como si fueras tu cliente y contesta con tu configuración, igual que en una llamada. Usa datos inventados.",
+          "En Guiones de prueba guardas tus preguntas de siempre (hasta 8 por guion) y las vuelves a correr después de cada cambio.",
+          "Si un cambio en lo que sabe sale peor, puedes deshacer el último cambio desde el panel."
+        ],
+        "en": [
+          "In Test your agent you write to it as if you were your customer, and it answers with your settings, just like on a call. Use made-up details.",
+          "In Test scripts you save your usual questions (up to 8 per script) and run them again after each change.",
+          "If a change to what it knows turns out worse, you can undo the last change from the dashboard."
+        ]
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Tienes el recorrido del panel paso a paso en la documentación de Sonaneo, en sonaneo.com/docs/panel.",
+        "en": "You will find a step-by-step tour of the dashboard in the Sonaneo documentation, at sonaneo.com/docs/panel."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "por-donde-empezar",
+      "text": {
+        "es": "Por dónde empezar",
+        "en": "Where to start"
+      }
+    },
+    {
+      "type": "list",
+      "style": "number",
+      "items": {
+        "es": [
+          "Apunta las diez preguntas que más te hacen por teléfono y su respuesta.",
+          "Completa la zona de servicio y el horario: sin ellos el agente no puede contestar llamadas.",
+          "Decide a qué correo o WhatsApp quieres que lleguen las preguntas que no sepa responder.",
+          "Guarda esas diez preguntas en un guion y córrelo cada vez que cambies algo."
+        ],
+        "en": [
+          "Write down the ten questions you are asked most often by phone, and their answers.",
+          "Fill in your service area and hours: without them the agent cannot answer calls.",
+          "Decide which email or WhatsApp number should receive the questions it cannot answer.",
+          "Save those ten questions in a script and run it every time you change something."
+        ]
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Este artículo se redactó con ayuda de inteligencia artificial y lo revisó el equipo de Sonaneo.",
+        "en": "This article was written with the help of artificial intelligence and reviewed by the Sonaneo team."
+      }
+    }
+  ],
+  "cta": {
+    "heading": {
+      "es": "Prueba Sonaneo",
+      "en": "Try Sonaneo"
+    },
+    "body": {
+      "es": "Configura tu agente con tu horario y tus preguntas frecuentes, y pruébalo antes de que conteste a tus clientes.",
+      "en": "Set up your agent with your hours and frequent questions, and try it before it answers your customers."
+    },
+    "buttonLabel": {
+      "es": "Prueba Sonaneo",
+      "en": "Try Sonaneo"
+    },
+    "buttonHref": "/registro"
+  }
+}
