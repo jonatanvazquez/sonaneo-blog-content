@@ -1,0 +1,244 @@
+{
+  "slug": "pedir-a-un-asistente-que-llame",
+  "category": "producto",
+  "title": {
+    "es": "Pedirle a tu asistente de IA que llame a un negocio por ti",
+    "en": "Asking your AI assistant to call a business for you"
+  },
+  "excerpt": {
+    "es": "Cómo conectar tu asistente de IA a Sonaneo para que llame a un proveedor o a otro negocio, qué confirma contigo antes de marcar y qué te devuelve al colgar.",
+    "en": "How to connect your AI assistant to Sonaneo so it can call a supplier or another business, what it confirms with you before dialing, and what it gives you back after the call."
+  },
+  "publishedAt": "2026-12-15",
+  "readingMinutes": 4,
+  "author": {
+    "name": "Equipo de Sonaneo"
+  },
+  "keywords": {
+    "es": [
+      "llamadas por encargo",
+      "asistente de IA que llama",
+      "agente de voz",
+      "MCP"
+    ],
+    "en": [
+      "calls on request",
+      "AI assistant that makes calls",
+      "voice agent",
+      "MCP"
+    ]
+  },
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "En un negocio hay llamadas que se repiten: preguntar a un proveedor si tiene una pieza, confirmar una cita, pedir una cotización o saber cómo va un pedido. Son cortas, pero cortan el día.",
+        "en": "In a business some calls keep coming back: asking a supplier whether they have a part, confirming an appointment, asking for a quote or checking on an order. They are short, but they break up the day."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Si ya trabajas con un asistente de IA, puedes pedirle que haga esas llamadas por ti. El asistente le pasa el encargo a Sonaneo, el agente de voz de Sonaneo llama al negocio y, al colgar, te cuenta qué le dijeron.",
+        "en": "If you already work with an AI assistant, you can ask it to make those calls for you. The assistant hands the request to Sonaneo, the Sonaneo voice agent calls the business and, after hanging up, tells you what they said."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "que-se-puede",
+      "text": {
+        "es": "Qué se le puede pedir",
+        "en": "What you can ask for"
+      }
+    },
+    {
+      "type": "list",
+      "style": "bullet",
+      "items": {
+        "es": [
+          "Preguntar existencias o un precio a un proveedor.",
+          "Pedir, confirmar o mover una cita.",
+          "Pedir una cotización o hacer una reserva.",
+          "Preguntar cómo va un pedido o un trámite."
+        ],
+        "en": [
+          "Ask a supplier about stock or a price.",
+          "Book, confirm or move an appointment.",
+          "Ask for a quote or make a reservation.",
+          "Ask how an order or a process is going."
+        ]
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Sonaneo sólo llama a negocios. No hace llamadas de venta, ni campañas, ni llamadas a particulares.",
+        "en": "Sonaneo only calls businesses. It does not make sales calls, campaigns or calls to private individuals."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "conectar",
+      "text": {
+        "es": "Cómo se conecta",
+        "en": "How to connect it"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Tu asistente se conecta a Sonaneo por MCP, el protocolo que usan los asistentes de IA para usar otras herramientas. Funciona con Claude Code y con otros agentes compatibles con MCP o con skills.",
+        "en": "Your assistant connects to Sonaneo through MCP, the protocol AI assistants use to work with other tools. It works with Claude Code and with other agents that support MCP or skills."
+      }
+    },
+    {
+      "type": "list",
+      "style": "number",
+      "items": {
+        "es": [
+          "Conecta tu asistente desde Panel › Conexiones, o con la guía de sonaneo.com/docs/mcp.",
+          "Al conectarlo, eliges qué puede hacer. Para llamar necesita el permiso de llamadas por encargo.",
+          "Tu cuenta necesita plan y saldo, y tener activadas las llamadas por encargo. Tu asistente puede consultar qué falta."
+        ],
+        "en": [
+          "Connect your assistant from Dashboard › Connections, or with the guide at sonaneo.com/docs/mcp.",
+          "When you connect it, you choose what it can do. To make calls it needs the calls-on-request permission.",
+          "Your account needs a plan and balance, and calls on request switched on. Your assistant can check what is missing."
+        ]
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Los planes y las recargas los paga siempre una persona en sonaneo.com. El asistente no paga nada.",
+        "en": "Plans and top-ups are always paid by a person on sonaneo.com. The assistant does not pay for anything."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "antes-de-llamar",
+      "text": {
+        "es": "Antes de marcar, te pregunta",
+        "en": "Before dialing, it asks you"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Antes de cada llamada, tu asistente prepara el encargo: qué quieres conseguir y las preguntas que probablemente te harán del otro lado. Luego confirma contigo el número, el objetivo y lo que el agente puede decir.",
+        "en": "Before each call, your assistant prepares the request: what you want to achieve and the questions the other side will probably ask. Then it confirms with you the number, the goal and what the agent may say."
+      }
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "text": {
+        "es": "Contesta esas preguntas con lo que sepas (el número de pedido, la fecha que te va bien). Nunca le des tarjetas, contraseñas ni códigos: Sonaneo los descarta.",
+        "en": "Answer those questions with what you know (the order number, the date that works for you). Never give it cards, passwords or codes: Sonaneo discards them."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "en-la-llamada",
+      "text": {
+        "es": "Durante la llamada",
+        "en": "During the call"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "El agente de voz es un asistente de IA y se presenta como tal: dice que es una IA y de parte de quién llama. Donde la ley lo pide, avisa además de que la llamada se transcribe. Hoy llama en español y en inglés.",
+        "en": "The voice agent is an AI assistant and introduces itself as one: it says it is an AI and on whose behalf it is calling. Where the law requires it, it also says that the call is transcribed. Today it calls in Spanish and English."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Si del otro lado le preguntan algo que no sabe, puede consultarte en ese momento a través de tu asistente y seguir con tu respuesta.",
+        "en": "If the other side asks something it does not know, it can check with you at that moment through your assistant and carry on with your answer."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Este diálogo es ilustrativo, con negocios inventados.",
+        "en": "This dialogue is illustrative, with made-up businesses."
+      }
+    },
+    {
+      "type": "quote",
+      "text": {
+        "es": "Agente: «Hola, soy un asistente de IA y llamo de parte del taller Hermanos Ruiz. ¿Tienen en existencia balatas delanteras para un sedán compacto?» Refaccionaria: «Sí, nos quedan dos juegos.» Agente: «Gracias. ¿Me las pueden apartar hasta mañana a mediodía?»",
+        "en": "Agent: “Hi, I'm an AI assistant calling on behalf of Ruiz Brothers garage. Do you have front brake pads in stock for a compact sedan?” Parts store: “Yes, we have two sets left.” Agent: “Thank you. Could you hold them for us until noon tomorrow?”"
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "al-colgar",
+      "text": {
+        "es": "Lo que te devuelve",
+        "en": "What you get back"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Al terminar, tu asistente recibe el resultado: si se consiguió lo que pediste y lo que dijo el negocio. Las llamadas también quedan en tu panel, en Llamadas.",
+        "en": "When it finishes, your assistant gets the result: whether it achieved what you asked for and what the business said. The calls also show up in your dashboard, under Calls."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "por-donde-empezar",
+      "text": {
+        "es": "Por dónde empezar",
+        "en": "Where to start"
+      }
+    },
+    {
+      "type": "list",
+      "style": "number",
+      "items": {
+        "es": [
+          "Elige una llamada corta que haces cada semana, como preguntar existencias a un proveedor.",
+          "Conecta tu asistente con la guía de sonaneo.com/docs/mcp.",
+          "Pídeselo con tus palabras y revisa lo que te confirma antes de que marque."
+        ],
+        "en": [
+          "Pick a short call you make every week, such as asking a supplier about stock.",
+          "Connect your assistant with the guide at sonaneo.com/docs/mcp.",
+          "Ask for it in your own words and check what it confirms before it dials."
+        ]
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Este artículo se redactó con ayuda de inteligencia artificial y lo revisó el equipo de Sonaneo.",
+        "en": "This article was written with the help of artificial intelligence and reviewed by the Sonaneo team."
+      }
+    }
+  ],
+  "cta": {
+    "heading": {
+      "es": "Prueba Sonaneo",
+      "en": "Try Sonaneo"
+    },
+    "body": {
+      "es": "Crea tu cuenta y conecta tu asistente de IA para que haga por ti las llamadas cortas de cada semana.",
+      "en": "Create your account and connect your AI assistant so it makes your short weekly calls for you."
+    },
+    "buttonLabel": {
+      "es": "Prueba Sonaneo",
+      "en": "Try Sonaneo"
+    },
+    "buttonHref": "/registro"
+  }
+}
