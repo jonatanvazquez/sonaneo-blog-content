@@ -73,8 +73,8 @@
     {
       "type": "paragraph",
       "text": {
-        "es": "Sonaneo sólo llama a negocios. No hace llamadas de venta, ni campañas, ni llamadas a particulares.",
-        "en": "Sonaneo only calls businesses. It does not make sales calls, campaigns or calls to private individuals."
+        "es": "Sonaneo sólo llama a negocios. No hace llamadas de venta ni campañas.",
+        "en": "Sonaneo only calls businesses. It does not make sales calls or campaigns."
       }
     },
     {
@@ -152,8 +152,8 @@
     {
       "type": "paragraph",
       "text": {
-        "es": "El agente de voz es un asistente de IA y se presenta como tal: dice que es una IA y de parte de quién llama. Donde la ley lo pide, avisa además de que la llamada se transcribe. Hoy llama en español y en inglés.",
-        "en": "The voice agent is an AI assistant and introduces itself as one: it says it is an AI and on whose behalf it is calling. Where the law requires it, it also says that the call is transcribed. Today it calls in Spanish and English."
+        "es": "El agente de voz es un asistente de IA y se presenta como tal: dice que es una IA y de parte de quién llama, salvo que tu cuenta lo desactive donde la ley lo permite. Si le preguntan si es una IA, siempre dice la verdad. Donde la ley lo pide, avisa además de que la llamada se transcribe. Hoy llama en español y en inglés.",
+        "en": "The voice agent is an AI assistant and introduces itself as one: it says it is an AI and on whose behalf it is calling, unless your account turns this off where the law allows it. If asked whether it is an AI, it always tells the truth. Where the law requires it, it also says that the call is transcribed. Today it calls in Spanish and English."
       }
     },
     {
