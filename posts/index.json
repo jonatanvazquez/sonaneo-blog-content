@@ -1,6 +1,20 @@
 {
-  "generatedAt": "2026-12-14T15:24:11.266Z",
+  "generatedAt": "2026-12-15T19:37:59.567Z",
   "posts": [
+    {
+      "slug": "pedir-a-un-asistente-que-llame",
+      "category": "producto",
+      "title": {
+        "es": "Pedirle a tu asistente de IA que llame a un negocio por ti",
+        "en": "Asking your AI assistant to call a business for you"
+      },
+      "excerpt": {
+        "es": "Cómo conectar tu asistente de IA a Sonaneo para que llame a un proveedor o a otro negocio, qué confirma contigo antes de marcar y qué te devuelve al colgar.",
+        "en": "How to connect your AI assistant to Sonaneo so it can call a supplier or another business, what it confirms with you before dialing, and what it gives you back after the call."
+      },
+      "publishedAt": "2026-12-15",
+      "readingMinutes": 4
+    },
     {
       "slug": "instrucciones-del-agente",
       "category": "guias",
