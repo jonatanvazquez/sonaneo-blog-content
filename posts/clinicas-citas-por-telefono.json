@@ -1,0 +1,183 @@
+{
+  "slug": "clinicas-citas-por-telefono",
+  "category": "casos",
+  "title": {
+    "es": "Citas por teléfono en una clínica: qué puede hacer un agente de voz sin tocar datos de salud",
+    "en": "Phone appointments at a clinic: what a voice agent can do without touching health data"
+  },
+  "excerpt": {
+    "es": "Qué parte de las llamadas de un consultorio puede atender un agente de voz con IA, qué no hace nunca y cómo se evita que pida datos de salud.",
+    "en": "Which part of a practice's calls an AI voice agent can handle, what it never does and how it avoids asking for health data."
+  },
+  "publishedAt": "2026-12-17",
+  "readingMinutes": 4,
+  "author": {
+    "name": "Equipo de Sonaneo"
+  },
+  "keywords": {
+    "es": [
+      "agente de voz para clínicas",
+      "citas por teléfono",
+      "consultorio",
+      "llamadas perdidas"
+    ],
+    "en": [
+      "voice agent for clinics",
+      "phone appointments",
+      "medical practice",
+      "missed calls"
+    ]
+  },
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "En un consultorio el teléfono suena justo cuando nadie puede contestar: en plena consulta, a la hora de comer o con el consultorio ya cerrado. Casi todas esas llamadas son administrativas: horarios, precio de la consulta, cómo llegar o pedir una cita.",
+        "en": "At a medical practice the phone rings exactly when nobody can answer: in the middle of an appointment, at lunchtime or after closing. Almost all of those calls are administrative: opening hours, the price of a visit, directions or booking an appointment."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "En este artículo explicamos qué parte de esas llamadas puede atender un agente de voz con inteligencia artificial y, sobre todo, qué no hace. Hoy Sonaneo contesta en español las llamadas de WhatsApp de tu consultorio.",
+        "en": "In this article we explain which part of those calls an AI voice agent can handle and, above all, what it does not do. Today Sonaneo answers your practice's WhatsApp calls in Spanish."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "que-contesta",
+      "text": {
+        "es": "Lo que sí contesta",
+        "en": "What it does answer"
+      }
+    },
+    {
+      "type": "list",
+      "style": "bullet",
+      "items": {
+        "es": [
+          "Horarios y días de atención.",
+          "Precio de la consulta, con la información que tú le das.",
+          "Ubicación, cómo llegar y estacionamiento.",
+          "Formas de pago.",
+          "Solicitudes de cita o de cambio de cita: pregunta el día y la hora que le quedan bien a la persona y te lo deja resumido en tu panel para que tu equipo confirme."
+        ],
+        "en": [
+          "Opening hours and days.",
+          "The price of a visit, using the information you give it.",
+          "Location, directions and parking.",
+          "Payment methods.",
+          "Appointment or rescheduling requests: it asks which day and time suit the caller and leaves you a summary in your dashboard so your team can confirm."
+        ]
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "El agente no confirma citas por su cuenta: la hora final la confirma el consultorio.",
+        "en": "The agent does not confirm appointments on its own: the practice confirms the final time."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "que-no-hace",
+      "text": {
+        "es": "Lo que no hace",
+        "en": "What it does not do"
+      }
+    },
+    {
+      "type": "list",
+      "style": "bullet",
+      "items": {
+        "es": [
+          "No da consejo médico ni veterinario, diagnósticos ni indicaciones de tratamiento. Lo médico es tuyo y de tu equipo, en consulta.",
+          "No pide datos de salud: para una cita pregunta sólo el día y la hora, sin preguntar síntomas, diagnósticos ni historial. Si alguien empieza a contarlos, le dice que no hace falta por teléfono.",
+          "Si alguien habla de una urgencia, le dice que llame al número de emergencias (o al de urgencias que pongas en tu información) y te deja el recado para que tu equipo le llame. No pasa la llamada en vivo."
+        ],
+        "en": [
+          "It does not give medical or veterinary advice, diagnoses or treatment instructions. Medical matters belong to you and your team, in the appointment.",
+          "It does not ask for health data: for an appointment it only asks for the day and time, without asking about symptoms, diagnoses or medical history. If someone starts describing them, it tells them that is not needed over the phone.",
+          "If someone mentions an emergency, it tells them to call the emergency number (or the urgent-care number you add to your information) and leaves you a message so your team can call them back. It does not transfer the call live."
+        ]
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Estas reglas vienen en la información de ejemplo de la plantilla de consultorio. Si la cambias por la tuya, mantenlas.",
+        "en": "These rules come with the sample information in the practice template. If you replace it with your own, keep them."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Aun así, si quien llama cuenta algo de salud por su cuenta, puede quedar en la transcripción y en el resumen de tu panel. Por eso conviene que tu equipo revise esos resúmenes con el mismo cuidado que el resto de la información de tus pacientes.",
+        "en": "Even so, if a caller volunteers health information, it may end up in the transcript and the summary in your dashboard. That is why your team should treat those summaries with the same care as the rest of your patients' information."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "ejemplo",
+      "text": {
+        "es": "Un ejemplo",
+        "en": "An example"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Ejemplo ilustrativo, inventado: alguien llama un martes por la tarde y pregunta si atienden los sábados y cuánto cuesta la consulta. El agente le dice el horario del sábado y el precio que tienes en tu información. Luego la persona pide una cita para el sábado por la mañana, y el agente lo deja anotado para que el consultorio le confirme la hora. Si la persona pregunta si lo que tiene es grave, el agente le dice que no puede darle consejo médico y le ofrece la cita.",
+        "en": "Illustrative, made-up example: someone calls on a Tuesday afternoon and asks whether you open on Saturdays and how much a visit costs. The agent gives them the Saturday hours and the price in your information. Then the caller asks for a Saturday morning appointment, and the agent notes it so the practice can confirm the time. If the caller asks whether what they have is serious, the agent says it cannot give medical advice and offers the appointment."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "es-una-ia",
+      "text": {
+        "es": "Es un asistente de IA",
+        "en": "It is an AI assistant"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "El agente es un asistente de inteligencia artificial. Si alguien le pregunta si es una persona, siempre dice la verdad.",
+        "en": "The agent is an artificial intelligence assistant. If someone asks whether it is a person, it always tells the truth."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Esto no es asesoría legal: las reglas sobre datos de salud cambian según el país, y cada consultorio debe revisar las que le aplican.",
+        "en": "This is not legal advice: the rules on health data vary by country, and each practice should check the ones that apply to it."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Este artículo se redactó con ayuda de inteligencia artificial y lo revisó el equipo de Sonaneo.",
+        "en": "This article was written with the help of artificial intelligence and reviewed by the Sonaneo team."
+      }
+    }
+  ],
+  "cta": {
+    "heading": {
+      "es": "Prueba Sonaneo",
+      "en": "Try Sonaneo"
+    },
+    "body": {
+      "es": "Mira cómo contesta un agente con un consultorio de ejemplo y pruébalo con tus horarios, tus precios de consulta y tus políticas antes de que atienda a tus pacientes.",
+      "en": "See how an agent answers with a sample practice and try it with your hours, visit prices and policies before it answers your patients."
+    },
+    "buttonLabel": {
+      "es": "Prueba Sonaneo",
+      "en": "Try Sonaneo"
+    },
+    "buttonHref": "/clinicas"
+  }
+}
