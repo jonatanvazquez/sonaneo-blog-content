@@ -39,8 +39,8 @@
     {
       "type": "paragraph",
       "text": {
-        "es": "En este artículo explicamos qué parte de esas llamadas puede atender un agente de voz con inteligencia artificial y, sobre todo, qué no hace.",
-        "en": "In this article we explain which part of those calls an AI voice agent can handle and, above all, what it does not do."
+        "es": "En este artículo explicamos qué parte de esas llamadas puede atender un agente de voz con inteligencia artificial y, sobre todo, qué no hace. Hoy Sonaneo contesta en español las llamadas de WhatsApp de tu consultorio.",
+        "en": "In this article we explain which part of those calls an AI voice agent can handle and, above all, what it does not do. Today Sonaneo answers your practice's WhatsApp calls in Spanish."
       }
     },
     {
@@ -84,8 +84,8 @@
       "level": 2,
       "id": "que-no-hace",
       "text": {
-        "es": "Lo que no hace nunca",
-        "en": "What it never does"
+        "es": "Lo que no hace",
+        "en": "What it does not do"
       }
     },
     {
@@ -102,6 +102,13 @@
           "It does not ask for health data: for an appointment it only asks for the day and time, without asking about symptoms, diagnoses or medical history. If someone starts describing them, it tells them that is not needed over the phone.",
           "If someone mentions an emergency, it tells them to call the emergency number (or the urgent-care number you add to your information) and leaves you a message so your team can call them back. It does not transfer the call live."
         ]
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Estas reglas vienen en la información de ejemplo de la plantilla de consultorio. Si la cambias por la tuya, mantenlas.",
+        "en": "These rules come with the sample information in the practice template. If you replace it with your own, keep them."
       }
     },
     {
