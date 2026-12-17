@@ -1,6 +1,20 @@
 {
-  "generatedAt": "2026-12-15T19:37:59.567Z",
+  "generatedAt": "2026-12-17T16:24:25.441Z",
   "posts": [
+    {
+      "slug": "clinicas-citas-por-telefono",
+      "category": "casos",
+      "title": {
+        "es": "Citas por teléfono en una clínica: qué puede hacer un agente de voz sin tocar datos de salud",
+        "en": "Phone appointments at a clinic: what a voice agent can do without touching health data"
+      },
+      "excerpt": {
+        "es": "Qué parte de las llamadas de un consultorio puede atender un agente de voz con IA, qué no hace nunca y cómo se evita que pida datos de salud.",
+        "en": "Which part of a practice's calls an AI voice agent can handle, what it never does and how it avoids asking for health data."
+      },
+      "publishedAt": "2026-12-17",
+      "readingMinutes": 4
+    },
     {
       "slug": "pedir-a-un-asistente-que-llame",
       "category": "producto",
