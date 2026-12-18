@@ -1,6 +1,20 @@
 {
-  "generatedAt": "2026-12-17T16:25:30.430Z",
+  "generatedAt": "2026-12-18T18:24:39.710Z",
   "posts": [
+    {
+      "slug": "seguimiento-de-llamadas-pendientes",
+      "category": "guias",
+      "title": {
+        "es": "Llamadas que quedaron pendientes: cómo darles seguimiento sin que se pierdan",
+        "en": "Calls left pending: how to follow up without losing them"
+      },
+      "excerpt": {
+        "es": "Una rutina sencilla para que las preguntas y los recados que deja cada llamada lleguen a alguien de tu equipo y tengan respuesta, y cómo ayuda un agente de voz con IA.",
+        "en": "A simple routine so the questions and messages each call leaves behind reach someone on your team and get an answer, and how an AI voice agent helps."
+      },
+      "publishedAt": "2026-12-18",
+      "readingMinutes": 4
+    },
     {
       "slug": "clinicas-citas-por-telefono",
       "category": "casos",
