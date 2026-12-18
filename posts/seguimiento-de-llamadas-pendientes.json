@@ -1,0 +1,228 @@
+{
+  "slug": "seguimiento-de-llamadas-pendientes",
+  "category": "guias",
+  "title": {
+    "es": "Llamadas que quedaron pendientes: cómo darles seguimiento sin que se pierdan",
+    "en": "Calls left pending: how to follow up without losing them"
+  },
+  "excerpt": {
+    "es": "Una rutina sencilla para que las preguntas y los recados que deja cada llamada lleguen a alguien de tu equipo y tengan respuesta, y cómo ayuda un agente de voz con IA.",
+    "en": "A simple routine so the questions and messages each call leaves behind reach someone on your team and get an answer, and how an AI voice agent helps."
+  },
+  "publishedAt": "2026-12-18",
+  "readingMinutes": 4,
+  "author": {
+    "name": "Equipo de Sonaneo"
+  },
+  "keywords": {
+    "es": [
+      "seguimiento de llamadas",
+      "recados",
+      "atención telefónica",
+      "agente de voz"
+    ],
+    "en": [
+      "call follow-up",
+      "messages",
+      "phone service",
+      "voice agent"
+    ]
+  },
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Contestar una llamada no siempre es resolverla. Muchas terminan con «déjame revisarlo y te aviso» o con un recado para alguien que no estaba. Si nadie retoma ese pendiente, para quien llamó es como si no le hubieran contestado.",
+        "en": "Answering a call doesn't always mean solving it. Many end with \"let me check and get back to you\" or with a message for someone who wasn't there. If nobody picks up that loose end, for the caller it's as if no one had answered."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "En esta guía repasamos por qué se pierden esos pendientes, una rutina corta para darles seguimiento y qué hace un agente de voz con lo que no puede resolver.",
+        "en": "In this guide we go over why those loose ends get lost, a short routine to follow up on them and what a voice agent does with what it can't solve."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "por-que-se-pierden",
+      "text": {
+        "es": "Por qué se pierden los pendientes",
+        "en": "Why loose ends get lost"
+      }
+    },
+    {
+      "type": "list",
+      "style": "bullet",
+      "items": {
+        "es": [
+          "El recado queda en un papel, en un chat personal o en la memoria de quien contestó.",
+          "Nadie sabe a quién le toca devolver la llamada.",
+          "Falta un dato: el nombre, qué necesitaba o cómo contactarlo.",
+          "Lo urgente del día va primero y el pendiente se queda para «luego»."
+        ],
+        "en": [
+          "The message ends up on a scrap of paper, in a personal chat or in the memory of whoever answered.",
+          "Nobody knows whose job it is to call back.",
+          "A detail is missing: the name, what they needed or how to reach them.",
+          "The day's urgent work comes first and the loose end is left for \"later\"."
+        ]
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "una-rutina-sencilla",
+      "text": {
+        "es": "Una rutina sencilla",
+        "en": "A simple routine"
+      }
+    },
+    {
+      "type": "list",
+      "style": "number",
+      "items": {
+        "es": [
+          "Un solo lugar para los pendientes: una libreta, una hoja compartida o tu panel, pero siempre el mismo.",
+          "Cada pendiente con lo mínimo: quién llamó, qué necesita y cómo prefiere que le contesten.",
+          "Una persona responsable de revisarlos, con un suplente para cuando no esté.",
+          "Una hora fija para hacerlo, por ejemplo al abrir y después de comer.",
+          "Al contestar, se marca como resuelto. Si la respuesta sirve para otras llamadas, se apunta para la próxima vez."
+        ],
+        "en": [
+          "One single place for loose ends: a notebook, a shared sheet or your dashboard, but always the same one.",
+          "Each loose end with the minimum: who called, what they need and how they prefer to get an answer.",
+          "One person in charge of reviewing them, with a backup for when they're away.",
+          "A set time to do it, for example at opening and after lunch.",
+          "Once answered, it's marked as solved. If the answer is useful for other calls, it's written down for next time."
+        ]
+      }
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "text": {
+        "es": "Cuando devuelvas la llamada o escribas, empieza por recordar qué te preguntaron («Te escribo por lo que preguntaste ayer del servicio a domicilio»). Así la persona sabe enseguida de qué se trata.",
+        "en": "When you call back or write, start by recalling what they asked (\"I'm writing about your question yesterday on home delivery\"). That way the person knows right away what it's about."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "con-un-agente-de-voz",
+      "text": {
+        "es": "Si contesta un agente de voz",
+        "en": "If a voice agent answers"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Un agente de voz también deja pendientes: preguntas que no sabe responder porque nadie se lo ha dicho. En Sonaneo es un asistente de inteligencia artificial y, cuando no sabe algo, no lo inventa.",
+        "en": "A voice agent also leaves loose ends: questions it can't answer because nobody has told it. At Sonaneo it is an artificial intelligence assistant and, when it doesn't know something, it doesn't make it up."
+      }
+    },
+    {
+      "type": "list",
+      "style": "bullet",
+      "items": {
+        "es": [
+          "Le dice a quien llama que su pregunta queda anotada.",
+          "Al colgar, te llega un correo con lo que preguntó, el resumen y el enlace a la llamada en tu panel.",
+          "En la lista de llamadas del panel puedes ver sólo las que piden seguimiento.",
+          "Tú le contestas a la persona, y si nos cuentas la respuesta en Configurar, tu agente ya la sabrá la próxima vez."
+        ],
+        "en": [
+          "It tells the caller that their question has been noted.",
+          "After the call, you get an email with what they asked, the summary and the link to the call in your dashboard.",
+          "In the dashboard's call list you can see only the ones that ask for follow-up.",
+          "You answer the person, and if you tell us the answer in Configure, your agent will know it next time."
+        ]
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Con eso, la rutina de arriba se vuelve más corta: los pendientes ya llegan juntos y con sus datos, y cada respuesta que agregas hace que haya menos la semana siguiente.",
+        "en": "With that, the routine above gets shorter: loose ends arrive together and with their details, and each answer you add means fewer of them the following week."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "ejemplo",
+      "text": {
+        "es": "Un ejemplo",
+        "en": "An example"
+      }
+    },
+    {
+      "type": "quote",
+      "text": {
+        "es": "Quien llama: «¿Hacen pedidos para eventos de cincuenta personas?» Agente: «Hola, soy el asistente de IA de la panadería. Eso no lo tengo confirmado. Queda anotada tu pregunta y el equipo te contesta.»",
+        "en": "Caller: \"Do you take orders for events of fifty people?\" Agent: \"Hi, I'm the bakery's AI assistant. I don't have that confirmed. Your question has been noted and the team will get back to you.\""
+      },
+      "attribution": {
+        "es": "Diálogo ilustrativo, inventado para este artículo",
+        "en": "Illustrative dialogue, made up for this article"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Al día siguiente, quien revisa los pendientes contesta y agrega la respuesta: «Sí, con tres días de anticipación». La siguiente persona que pregunte ya la oye del agente.",
+        "en": "The next day, whoever reviews the loose ends answers and adds the reply: \"Yes, with three days' notice\". The next person who asks hears it from the agent."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "por-donde-empezar",
+      "text": {
+        "es": "Por dónde empezar",
+        "en": "Where to start"
+      }
+    },
+    {
+      "type": "list",
+      "style": "number",
+      "items": {
+        "es": [
+          "Elige el lugar único donde van a quedar los pendientes.",
+          "Decide quién los revisa, quién lo suple y a qué horas.",
+          "Revisa los pendientes de la última semana y apunta las preguntas que más se repiten.",
+          "Si usas un agente de voz, agrégale esas respuestas y pruébalo antes de dejarlo contestar a tus clientes."
+        ],
+        "en": [
+          "Choose the single place where loose ends will be kept.",
+          "Decide who reviews them, who covers for them and at what times.",
+          "Go over the last week's loose ends and write down the questions that come up most.",
+          "If you use a voice agent, add those answers to it and try it before letting it answer your customers."
+        ]
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Este artículo se redactó con ayuda de inteligencia artificial y lo revisó el equipo de Sonaneo.",
+        "en": "This article was written with the help of artificial intelligence and reviewed by the Sonaneo team."
+      }
+    }
+  ],
+  "cta": {
+    "heading": {
+      "es": "Prueba Sonaneo",
+      "en": "Try Sonaneo"
+    },
+    "body": {
+      "es": "Configura tu agente con tus preguntas frecuentes y el correo donde quieres recibir lo que no sepa, y pruébalo antes de que conteste a tus clientes.",
+      "en": "Set up your agent with your frequent questions and the email where you want to get what it doesn't know, and try it before it answers your customers."
+    },
+    "buttonLabel": {
+      "es": "Prueba Sonaneo",
+      "en": "Try Sonaneo"
+    },
+    "buttonHref": "/registro"
+  }
+}
