@@ -1,0 +1,216 @@
+{
+  "slug": "medir-llamadas-perdidas",
+  "category": "guias",
+  "title": {
+    "es": "Cuántas llamadas pierde tu negocio: cómo medirlo en una semana",
+    "en": "How many calls does your business miss? How to measure it in one week"
+  },
+  "excerpt": {
+    "es": "Un método sencillo para contar las llamadas que nadie contesta, ver a qué horas pasan y decidir qué hacer con ellas, con o sin un agente de voz con IA.",
+    "en": "A simple method to count the calls nobody answers, see at what times they happen and decide what to do about them, with or without an AI voice agent."
+  },
+  "publishedAt": "2026-12-19",
+  "readingMinutes": 4,
+  "author": {
+    "name": "Equipo de Sonaneo"
+  },
+  "keywords": {
+    "es": [
+      "llamadas perdidas",
+      "atención telefónica",
+      "horario",
+      "agente de voz"
+    ],
+    "en": [
+      "missed calls",
+      "phone service",
+      "business hours",
+      "voice agent"
+    ]
+  },
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Casi todos los negocios sienten que pierden llamadas, pero pocos saben cuántas. Sin ese número es difícil decidir si hace falta otra persona en el teléfono, cambiar el horario o probar un agente de voz.",
+        "en": "Almost every business feels it misses calls, but few know how many. Without that number it's hard to decide whether you need another person on the phone, different hours or to try a voice agent."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "En esta guía proponemos medirlo durante una semana con lo que ya tienes: el registro de tu teléfono y una hoja sencilla.",
+        "en": "In this guide we suggest measuring it for one week with what you already have: your phone's call log and a simple sheet."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "que-cuenta-como-perdida",
+      "text": {
+        "es": "Qué cuenta como llamada perdida",
+        "en": "What counts as a missed call"
+      }
+    },
+    {
+      "type": "list",
+      "style": "bullet",
+      "items": {
+        "es": [
+          "La que sonó y nadie contestó.",
+          "La que entró mientras la línea estaba ocupada, si tu teléfono la registra.",
+          "La que colgó en espera antes de que alguien la atendiera.",
+          "La que llegó fuera de horario."
+        ],
+        "en": [
+          "One that rang and nobody answered.",
+          "One that came in while the line was busy, if your phone logs it.",
+          "One where the caller hung up on hold before anyone took it.",
+          "One that came in after hours."
+        ]
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Una persona que llama dos veces seguidas cuenta como una sola. Lo que importa es cuántas personas se quedaron sin respuesta.",
+        "en": "Someone who calls twice in a row counts as one. What matters is how many people were left without an answer."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "la-semana-de-medicion",
+      "text": {
+        "es": "La semana de medición",
+        "en": "The measuring week"
+      }
+    },
+    {
+      "type": "list",
+      "style": "number",
+      "items": {
+        "es": [
+          "Elige una semana normal, sin feriados ni promociones especiales.",
+          "Al cerrar cada día, revisa el registro de llamadas del teléfono o del conmutador.",
+          "Apunta en la hoja cada llamada perdida: día, hora y si después la devolviste.",
+          "Si una misma persona insistió, anota sólo la primera vez.",
+          "Al final de la semana, suma las perdidas y compáralas con el total de llamadas que entraron."
+        ],
+        "en": [
+          "Pick a normal week, without holidays or special promotions.",
+          "At the end of each day, go over the call log on your phone or switchboard.",
+          "Write down each missed call on the sheet: day, time and whether you called back later.",
+          "If the same person kept trying, note only the first time.",
+          "At the end of the week, add up the missed calls and compare them with the total calls that came in."
+        ]
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "como-leer-los-numeros",
+      "text": {
+        "es": "Cómo leer los números",
+        "en": "How to read the numbers"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Más que el total, fíjate en cuándo se pierden. Agrupa las llamadas perdidas por franja de horario: primera hora, mediodía, tarde y fuera de horario.",
+        "en": "More than the total, look at when they're missed. Group the missed calls by time slot: early morning, midday, afternoon and after hours."
+      }
+    },
+    {
+      "type": "list",
+      "style": "bullet",
+      "items": {
+        "es": [
+          "Si se concentran en una o dos horas del día, el problema son los picos: llegan más llamadas de las que una persona puede atender.",
+          "Si se reparten durante todo el día, quien contesta tiene otras tareas que lo alejan del teléfono.",
+          "Si muchas son fuera de horario, hay clientes que te buscan cuando ya cerraste.",
+          "Si devolviste pocas, el problema no es sólo contestar: también es dar seguimiento."
+        ],
+        "en": [
+          "If they're bunched into one or two hours of the day, the problem is peaks: more calls come in than one person can handle.",
+          "If they're spread across the day, whoever answers has other tasks that take them away from the phone.",
+          "If many are after hours, some customers look for you once you've closed.",
+          "If you called few of them back, the problem isn't only answering: it's also following up."
+        ]
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "que-hacer-con-el-resultado",
+      "text": {
+        "es": "Qué hacer con el resultado",
+        "en": "What to do with the result"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Cada patrón tiene una respuesta distinta. Para los picos, puede bastar con que otra persona apoye en esas horas. Para las tareas que alejan del teléfono, conviene dejar un rato fijo sólo para llamadas. Para las de fuera de horario, al menos un mensaje claro con tu horario y cómo dejar un recado.",
+        "en": "Each pattern has a different answer. For peaks, it may be enough for someone else to help at those times. For tasks that take people away from the phone, set aside a fixed slot just for calls. For after-hours calls, at least a clear message with your hours and how to leave a message."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Un agente de voz con IA es otra opción: contesta las llamadas que tu equipo no alcanza, responde con la información que le diste y toma el recado de lo que no sabe. En Sonaneo cada llamada queda en tu panel con un resumen, así que la siguiente medición la tienes sin hoja.",
+        "en": "An AI voice agent is another option: it answers the calls your team can't get to, replies with the information you gave it and takes a message for what it doesn't know. In Sonaneo each call is kept in your panel with a summary, so you have your next measurement without a sheet."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "por-donde-empezar",
+      "text": {
+        "es": "Por dónde empezar",
+        "en": "Where to start"
+      }
+    },
+    {
+      "type": "list",
+      "style": "number",
+      "items": {
+        "es": [
+          "Prepara la hoja con cuatro columnas: día, hora, franja y si la devolviste.",
+          "Decide quién revisa el registro cada día y a qué hora.",
+          "Mide una semana completa antes de cambiar nada.",
+          "Elige una sola mejora para la franja con más pérdidas y vuelve a medir la semana siguiente."
+        ],
+        "en": [
+          "Set up the sheet with four columns: day, time, time slot and whether you called back.",
+          "Decide who checks the log each day and at what time.",
+          "Measure a full week before changing anything.",
+          "Pick one improvement for the time slot with the most misses and measure again the following week."
+        ]
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Este artículo se redactó con ayuda de inteligencia artificial y lo revisó el equipo de Sonaneo.",
+        "en": "This article was written with the help of artificial intelligence and reviewed by the Sonaneo team."
+      }
+    }
+  ],
+  "cta": {
+    "heading": {
+      "es": "Prueba Sonaneo",
+      "en": "Try Sonaneo"
+    },
+    "body": {
+      "es": "Configura tu agente con tu horario y tus preguntas frecuentes, y pruébalo antes de que conteste a tus clientes.",
+      "en": "Set up your agent with your hours and your frequent questions, and try it before it answers your customers."
+    },
+    "buttonLabel": {
+      "es": "Prueba Sonaneo",
+      "en": "Try Sonaneo"
+    },
+    "buttonHref": "/registro"
+  }
+}

@@ -1,6 +1,20 @@
 {
-  "generatedAt": "2026-12-18T18:24:39.710Z",
+  "generatedAt": "2026-12-19T20:23:52.013Z",
   "posts": [
+    {
+      "slug": "medir-llamadas-perdidas",
+      "category": "guias",
+      "title": {
+        "es": "Cuántas llamadas pierde tu negocio: cómo medirlo en una semana",
+        "en": "How many calls does your business miss? How to measure it in one week"
+      },
+      "excerpt": {
+        "es": "Un método sencillo para contar las llamadas que nadie contesta, ver a qué horas pasan y decidir qué hacer con ellas, con o sin un agente de voz con IA.",
+        "en": "A simple method to count the calls nobody answers, see at what times they happen and decide what to do about them, with or without an AI voice agent."
+      },
+      "publishedAt": "2026-12-19",
+      "readingMinutes": 4
+    },
     {
       "slug": "seguimiento-de-llamadas-pendientes",
       "category": "guias",
