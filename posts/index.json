@@ -1,6 +1,20 @@
 {
-  "generatedAt": "2026-12-19T20:23:52.013Z",
+  "generatedAt": "2026-12-20T22:24:18.403Z",
   "posts": [
+    {
+      "slug": "restaurante-pedidos-y-reservas",
+      "category": "casos",
+      "title": {
+        "es": "Pedidos y reservaciones por teléfono en un restaurante: qué dejar escrito para no perder llamadas",
+        "en": "Phone orders and reservations at a restaurant: what to write down so you don't lose calls"
+      },
+      "excerpt": {
+        "es": "Qué preguntan quienes llaman a un restaurante, qué datos tomar en un pedido para llevar o una reservación, qué decide siempre el equipo y qué puede contestar un agente de voz con IA.",
+        "en": "What people ask when they call a restaurant, what details to take for a takeout order or a reservation, what the team always decides and what an AI voice agent can answer."
+      },
+      "publishedAt": "2026-12-20",
+      "readingMinutes": 4
+    },
     {
       "slug": "medir-llamadas-perdidas",
       "category": "guias",
