@@ -1,0 +1,251 @@
+{
+  "slug": "restaurante-pedidos-y-reservas",
+  "category": "casos",
+  "title": {
+    "es": "Pedidos y reservaciones por teléfono en un restaurante: qué dejar escrito para no perder llamadas",
+    "en": "Phone orders and reservations at a restaurant: what to write down so you don't lose calls"
+  },
+  "excerpt": {
+    "es": "Qué preguntan quienes llaman a un restaurante, qué datos tomar en un pedido para llevar o una reservación, qué decide siempre el equipo y qué puede contestar un agente de voz con IA.",
+    "en": "What people ask when they call a restaurant, what details to take for a takeout order or a reservation, what the team always decides and what an AI voice agent can answer."
+  },
+  "publishedAt": "2026-12-20",
+  "readingMinutes": 4,
+  "author": {
+    "name": "Equipo de Sonaneo"
+  },
+  "keywords": {
+    "es": [
+      "restaurante",
+      "pedidos para llevar",
+      "reservaciones",
+      "llamadas",
+      "agente de voz"
+    ],
+    "en": [
+      "restaurant",
+      "takeout orders",
+      "reservations",
+      "calls",
+      "voice agent"
+    ]
+  },
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "En un restaurante, el teléfono suena justo cuando hay más trabajo: a la hora de la comida y en la cena. Quien contesta deja la caja o el salón, y si nadie alcanza, la persona que quería pedir o reservar llama a otro lugar.",
+        "en": "At a restaurant, the phone rings exactly when it's busiest: at lunch and at dinner. Whoever answers leaves the till or the floor, and if nobody gets to it, the person who wanted to order or book calls somewhere else."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Aquí tienes lo que más se pregunta, qué datos conviene tomar en cada llamada y dónde está el límite de lo que puede hacer un agente de voz.",
+        "en": "Here is what people ask most, what details are worth taking on each call and where the limit is on what a voice agent can do."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "lo-que-preguntan",
+      "text": {
+        "es": "Lo que preguntan casi siempre",
+        "en": "What they almost always ask"
+      }
+    },
+    {
+      "type": "list",
+      "style": "number",
+      "items": {
+        "es": [
+          "¿A qué hora abren y cierran? Tu horario de cada día, también los festivos.",
+          "¿Dónde están y hay estacionamiento? Referencias claras, como las darías en la puerta.",
+          "¿Qué hay en el menú y cuánto cuesta? Tus platillos y precios de hoy, y si tienes menú del día.",
+          "¿Hacen pedidos para llevar o a domicilio? Hasta qué hora, en qué zona y si hay un pedido mínimo.",
+          "¿Puedo reservar mesa? Para cuántas personas, qué días y con cuánta anticipación.",
+          "¿Cómo puedo pagar? Efectivo, tarjeta o transferencia, tal como lo aceptas."
+        ],
+        "en": [
+          "What time do you open and close? Your hours for each day, holidays included.",
+          "Where are you and is there parking? Clear directions, the way you would give them at the door.",
+          "What's on the menu and how much is it? Today's dishes and prices, and whether you have a set menu of the day.",
+          "Do you do takeout or delivery? Until what time, in which area and whether there's a minimum order.",
+          "Can I book a table? For how many people, on which days and how far in advance.",
+          "How can I pay? Cash, card or transfer, the way you accept them."
+        ]
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Si esas respuestas están escritas en un solo lugar, cualquiera del equipo contesta igual, y quien llama recibe la misma información hable con quien hable.",
+        "en": "If those answers are written down in one place, anyone on the team answers the same way, and the caller gets the same information whoever they talk to."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "datos-de-cada-llamada",
+      "text": {
+        "es": "Qué datos tomar en cada llamada",
+        "en": "What details to take on each call"
+      }
+    },
+    {
+      "type": "list",
+      "style": "bullet",
+      "items": {
+        "es": [
+          "Pedido para llevar: qué platillos y cuántos, a qué hora pasa a recogerlo y un nombre para el pedido.",
+          "A domicilio: además, la zona o colonia y una referencia para encontrar el lugar.",
+          "Reservación: día, hora, cuántas personas y si es para una ocasión especial.",
+          "En todos: cómo contestarle si hay que confirmar algo."
+        ],
+        "en": [
+          "Takeout order: which dishes and how many, what time they'll pick it up and a name for the order.",
+          "Delivery: also the area or neighbourhood and a landmark to find the place.",
+          "Reservation: day, time, how many people and whether it's for a special occasion.",
+          "For all of them: how to get back to them if something needs confirming."
+        ]
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "lo-que-decide-el-equipo",
+      "text": {
+        "es": "Lo que decide siempre el equipo",
+        "en": "What the team always decides"
+      }
+    },
+    {
+      "type": "list",
+      "style": "bullet",
+      "items": {
+        "es": [
+          "Confirmar la mesa o la hora de entrega: lo hace quien ve el salón y la cocina.",
+          "Preguntas sobre ingredientes de un platillo: las contesta la cocina, nunca se adivinan.",
+          "Cobrar o pedir datos de tarjeta: nunca por una llamada que contesta otra persona o un agente.",
+          "Cambios al menú, promociones o excepciones: los decide el restaurante."
+        ],
+        "en": [
+          "Confirming the table or the delivery time: done by whoever sees the dining room and the kitchen.",
+          "Questions about a dish's ingredients: answered by the kitchen, never guessed.",
+          "Taking payment or asking for card details: never on a call answered by someone else or by an agent.",
+          "Menu changes, promotions or exceptions: decided by the restaurant."
+        ]
+      }
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "text": {
+        "es": "Contesta con tu menú y tus horarios de hoy y nada más. Si algo no está escrito, es mejor decir «lo anoto y el equipo te confirma» que adivinar.",
+        "en": "Answer with today's menu and hours and nothing more. If something isn't written down, it is better to say \"I'll note it and the team will confirm\" than to guess."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "con-un-agente-de-voz",
+      "text": {
+        "es": "Si contesta un agente de voz",
+        "en": "If a voice agent answers"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Cuando el equipo no alcanza el teléfono, un agente de voz puede contestar estas preguntas. En Sonaneo es un asistente de inteligencia artificial: si le preguntan, dice la verdad y, donde la ley lo pide, avisa de que es IA y de que la llamada se transcribe.",
+        "en": "When the team can't get to the phone, a voice agent can answer these questions. At Sonaneo it is an artificial intelligence assistant: if asked, it tells the truth and, where the law requires it, it says that it is an AI and that the call is transcribed."
+      }
+    },
+    {
+      "type": "list",
+      "style": "bullet",
+      "items": {
+        "es": [
+          "Da tu horario, tu ubicación, tu menú y tus precios con la información que tú le pones. Si algo no está en lo que le pusiste, lo anota para que el equipo conteste, en vez de adivinar.",
+          "Toma el recado del pedido o de la reservación y te lo deja con un resumen en tu panel para que el equipo lo confirme.",
+          "No ve tu salón ni tu cocina, no aparta mesas y no toma pagos."
+        ],
+        "en": [
+          "It gives your hours, your location, your menu and your prices using the information you give it. If something isn't in what you gave it, it notes it for the team to answer instead of guessing.",
+          "It takes the message for the order or the reservation and leaves it with a summary in your dashboard for the team to confirm.",
+          "It doesn't see your dining room or your kitchen, doesn't hold tables and doesn't take payments."
+        ]
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "ejemplo",
+      "text": {
+        "es": "Un ejemplo",
+        "en": "An example"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Este diálogo es ilustrativo, no de una llamada real.",
+        "en": "This dialogue is illustrative, not from a real call."
+      }
+    },
+    {
+      "type": "quote",
+      "text": {
+        "es": "Quien llama: «¿Puedo reservar para seis el sábado a las nueve?» Agente: «Hola, soy el asistente de IA del restaurante. Te dejo anotada la reservación para seis personas el sábado a las nueve, y el equipo te confirma la mesa en cuanto la revise.»",
+        "en": "Caller: \"Can I book for six on Saturday at nine?\" Agent: \"Hi, I'm the restaurant's AI assistant. I'll note the reservation for six people on Saturday at nine, and the team will confirm the table as soon as they check.\""
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "por-donde-empezar",
+      "text": {
+        "es": "Por dónde empezar",
+        "en": "Where to start"
+      }
+    },
+    {
+      "type": "list",
+      "style": "number",
+      "items": {
+        "es": [
+          "Escribe las respuestas a las preguntas de la lista, con tu menú, precios y horarios de hoy.",
+          "Decide quién revisa los pedidos y las reservaciones y cómo se le contesta a quien llamó.",
+          "Prueba el agente tú mismo antes de dejarlo contestar a tus clientes."
+        ],
+        "en": [
+          "Write down the answers to the questions on the list, with today's menu, prices and hours.",
+          "Decide who reviews orders and reservations and how the caller gets an answer.",
+          "Try the agent yourself before letting it answer your customers."
+        ]
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Este artículo se redactó con ayuda de inteligencia artificial y lo revisó el equipo de Sonaneo.",
+        "en": "This article was written with the help of artificial intelligence and reviewed by the Sonaneo team."
+      }
+    }
+  ],
+  "cta": {
+    "heading": {
+      "es": "Prueba Sonaneo",
+      "en": "Try Sonaneo"
+    },
+    "body": {
+      "es": "Pruébalo con tu menú, tus horarios y tus reglas antes de que atienda a tus clientes.",
+      "en": "Try it with your menu, your hours and your rules before it answers your customers."
+    },
+    "buttonLabel": {
+      "es": "Prueba Sonaneo",
+      "en": "Try Sonaneo"
+    },
+    "buttonHref": "/registro"
+  }
+}
