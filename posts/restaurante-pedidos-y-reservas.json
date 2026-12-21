@@ -166,12 +166,12 @@
       "style": "bullet",
       "items": {
         "es": [
-          "Da tu horario, tu ubicación, tu menú y tus precios con la información que tú le pones. Lo que no sabe, no lo inventa.",
+          "Da tu horario, tu ubicación, tu menú y tus precios con la información que tú le pones. Si algo no está en lo que le pusiste, lo anota para que el equipo conteste, en vez de adivinar.",
           "Toma el recado del pedido o de la reservación y te lo deja con un resumen en tu panel para que el equipo lo confirme.",
           "No ve tu salón ni tu cocina, no aparta mesas y no toma pagos."
         ],
         "en": [
-          "It gives your hours, your location, your menu and your prices using the information you give it. What it doesn't know, it doesn't make up.",
+          "It gives your hours, your location, your menu and your prices using the information you give it. If something isn't in what you gave it, it notes it for the team to answer instead of guessing.",
           "It takes the message for the order or the reservation and leaves it with a summary in your dashboard for the team to confirm.",
           "It doesn't see your dining room or your kitchen, doesn't hold tables and doesn't take payments."
         ]
