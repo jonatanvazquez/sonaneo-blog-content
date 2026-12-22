@@ -228,6 +228,13 @@
     {
       "type": "paragraph",
       "text": {
+        "es": "Pregúntale también «¿abren hoy?». Por ahora el agente no sabe qué día es, así que contesta mejor si le dicen la fecha.",
+        "en": "Also ask it \"are you open today?\". For now the agent doesn't know what day it is, so it answers better if the caller gives the date."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
         "es": "Este artículo se redactó con ayuda de inteligencia artificial y lo revisó el equipo de Sonaneo.",
         "en": "This article was written with the help of artificial intelligence and reviewed by the Sonaneo team."
       }
