@@ -1,6 +1,20 @@
 {
-  "generatedAt": "2026-12-21T03:45:48.337Z",
+  "generatedAt": "2026-12-22T15:24:01.327Z",
   "posts": [
+    {
+      "slug": "telefono-en-dias-festivos",
+      "category": "guias",
+      "title": {
+        "es": "Días festivos y vacaciones: cómo preparar el teléfono de tu negocio",
+        "en": "Holidays and time off: how to get your business phone ready"
+      },
+      "excerpt": {
+        "es": "Qué decidir antes de un festivo, qué debe oír quien llama, dónde cambiar tu horario y cómo volver a la normalidad después, con o sin un agente de voz con IA.",
+        "en": "What to decide before a holiday, what callers should hear, where to change your hours and how to get back to normal afterwards, with or without an AI voice agent."
+      },
+      "publishedAt": "2026-12-22",
+      "readingMinutes": 4
+    },
     {
       "slug": "restaurante-pedidos-y-reservas",
       "category": "casos",

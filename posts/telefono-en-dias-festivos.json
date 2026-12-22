@@ -1,0 +1,251 @@
+{
+  "slug": "telefono-en-dias-festivos",
+  "category": "guias",
+  "title": {
+    "es": "Días festivos y vacaciones: cómo preparar el teléfono de tu negocio",
+    "en": "Holidays and time off: how to get your business phone ready"
+  },
+  "excerpt": {
+    "es": "Qué decidir antes de un festivo, qué debe oír quien llama, dónde cambiar tu horario y cómo volver a la normalidad después, con o sin un agente de voz con IA.",
+    "en": "What to decide before a holiday, what callers should hear, where to change your hours and how to get back to normal afterwards, with or without an AI voice agent."
+  },
+  "publishedAt": "2026-12-22",
+  "readingMinutes": 4,
+  "author": {
+    "name": "Equipo de Sonaneo"
+  },
+  "keywords": {
+    "es": [
+      "días festivos",
+      "horario especial",
+      "vacaciones",
+      "atención telefónica",
+      "agente de voz"
+    ],
+    "en": [
+      "holidays",
+      "special hours",
+      "time off",
+      "phone answering",
+      "voice agent"
+    ]
+  },
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "En Navidad, fin de año o un puente, mucha gente llama sólo para saber si abres. Si nadie contesta, o si contesta un mensaje con el horario de siempre, esa persona no sabe si ir, si esperar o si llamar a otro lugar.",
+        "en": "At Christmas, New Year or on a long weekend, many people call just to find out whether you're open. If nobody answers, or a message gives your usual hours, that person doesn't know whether to come, wait or call somewhere else."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Prepararlo lleva poco tiempo si lo haces antes de cerrar. Esta es una lista para hacerlo sin que se te pase nada importante.",
+        "en": "Getting ready takes little time if you do it before you close. Here is a list to help you do it without missing anything important."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "que-decidir",
+      "text": {
+        "es": "Qué decidir antes del festivo",
+        "en": "What to decide before the holiday"
+      }
+    },
+    {
+      "type": "list",
+      "style": "number",
+      "items": {
+        "es": [
+          "Qué días cierras y qué días abres con otro horario, con su fecha exacta.",
+          "Hasta cuándo recibes pedidos, citas o trabajos antes de cerrar.",
+          "Qué sigue funcionando mientras tanto: entregas, guardias o nada.",
+          "Quién revisa los recados y qué día se contestan."
+        ],
+        "en": [
+          "Which days you close and which days you open with different hours, with the exact date.",
+          "Until when you take orders, appointments or jobs before closing.",
+          "What keeps running in the meantime: deliveries, on-call staff or nothing.",
+          "Who checks the messages and on which day they get an answer."
+        ]
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "que-debe-oir",
+      "text": {
+        "es": "Qué debe oír quien llama",
+        "en": "What callers should hear"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Un buen mensaje de festivo contesta tres preguntas: si están abiertos, cuándo vuelven y qué hacer mientras tanto. Puedes adaptar este ejemplo a tu buzón de voz:",
+        "en": "A good holiday message answers three questions: whether you're open, when you're back and what to do in the meantime. You can adapt this example for your voicemail:"
+      }
+    },
+    {
+      "type": "quote",
+      "text": {
+        "es": "«Gracias por llamar. Cerramos el jueves 24 y el viernes 25 de diciembre, y volvemos el sábado 26 a las 10 de la mañana. Deja tu nombre y qué necesitas, y te contestamos ese día.»",
+        "en": "\"Thank you for calling. We are closed on Thursday, December 24 and Friday, December 25, and we're back on Saturday, December 26 at 10 a.m. Leave your name and what you need, and we'll get back to you that day.\""
+      },
+      "attribution": {
+        "es": "Mensaje ilustrativo, inventado para este artículo",
+        "en": "Illustrative message, made up for this article"
+      }
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "text": {
+        "es": "Di siempre el día y la fecha. «Volvemos el lunes» o «mañana cerramos» confunde a quien llama otro día; «volvemos el lunes 4 de enero» se entiende siempre.",
+        "en": "Always say the day and the date. \"We're back on Monday\" or \"we're closed tomorrow\" confuses anyone who calls on another day; \"we're back on Monday, January 4\" is always clear."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "donde-cambiarlo",
+      "text": {
+        "es": "Dónde cambiar tu horario",
+        "en": "Where to change your hours"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "El teléfono es sólo uno de los lugares donde la gente mira. Si cada uno dice una cosa, recibes más llamadas, no menos.",
+        "en": "The phone is only one of the places people check. If each one says something different, you get more calls, not fewer."
+      }
+    },
+    {
+      "type": "list",
+      "style": "bullet",
+      "items": {
+        "es": [
+          "El mensaje de tu buzón o de tu conmutador.",
+          "Tu ficha en los mapas y tu página web.",
+          "Tus redes sociales y tu mensaje automático de WhatsApp, si lo usas.",
+          "Un aviso en la puerta, con las mismas fechas.",
+          "La información de tu agente de voz, si tienes uno."
+        ],
+        "en": [
+          "Your voicemail or phone system greeting.",
+          "Your maps listing and your website.",
+          "Your social media and your automatic WhatsApp message, if you use one.",
+          "A notice on the door, with the same dates.",
+          "Your voice agent's information, if you have one."
+        ]
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "con-un-agente-de-voz",
+      "text": {
+        "es": "Si contesta un agente de voz",
+        "en": "If a voice agent answers"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Un agente de voz puede seguir contestando mientras tu equipo descansa. En Sonaneo es un asistente de inteligencia artificial: si le preguntan, dice la verdad y, donde la ley lo pide, avisa de que es IA y de que la llamada se transcribe.",
+        "en": "A voice agent can keep answering while your team rests. At Sonaneo it is an artificial intelligence assistant: if asked, it tells the truth and, where the law requires it, it says that it is an AI and that the call is transcribed."
+      }
+    },
+    {
+      "type": "list",
+      "style": "bullet",
+      "items": {
+        "es": [
+          "Contesta con el horario que tú escribes en tu panel, en «Tu agente». El cambio vale desde la siguiente llamada.",
+          "No conoce tus festivos por su cuenta. Escríbelos con día y fecha, y di también cuándo vuelves.",
+          "Si le preguntan algo que no está en lo que le pusiste, lo anota para tu equipo en vez de adivinar.",
+          "Cada llamada queda en tu panel con su resumen, para que al volver sepas qué hay pendiente."
+        ],
+        "en": [
+          "It answers with the hours you write in your dashboard, under \"Your agent\". The change applies from the next call.",
+          "It doesn't know your holidays on its own. Write them with the day and the date, and also say when you're back.",
+          "If someone asks something that isn't in what you gave it, it notes it for your team instead of guessing.",
+          "Every call is in your dashboard with its summary, so when you're back you know what is pending."
+        ]
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Un ejemplo de cómo escribirlo: «Lunes a sábado de 10 a 19. Jueves 24 y viernes 25 de diciembre de 2026: cerrado. Jueves 31 de diciembre de 2026: abierto de 10 a 14. Viernes 1 de enero de 2027: cerrado. Desde el sábado 2 de enero de 2027, horario normal».",
+        "en": "An example of how to write it: \"Monday to Saturday, 10 to 7. Thursday, December 24 and Friday, December 25, 2026: closed. Thursday, December 31, 2026: open from 10 to 2. Friday, January 1, 2027: closed. From Saturday, January 2, 2027, normal hours\"."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "al-volver",
+      "text": {
+        "es": "Al volver",
+        "en": "When you're back"
+      }
+    },
+    {
+      "type": "list",
+      "style": "number",
+      "items": {
+        "es": [
+          "Revisa primero los recados y las llamadas perdidas, y contesta por orden de urgencia.",
+          "Quita las fechas que ya pasaron de todos los lugares donde las pusiste.",
+          "Apunta qué preguntó la gente esos días: es tu lista para el próximo festivo."
+        ],
+        "en": [
+          "Go through the messages and missed calls first, and answer them in order of urgency.",
+          "Remove the dates that have passed from every place where you put them.",
+          "Write down what people asked on those days: it's your list for the next holiday."
+        ]
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "prueba-antes",
+      "text": {
+        "es": "Haz una prueba antes de irte",
+        "en": "Run a test before you leave"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Llama a tu propio número desde otro teléfono y escucha lo que oiría un cliente. Si tienes un agente de voz, pregúntale por una fecha concreta, por ejemplo «¿abren el 31 de diciembre?», y comprueba que contesta lo que escribiste.",
+        "en": "Call your own number from another phone and listen to what a customer would hear. If you have a voice agent, ask it about a specific date, for example \"are you open on December 31?\", and check that it answers what you wrote."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Este artículo se redactó con ayuda de inteligencia artificial y lo revisó el equipo de Sonaneo.",
+        "en": "This article was written with the help of artificial intelligence and reviewed by the Sonaneo team."
+      }
+    }
+  ],
+  "cta": {
+    "heading": {
+      "es": "Prueba Sonaneo",
+      "en": "Try Sonaneo"
+    },
+    "body": {
+      "es": "Escribe tu horario y tus días festivos, y pruébalo antes de que atienda a tus clientes.",
+      "en": "Write your hours and your holidays, and try it before it answers your customers."
+    },
+    "buttonLabel": {
+      "es": "Prueba Sonaneo",
+      "en": "Try Sonaneo"
+    },
+    "buttonHref": "/registro"
+  }
+}
