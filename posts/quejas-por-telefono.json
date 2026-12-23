@@ -1,0 +1,264 @@
+{
+  "slug": "quejas-por-telefono",
+  "category": "guias",
+  "title": {
+    "es": "Cómo atender una queja por teléfono: qué decir, qué anotar y qué no prometer",
+    "en": "How to handle a complaint by phone: what to say, what to write down and what not to promise"
+  },
+  "excerpt": {
+    "es": "Un guion corto para contestar a un cliente molesto, los datos que necesitas para resolverlo y cómo preparar a quien contesta, sea una persona o un agente de voz con IA.",
+    "en": "A short script for answering an upset customer, the details you need to solve the problem and how to prepare whoever answers, whether a person or an AI voice agent."
+  },
+  "publishedAt": "2026-12-23",
+  "readingMinutes": 4,
+  "author": {
+    "name": "Equipo de Sonaneo"
+  },
+  "keywords": {
+    "es": [
+      "quejas por teléfono",
+      "cliente molesto",
+      "atención telefónica",
+      "seguimiento",
+      "agente de voz"
+    ],
+    "en": [
+      "phone complaints",
+      "upset customer",
+      "phone answering",
+      "follow-up",
+      "voice agent"
+    ]
+  },
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Quien llama para quejarse ya tuvo un problema. Si además nadie contesta, o si tiene que contar lo mismo tres veces, ahora tiene dos.",
+        "en": "Someone who calls to complain has already had a problem. If nobody answers, or if they have to tell the same story three times, now they have two."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "No hace falta resolverlo todo en esa llamada. Sí hace falta que la persona cuelgue sabiendo que la escucharon, qué va a pasar y cuándo. Esta guía te ayuda a prepararlo antes de que suene el teléfono.",
+        "en": "You don't need to solve everything on that call. The person does need to hang up knowing that they were heard, what will happen and when. This guide helps you prepare for it before the phone rings."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "guion-corto",
+      "text": {
+        "es": "Un guion corto",
+        "en": "A short script"
+      }
+    },
+    {
+      "type": "list",
+      "style": "number",
+      "items": {
+        "es": [
+          "Escucha sin interrumpir hasta que termine de contar qué pasó.",
+          "Lamenta lo ocurrido con una frase sencilla, sin buscar culpables.",
+          "Repite el problema en una frase, para comprobar que lo entendiste.",
+          "Pide sólo los datos que faltan para revisarlo.",
+          "Di qué sigue: quién lo revisa y cuándo le contestan.",
+          "Anótalo en ese momento, antes de atender la siguiente llamada."
+        ],
+        "en": [
+          "Listen without interrupting until they finish telling you what happened.",
+          "Say you're sorry about what happened in one simple sentence, without looking for someone to blame.",
+          "Repeat the problem in one sentence, to check that you understood it.",
+          "Ask only for the details you still need to look into it.",
+          "Say what comes next: who will look into it and when they will get an answer.",
+          "Write it down right then, before you take the next call."
+        ]
+      }
+    },
+    {
+      "type": "quote",
+      "text": {
+        "es": "«Lamento que el pedido llegara incompleto. Entiendo que faltaron dos platos del pedido de anoche. Lo reviso con la cocina y te llamamos hoy antes de las seis. ¿A este mismo número?»",
+        "en": "\"I'm sorry the order arrived incomplete. I understand that two dishes were missing from last night's order. I'll check with the kitchen and we'll call you today before six. At this same number?\""
+      },
+      "attribution": {
+        "es": "Ejemplo ilustrativo, inventado para este artículo",
+        "en": "Illustrative example, made up for this article"
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "que-anotar",
+      "text": {
+        "es": "Qué anotar",
+        "en": "What to write down"
+      }
+    },
+    {
+      "type": "list",
+      "style": "bullet",
+      "items": {
+        "es": [
+          "Quién llama y cómo prefiere que le contesten.",
+          "Qué pasó, con el día y la hora aproximada.",
+          "De qué pedido, cita o servicio se trata.",
+          "Qué pide la persona: una explicación, una corrección o que alguien le llame.",
+          "Qué se le dijo y para cuándo."
+        ],
+        "en": [
+          "Who is calling and how they prefer to be contacted.",
+          "What happened, with the day and approximate time.",
+          "Which order, appointment or service it is about.",
+          "What the person is asking for: an explanation, a correction or a call back.",
+          "What they were told and by when."
+        ]
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "El último punto es el que más se olvida. Si quien devuelve la llamada no sabe qué se le dijo al cliente, es fácil que le diga algo distinto.",
+        "en": "The last point is the easiest to forget. If the person who calls back doesn't know what the customer was told, they can easily say something different."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "que-no-prometer",
+      "text": {
+        "es": "Qué no prometer",
+        "en": "What not to promise"
+      }
+    },
+    {
+      "type": "list",
+      "style": "bullet",
+      "items": {
+        "es": [
+          "Una solución que tú no puedes decidir. Di quién la decide.",
+          "Una hora que no depende de ti. Mejor «hoy por la tarde» y cumplirlo que «en cinco minutos» y fallar.",
+          "Que no volverá a pasar. Cuenta qué vas a revisar."
+        ],
+        "en": [
+          "A solution that isn't yours to decide. Say who decides it.",
+          "A time that doesn't depend on you. \"This afternoon\" and keeping it is better than \"in five minutes\" and missing it.",
+          "That it won't happen again. Explain what you are going to check."
+        ]
+      }
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "text": {
+        "es": "Escribe en una hoja qué puede resolver quien contesta sin preguntar a nadie y qué tiene que pasar a otra persona. Con eso, muchas quejas se cierran en la primera llamada.",
+        "en": "Write on one sheet what whoever answers can solve without asking anyone and what they have to pass on to someone else. With that, many complaints can be closed on the first call."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "si-contesta-un-agente-de-voz",
+      "text": {
+        "es": "Si contesta un agente de voz",
+        "en": "If a voice agent answers"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "En Sonaneo, el agente de voz es un asistente de inteligencia artificial. Ante una queja puede escuchar, disculparse y dejarla anotada para tu equipo. Por ahora no pasa la llamada en vivo a una persona, y la solución la decides tú.",
+        "en": "At Sonaneo, the voice agent is an artificial intelligence assistant. When there is a complaint it can listen, apologize and leave it noted for your team. For now it doesn't transfer the live call to a person, and the solution is up to you."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Para prepararlo, escribe estas cosas en lo que sabe de tu negocio:",
+        "en": "To prepare it, write these things in what it knows about your business:"
+      }
+    },
+    {
+      "type": "list",
+      "style": "bullet",
+      "items": {
+        "es": [
+          "Qué datos tiene que pedir cuando alguien se queja.",
+          "Cuándo contesta tu equipo las quejas, con una hora que puedas cumplir.",
+          "Qué no debe ofrecer por su cuenta, por ejemplo cambios o descuentos.",
+          "A dónde puede escribir o ir la persona si prefiere hablar con alguien."
+        ],
+        "en": [
+          "Which details to ask for when someone complains.",
+          "When your team answers complaints, with a time you can keep.",
+          "What it shouldn't offer on its own, for example exchanges or discounts.",
+          "Where the person can write or go if they prefer to talk to someone."
+        ]
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Después, pruébalo: en «Prueba tu agente», escríbele como lo haría un cliente molesto, con datos inventados, y revisa si contesta lo que esperas.",
+        "en": "Then test it: in \"Try your agent\", write to it the way an upset customer would, with made-up details, and check whether it answers what you expect."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "despues-de-la-llamada",
+      "text": {
+        "es": "Después de la llamada",
+        "en": "After the call"
+      }
+    },
+    {
+      "type": "list",
+      "style": "number",
+      "items": {
+        "es": [
+          "Contesta en el plazo que dijiste, aunque sea para decir que aún lo estás revisando.",
+          "Empieza por lo que ya sabes, para que no tenga que contarlo otra vez.",
+          "Una vez a la semana, junta las quejas y busca las que se repiten.",
+          "Arregla primero la causa que más aparece: es la que más llamadas te va a quitar."
+        ],
+        "en": [
+          "Answer within the time you gave, even if only to say you're still looking into it.",
+          "Start with what you already know, so they don't have to tell it again.",
+          "Once a week, put the complaints together and look for the ones that repeat.",
+          "Fix the most common cause first: it's the one that will save you the most calls."
+        ]
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Si quieres ordenar los pendientes que salen de estas llamadas, tenemos otra guía: «Llamadas que quedaron pendientes: cómo darles seguimiento sin que se pierdan».",
+        "en": "If you want to organize the pending items that come out of these calls, we have another guide: \"Calls left pending: how to follow up without losing them\"."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Este artículo se redactó con ayuda de inteligencia artificial y lo revisó el equipo de Sonaneo.",
+        "en": "This article was written with the help of artificial intelligence and reviewed by the Sonaneo team."
+      }
+    }
+  ],
+  "cta": {
+    "heading": {
+      "es": "Prueba Sonaneo",
+      "en": "Try Sonaneo"
+    },
+    "body": {
+      "es": "Escribe cómo quieres que se atiendan las quejas y pruébalo antes de que conteste a tus clientes.",
+      "en": "Write how you want complaints to be handled, and try it before it answers your customers."
+    },
+    "buttonLabel": {
+      "es": "Prueba Sonaneo",
+      "en": "Try Sonaneo"
+    },
+    "buttonHref": "/registro"
+  }
+}

@@ -1,6 +1,20 @@
 {
-  "generatedAt": "2026-12-22T15:25:36.614Z",
+  "generatedAt": "2026-12-23T16:23:56.173Z",
   "posts": [
+    {
+      "slug": "quejas-por-telefono",
+      "category": "guias",
+      "title": {
+        "es": "Cómo atender una queja por teléfono: qué decir, qué anotar y qué no prometer",
+        "en": "How to handle a complaint by phone: what to say, what to write down and what not to promise"
+      },
+      "excerpt": {
+        "es": "Un guion corto para contestar a un cliente molesto, los datos que necesitas para resolverlo y cómo preparar a quien contesta, sea una persona o un agente de voz con IA.",
+        "en": "A short script for answering an upset customer, the details you need to solve the problem and how to prepare whoever answers, whether a person or an AI voice agent."
+      },
+      "publishedAt": "2026-12-23",
+      "readingMinutes": 4
+    },
     {
       "slug": "telefono-en-dias-festivos",
       "category": "guias",
