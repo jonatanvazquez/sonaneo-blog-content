@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T11:26:48.244Z",
+  "generatedAt": "2026-12-24T17:18:18.788Z",
   "posts": [
     {
       "slug": "quejas-por-telefono",
@@ -111,6 +111,7 @@
         "en": "What to tell your voice agent about your business, how to write it so it answers well, and how to test it before it answers your customers."
       },
       "publishedAt": "2026-12-14",
+      "updatedAt": "2026-12-28",
       "readingMinutes": 4
     },
     {

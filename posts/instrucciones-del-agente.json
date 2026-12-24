@@ -10,6 +10,7 @@
     "en": "What to tell your voice agent about your business, how to write it so it answers well, and how to test it before it answers your customers."
   },
   "publishedAt": "2026-12-14",
+  "updatedAt": "2026-12-28",
   "readingMinutes": 4,
   "author": {
     "name": "Equipo de Sonaneo"
@@ -166,12 +167,12 @@
       "style": "bullet",
       "items": {
         "es": [
-          "En Prueba tu agente le escribes como si fueras tu cliente y contesta con tu configuración, igual que en una llamada. Usa datos inventados.",
+          "En Prueba tu agente le escribes como si fueras tu cliente y contesta con tu configuración. Usa datos inventados.",
           "En Guiones de prueba guardas tus preguntas de siempre (hasta 8 por guion) y las vuelves a correr después de cada cambio.",
           "Si un cambio en lo que sabe sale peor, puedes deshacer el último cambio desde el panel."
         ],
         "en": [
-          "In Test your agent you write to it as if you were your customer, and it answers with your settings, just like on a call. Use made-up details.",
+          "In Test your agent you write to it as if you were your customer, and it answers with your settings. Use made-up details.",
           "In Test scripts you save your usual questions (up to 8 per script) and run them again after each change.",
           "If a change to what it knows turns out worse, you can undo the last change from the dashboard."
         ]
