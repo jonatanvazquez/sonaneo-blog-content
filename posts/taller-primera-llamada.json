@@ -158,8 +158,8 @@
     {
       "type": "quote",
       "text": {
-        "es": "Quien llama: «Mi coche hace un ruido al frenar.» Agente: «Hola, soy el asistente de IA del taller. Por teléfono no puedo decirte qué tiene; eso lo ve el mecánico al revisarlo. ¿Qué coche es, de qué año, y qué día podrías traerlo?»",
-        "en": "Caller: \"My car makes a noise when I brake.\" Agent: \"Hi, I'm the shop's AI assistant. I can't tell you over the phone what's wrong; the mechanic will see that when they inspect it. What car is it, what year, and what day could you bring it in?\""
+        "es": "Quien llama: «El volante me tiembla cuando subo una cuesta.» Agente: «Hola, soy el asistente de IA del taller. Por teléfono no puedo decirte qué tiene; eso lo ve el mecánico al revisarlo. ¿Qué coche es, de qué año, y qué día podrías traerlo?»",
+        "en": "Caller: \"My steering wheel shakes when I drive uphill.\" Agent: \"Hi, I'm the shop's AI assistant. I can't tell you over the phone what's wrong; the mechanic will see that when they inspect it. What car is it, what year, and what day could you bring it in?\""
       },
       "attribution": {
         "es": "Diálogo ilustrativo, inventado para este artículo",

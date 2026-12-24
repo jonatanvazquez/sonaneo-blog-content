@@ -58,13 +58,13 @@
       "items": {
         "es": [
           "Pedir una unidad: dónde recoger, a dónde va y una referencia.",
-          "Preguntas rápidas: cuánto cuesta a tal zona, en cuánto llega, si aceptan tarjeta.",
+          "Preguntas rápidas: la tarifa a tal zona, en cuánto llega, si aceptan tarjeta.",
           "Seguimiento: «el coche rojo ya dio tres vueltas a la glorieta y yo estoy junto a la fuente».",
           "Lo que no es urgente pero ocupa la línea: viajes para otro día, objetos olvidados, facturas."
         ],
         "en": [
           "Ordering a ride: where to pick up, where to go and a landmark.",
-          "Quick questions: how much to a given area, how long it takes, whether cards are accepted.",
+          "Quick questions: the fare to a given area, how long it takes, whether cards are accepted.",
           "Follow-up: \"the red car has gone around the roundabout three times and I'm by the fountain\".",
           "Things that are not urgent but tie up the line: rides for another day, lost items, invoices."
         ]
@@ -159,7 +159,7 @@
       "type": "quote",
       "text": {
         "es": "Quien llama: «¿Cuánto me cobran del centro a la terminal de autobuses?» Agente: «Hola, soy el asistente de IA de la central. Del centro a la terminal son 90 pesos y la unidad llega en unos 15 minutos. ¿Quiere que le pida una? ¿Desde qué dirección?»",
-        "en": "Caller: \"How much is it from downtown to the bus terminal?\" Agent: \"Hi, I'm the dispatch's AI assistant. From downtown to the terminal it's 90 pesos and a car arrives in about 15 minutes. Would you like me to request one? From what address?\""
+        "en": "Caller: \"What do you charge from downtown to the bus terminal?\" Agent: \"Hi, I'm the dispatch's AI assistant. From downtown to the terminal it's 90 pesos and a car arrives in about 15 minutes. Would you like me to request one? From what address?\""
       },
       "attribution": {
         "es": "Diálogo ilustrativo, inventado para este artículo; la tarifa y el tiempo son de ejemplo",
