@@ -61,7 +61,7 @@
           "El saludo: lo primero que dice al contestar. Siempre empieza diciendo que es un asistente virtual de tu negocio; si tu saludo no lo dice, se lo agregamos.",
           "Dónde das servicio: el país, las ciudades y zonas, una dirección o referencia y qué decir si alguien pide servicio fuera de tu zona.",
           "El horario, con sus excepciones.",
-          "Lo que sabe de tu negocio: un texto libre, una página pública de tu web que importas cuando tú lo pides y documentos que subes (PDF, Word, txt o md).",
+          "Lo que sabe de tu negocio: un texto libre de hasta 6.000 caracteres, con tus servicios, precios, horarios y preguntas frecuentes.",
           "A dónde te mandamos lo que el agente no pueda resolver: un correo o un WhatsApp."
         ],
         "en": [
@@ -69,7 +69,7 @@
           "The greeting: the first thing it says when it answers. It always starts by saying it is a virtual assistant for your business; if your greeting does not say so, we add it.",
           "Where you provide service: the country, the cities and areas, an address or landmark, and what to say if someone asks for service outside your area.",
           "Your hours, with their exceptions.",
-          "What it knows about your business: free text, a public page of your website that you import when you ask, and documents you upload (PDF, Word, txt or md).",
+          "What it knows about your business: free text of up to 6,000 characters, with your services, prices, hours and frequently asked questions.",
           "Where we send what the agent cannot resolve: an email or a WhatsApp number."
         ]
       }
@@ -100,7 +100,7 @@
           "Sé concreto. «Lunes a viernes de 9 a 19 y sábados de 10 a 14» sirve más que «horario de oficina».",
           "Di también lo que no haces. Si no das servicio a domicilio o no aceptas cierto pago, escríbelo: así el agente no deja a nadie esperando algo que no va a pasar.",
           "Explica qué hacer cuando no sabe: por ejemplo, tomar el recado y pasarlo al equipo.",
-          "Mantén un solo dato por tema. Si el horario está en tu texto y en un documento viejo con otro horario, el agente puede dudar.",
+          "Mantén un solo dato por tema. Si tu texto dice un horario arriba y otro distinto más abajo, el agente puede dudar.",
           "No pongas datos de tus clientes ni nada que no quieras que se diga por teléfono: el agente puede repetir lo que sabe a cualquiera que llame."
         ],
         "en": [
@@ -109,7 +109,7 @@
           "Be specific. \"Monday to Friday 9 to 7 and Saturdays 10 to 2\" helps more than \"office hours\".",
           "Also say what you do not do. If you do not offer home service or do not take a certain payment method, write it down: that way the agent does not leave anyone waiting for something that will not happen.",
           "Explain what to do when it does not know: for example, take a message and pass it to the team.",
-          "Keep one version of each fact. If your hours are in your text and also in an old document with different hours, the agent may hesitate.",
+          "Keep one version of each fact. If your text gives one schedule at the top and a different one further down, the agent may hesitate.",
           "Do not include your customers' data or anything you would not want said over the phone: the agent may repeat what it knows to anyone who calls."
         ]
       }
@@ -118,8 +118,8 @@
       "type": "callout",
       "variant": "tip",
       "text": {
-        "es": "Si importas tu web o subes un documento, revisa que diga lo mismo que tu texto. Lo que esté desactualizado ahí, el agente también lo puede decir.",
-        "en": "If you import your website or upload a document, check that it says the same as your text. Whatever is out of date there, the agent may say too."
+        "es": "Cuando cambie un precio o un horario, cámbialo en tu texto ese mismo día. Lo que esté desactualizado ahí, el agente lo dirá igual.",
+        "en": "When a price or your hours change, update your text that same day. Whatever is out of date there, the agent will say anyway."
       }
     },
     {
