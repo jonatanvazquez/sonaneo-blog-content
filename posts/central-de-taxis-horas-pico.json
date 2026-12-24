@@ -59,13 +59,13 @@
         "es": [
           "Pedir una unidad: dónde recoger, a dónde va y una referencia.",
           "Preguntas rápidas: cuánto cuesta a tal zona, en cuánto llega, si aceptan tarjeta.",
-          "Seguimiento: «ya pedí un taxi, ¿dónde viene?».",
+          "Seguimiento: «el coche rojo ya dio tres vueltas a la glorieta y yo estoy junto a la fuente».",
           "Lo que no es urgente pero ocupa la línea: viajes para otro día, objetos olvidados, facturas."
         ],
         "en": [
           "Ordering a ride: where to pick up, where to go and a landmark.",
           "Quick questions: how much to a given area, how long it takes, whether cards are accepted.",
-          "Follow-up: \"I already ordered a taxi, where is it?\".",
+          "Follow-up: \"the red car has gone around the roundabout three times and I'm by the fountain\".",
           "Things that are not urgent but tie up the line: rides for another day, lost items, invoices."
         ]
       }
