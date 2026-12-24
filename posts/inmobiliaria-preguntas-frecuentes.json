@@ -57,19 +57,19 @@
       "style": "number",
       "items": {
         "es": [
-          "¿Sigue disponible? Ten al día la lista de propiedades publicadas y quita las que ya no están.",
-          "¿Cuánto cuesta y qué incluye? El precio de lista, las recámaras, la zona y lo que entra en el precio, tal como lo publicaste.",
+          "¿El edificio tiene elevador? Escribe los datos de cada propiedad publicada y quita de la lista las que ya no están.",
+          "¿El mantenimiento va aparte de la renta? El precio de lista, las recámaras, la zona y lo que entra en el precio, tal como lo publicaste.",
           "¿Qué requisitos piden? Para rentar o comprar: documentos, depósito, aval o lo que pidas, escrito de forma clara.",
           "¿Tienen algo en esta zona? Las propiedades que tienes en cada zona, para contestar sin improvisar.",
-          "¿Cuándo la puedo ver? Qué propiedad, el día y la hora que le quedan bien. La visita la confirma un asesor.",
+          "¿Enseñan la casa por la tarde, al salir del trabajo? Qué propiedad, el día y la hora que le quedan bien. La visita la confirma un asesor.",
           "Quiero vender o rentar mi propiedad. Se anota la zona, el tipo de propiedad y cómo prefiere que le contacten, y un asesor le llama."
         ],
         "en": [
-          "Is it still available? Keep the list of published properties up to date and remove the ones that are gone.",
-          "How much is it and what's included? The list price, bedrooms, area and what the price includes, exactly as you published it.",
+          "Does the building have an elevator? Write down the details of each published property and take the ones that are gone off the list.",
+          "Is maintenance charged on top of the rent? The list price, bedrooms, area and what the price includes, exactly as you published it.",
           "What are the requirements? To rent or buy: documents, deposit, guarantor or whatever you ask for, written clearly.",
           "Do you have anything in this area? The properties you have in each area, so the answer isn't improvised.",
-          "When can I see it? Which property, and the day and time that suit them. An agent confirms the viewing.",
+          "Do you show the house in the evening, after work? Which property, and the day and time that suit them. An agent confirms the viewing.",
           "I want to sell or rent out my property. The area, type of property and how they prefer to be contacted are noted, and an agent calls them."
         ]
       }
@@ -160,8 +160,8 @@
     {
       "type": "quote",
       "text": {
-        "es": "Quien llama: «¿Sigue disponible el departamento de dos recámaras? ¿Lo puedo ver el sábado?» Agente: «Hola, soy el asistente de IA de la inmobiliaria. Sí, sigue publicado. Las visitas las confirma un asesor: ¿a qué hora te queda bien el sábado?»",
-        "en": "Caller: \"Is the two-bedroom apartment still available? Can I see it on Saturday?\" Agent: \"Hi, I'm the agency's AI assistant. Yes, it's still listed. Viewings are confirmed by an agent: what time on Saturday works for you?\""
+        "es": "Quien llama: «Vi en su página un departamento de dos recámaras con terraza, y el sábado voy a andar por esa zona.» Agente: «Hola, soy el asistente de IA de la inmobiliaria. Sí, sigue publicado. Las visitas las confirma un asesor: ¿a qué hora te queda bien el sábado?»",
+        "en": "Caller: \"I saw a two-bedroom apartment with a terrace on your site, and I'll be in that area on Saturday.\" Agent: \"Hi, I'm the agency's AI assistant. Yes, it's still listed. Viewings are confirmed by an agent: what time on Saturday works for you?\""
       },
       "attribution": {
         "es": "Diálogo ilustrativo, inventado para este artículo",

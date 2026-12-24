@@ -130,7 +130,7 @@
     {
       "type": "paragraph",
       "text": {
-        "es": "Ejemplo ilustrativo, inventado: alguien llama un martes por la tarde y pregunta si atienden los sábados y cuánto cuesta la consulta. El agente le dice el horario del sábado y el precio que tienes en tu información. Luego la persona pide una cita para el sábado por la mañana, y el agente lo deja anotado para que el consultorio le confirme la hora. Si la persona pregunta si lo que tiene es grave, el agente le dice que no puede darle consejo médico y le ofrece la cita.",
+        "es": "Ejemplo ilustrativo, inventado: alguien llama un martes por la tarde y pregunta si atienden los sábados y qué precio tiene la consulta. El agente le dice el horario del sábado y el precio que tienes en tu información. Luego la persona pide una cita para el sábado por la mañana, y el agente lo deja anotado para que el consultorio le confirme la hora. Si la persona pregunta si lo que tiene es grave, el agente le dice que no puede darle consejo médico y le ofrece la cita.",
         "en": "Illustrative, made-up example: someone calls on a Tuesday afternoon and asks whether you open on Saturdays and how much a visit costs. The agent gives them the Saturday hours and the price in your information. Then the caller asks for a Saturday morning appointment, and the agent notes it so the practice can confirm the time. If the caller asks whether what they have is serious, the agent says it cannot give medical advice and offers the appointment."
       }
     },
