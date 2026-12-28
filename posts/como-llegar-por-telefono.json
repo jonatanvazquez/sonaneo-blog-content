@@ -1,0 +1,254 @@
+{
+  "slug": "como-llegar-por-telefono",
+  "category": "guias",
+  "title": {
+    "es": "Cómo explicar por teléfono cómo llegar a tu negocio",
+    "en": "How to give directions to your business over the phone"
+  },
+  "excerpt": {
+    "es": "Qué preguntar primero, qué dejar escrito y cómo decirlo para que a quien llama le sea más fácil llegar, con o sin un agente de voz con IA.",
+    "en": "What to ask first, what to write down and how to say it so it's easier for callers to get there, with or without an AI voice agent."
+  },
+  "publishedAt": "2026-12-28",
+  "readingMinutes": 4,
+  "author": {
+    "name": "Equipo de Sonaneo"
+  },
+  "keywords": {
+    "es": [
+      "cómo llegar",
+      "dirección del negocio",
+      "atención telefónica",
+      "zona de cobertura",
+      "agente de voz"
+    ],
+    "en": [
+      "directions",
+      "business address",
+      "phone answering",
+      "service area",
+      "voice agent"
+    ]
+  },
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "«¿Dónde están?» parece una pregunta fácil. Pero quien la contesta suele conocer el lugar de memoria, y quien llama no lo ha visto nunca. Si la explicación es confusa, esa persona vuelve a llamar desde la esquina o se va a otro sitio.",
+        "en": "\"Where are you?\" sounds like an easy question. But whoever answers it usually knows the place by heart, and the caller has never seen it. If the explanation is confusing, that person calls again from the corner or goes somewhere else."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Se arregla escribiendo la explicación una vez, bien hecha, y usando siempre la misma. Aquí tienes cómo prepararla en una tarde.",
+        "en": "You can fix it by writing the explanation once, properly, and always using the same one. Here is how to prepare it in an afternoon."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "pregunta-primero",
+      "text": {
+        "es": "Pregunta antes de explicar",
+        "en": "Ask before you explain"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "La misma explicación no sirve para todo el mundo. Dos preguntas cortas evitan casi todas las vueltas:",
+        "en": "The same explanation doesn't work for everyone. Two short questions avoid most of the back and forth:"
+      }
+    },
+    {
+      "type": "list",
+      "style": "number",
+      "items": {
+        "es": [
+          "¿Desde dónde viene? No hace falta la dirección: basta la zona o la avenida por la que llega.",
+          "¿Cómo viene? No es igual a pie, en coche o en transporte público."
+        ],
+        "en": [
+          "Where are you coming from? You don't need the address: the area or the main road they're arriving on is enough.",
+          "How are you getting here? It's not the same on foot, by car or by public transport."
+        ]
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "que-escribir",
+      "text": {
+        "es": "Qué dejar escrito",
+        "en": "What to write down"
+      }
+    },
+    {
+      "type": "list",
+      "style": "bullet",
+      "items": {
+        "es": [
+          "La dirección completa, como aparece en los mapas: calle, número, colonia o barrio y ciudad.",
+          "Dos referencias que no cambien: un parque, una iglesia, una estación. Un local vecino puede cerrar.",
+          "Cómo se ve por fuera: el color de la fachada, el letrero, si está en un segundo piso o dentro de una plaza.",
+          "Por dónde se entra, si la entrada no está en la calle de la dirección.",
+          "Dónde se puede dejar el coche y qué parada queda más cerca.",
+          "Cómo llega alguien que usa silla de ruedas o lleva carriola: si hay escalones, rampa o elevador."
+        ],
+        "en": [
+          "The full address, as it appears on maps: street, number, neighborhood and city.",
+          "Two landmarks that won't change: a park, a church, a station. A shop next door can close.",
+          "What it looks like from outside: the color of the front, the sign, whether it's on the second floor or inside a shopping center.",
+          "Which way to go in, if the entrance isn't on the street in the address.",
+          "Where to leave the car and which stop is closest.",
+          "How someone in a wheelchair or with a stroller gets in: whether there are steps, a ramp or an elevator."
+        ]
+      }
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "text": {
+        "es": "Busca tu negocio en los mapas como si no lo conocieras. Si el punto cae en otra calle, corrígelo antes de nada: mucha gente llegará por ahí aunque lo expliques bien.",
+        "en": "Look up your business on maps as if you didn't know it. If the pin is on another street, fix that first: many people will follow it even if you explain it well."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "como-decirlo",
+      "text": {
+        "es": "Cómo decirlo por teléfono",
+        "en": "How to say it over the phone"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Al oído se retienen pocas cosas. Funciona mejor ir de lo grande a lo pequeño, y dar un solo paso cada vez:",
+        "en": "People remember only a few things they hear. It works better to go from big to small, and to give one step at a time:"
+      }
+    },
+    {
+      "type": "quote",
+      "text": {
+        "es": "«Estamos en el centro, a una calle del parque. Si llega por la avenida, dé vuelta a la derecha en la gasolinera. Somos la fachada azul, junto a la escuela. La entrada está por el costado.»",
+        "en": "\"We're downtown, one block from the park. If you're coming along the avenue, turn right at the gas station. We're the blue building, next to the school. The entrance is on the side.\""
+      },
+      "attribution": {
+        "es": "Explicación ilustrativa, inventada para este artículo",
+        "en": "Illustrative directions, made up for this article"
+      }
+    },
+    {
+      "type": "list",
+      "style": "bullet",
+      "items": {
+        "es": [
+          "Di «a la derecha» o «a la izquierda» según el camino de quien llega, no según cómo lo ves tú desde la puerta.",
+          "Evita «norte», «sur» o «todo derecho hasta que veas». No todo el mundo se orienta así.",
+          "Al final, pide que te repitan la última referencia. Si no coincide, lo corriges en ese momento."
+        ],
+        "en": [
+          "Say \"right\" or \"left\" from the point of view of the person arriving, not as you see it from the door.",
+          "Avoid \"north\", \"south\" or \"straight ahead until you see it\". Not everyone finds their way like that.",
+          "At the end, ask them to repeat the last landmark. If it doesn't match, you can correct it right away."
+        ]
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Si quien llama va manejando, dale sólo la referencia más clara y dile que llame de nuevo cuando se haya detenido.",
+        "en": "If the caller is driving, give only the clearest landmark and ask them to call again once they've stopped."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "a-domicilio",
+      "text": {
+        "es": "Si eres tú quien va",
+        "en": "If you're the one who travels"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Un taller a domicilio, una entrega o un servicio de limpieza tienen el problema al revés: hay que encontrar a quien llama. Deja escritas dos cosas: qué zonas atiendes y qué contestas a quien queda fuera. Y al anotar una dirección, pide siempre una referencia y repítela antes de colgar.",
+        "en": "A mobile workshop, a delivery or a cleaning service has the opposite problem: you need to find the caller. Write down two things: which areas you cover and what you tell people outside them. And when you take down an address, always ask for a landmark and repeat it before hanging up."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "con-un-agente-de-voz",
+      "text": {
+        "es": "Si contesta un agente de voz",
+        "en": "If a voice agent answers"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "En Sonaneo, el agente de voz es un asistente de inteligencia artificial. Contesta con lo que tú escribes en tu panel, así que la explicación que acabas de preparar le sirve tal cual.",
+        "en": "At Sonaneo, the voice agent is an artificial intelligence assistant. It answers with what you write in your dashboard, so the explanation you've just prepared works for it as is."
+      }
+    },
+    {
+      "type": "list",
+      "style": "bullet",
+      "items": {
+        "es": [
+          "En «Tu agente» hay un lugar para la dirección, otro para la zona que atiendes y otro para lo que se le dice a quien está fuera de ella.",
+          "Las referencias, la entrada y el estacionamiento escríbelos en lo que sabe tu agente, con frases cortas.",
+          "No sabe dónde está quien llama ni ve el tráfico. Tampoco manda la ubicación por mensaje: si alguien la necesita, tiene que enviársela una persona de tu equipo."
+        ],
+        "en": [
+          "Under \"Your agent\" there's a place for the address, another for the area you cover and another for what to tell people outside it.",
+          "Write the landmarks, the entrance and the parking in what your agent knows, in short sentences.",
+          "It doesn't know where the caller is and it can't see traffic. It doesn't send the location by message either: if someone needs it, a person on your team has to send it."
+        ]
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "prueba",
+      "text": {
+        "es": "Pruébalo con alguien que no haya ido nunca",
+        "en": "Try it with someone who has never been there"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Pídele a una persona que no conozca tu negocio que llame y llegue sólo con lo que oiga. Apunta en qué punto dudó y cambia esa frase. Si tienes un agente de voz, llama tú y pregúntale cómo llegar: comprueba que dice lo que escribiste. Repítelo cuando cambies de local, de entrada o de letrero.",
+        "en": "Ask someone who doesn't know your business to call and get there using only what they hear. Write down where they hesitated and change that sentence. If you have a voice agent, call it yourself and ask how to get there: check that it says what you wrote. Do it again whenever you change premises, entrance or sign."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Este artículo se redactó con ayuda de inteligencia artificial y lo revisó el equipo de Sonaneo.",
+        "en": "This article was written with the help of artificial intelligence and reviewed by the Sonaneo team."
+      }
+    }
+  ],
+  "cta": {
+    "heading": {
+      "es": "Prueba Sonaneo",
+      "en": "Try Sonaneo"
+    },
+    "body": {
+      "es": "Escribe tu dirección y cómo llegar, y pruébalo antes de que atienda a tus clientes.",
+      "en": "Write your address and how to get there, and try it before it answers your customers."
+    },
+    "buttonLabel": {
+      "es": "Prueba Sonaneo",
+      "en": "Try Sonaneo"
+    },
+    "buttonHref": "/registro"
+  }
+}
