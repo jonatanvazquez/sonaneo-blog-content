@@ -1,6 +1,20 @@
 {
-  "generatedAt": "2026-12-28T15:24:08.217Z",
+  "generatedAt": "2026-12-29T16:40:39.164Z",
   "posts": [
+    {
+      "slug": "lista-de-precios-por-telefono",
+      "category": "guias",
+      "title": {
+        "es": "Cómo escribir tu lista de precios para que se entienda por teléfono",
+        "en": "How to write your price list so it makes sense over the phone"
+      },
+      "excerpt": {
+        "es": "Un precio por renglón, qué incluye y qué contestar cuando depende. Una lista que sirve igual a tu equipo y a un agente de voz con IA.",
+        "en": "One price per line, what it includes, and what to answer when it depends. A list that works for your team and for an AI voice agent."
+      },
+      "publishedAt": "2026-12-29",
+      "readingMinutes": 4
+    },
     {
       "slug": "como-llegar-por-telefono",
       "category": "guias",

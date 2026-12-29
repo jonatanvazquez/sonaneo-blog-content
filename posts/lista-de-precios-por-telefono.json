@@ -1,0 +1,256 @@
+{
+  "slug": "lista-de-precios-por-telefono",
+  "category": "guias",
+  "title": {
+    "es": "Cómo escribir tu lista de precios para que se entienda por teléfono",
+    "en": "How to write your price list so it makes sense over the phone"
+  },
+  "excerpt": {
+    "es": "Un precio por renglón, qué incluye y qué contestar cuando depende. Una lista que sirve igual a tu equipo y a un agente de voz con IA.",
+    "en": "One price per line, what it includes, and what to answer when it depends. A list that works for your team and for an AI voice agent."
+  },
+  "publishedAt": "2026-12-29",
+  "readingMinutes": 4,
+  "author": {
+    "name": "Equipo de Sonaneo"
+  },
+  "keywords": {
+    "es": [
+      "lista de precios",
+      "precios por teléfono",
+      "atención telefónica",
+      "cotización",
+      "agente de voz"
+    ],
+    "en": [
+      "price list",
+      "prices over the phone",
+      "phone answering",
+      "quote",
+      "voice agent"
+    ]
+  },
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "«¿Cuánto cuesta?» es una de las primeras cosas que se preguntan al llamar a un negocio. La respuesta suele estar en la cabeza de alguien, en un cartel o en una hoja con flechas y tachones. Cada persona que contesta la lee a su manera.",
+        "en": "\"How much is it?\" is one of the first things people ask when they call a business. The answer is often in someone's head, on a sign, or on a sheet full of arrows and crossed-out numbers. Everyone who picks up the phone reads it their own way."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Una lista pensada para leerse en voz alta lo arregla. No tiene que ser bonita: tiene que dejar claro qué precio es de qué.",
+        "en": "A list meant to be read aloud fixes that. It doesn't have to be pretty. It has to make clear which price goes with what."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "un-renglon",
+      "text": {
+        "es": "Un servicio, un renglón",
+        "en": "One service, one line"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "El error más común es poner varios precios seguidos en la misma línea. En papel se entiende con la vista; al teléfono, es fácil dar el precio de al lado.",
+        "en": "The most common mistake is putting several prices in a row on the same line. On paper your eyes sort it out. On the phone, it's easy to give the price next to it."
+      }
+    },
+    {
+      "type": "quote",
+      "text": {
+        "es": "Antes: «Corte 180, tinte 650, peinado 300 y con tinte 250».",
+        "en": "Before: \"Haircut 180, color 650, styling 300, and 250 with color.\""
+      },
+      "attribution": {
+        "es": "Lista ilustrativa, inventada para este artículo",
+        "en": "Illustrative list, invented for this article"
+      }
+    },
+    {
+      "type": "quote",
+      "text": {
+        "es": "Después: «Corte: 180 pesos. Tinte: 650 pesos. Peinado solo: 300 pesos. Peinado junto con tinte: 250 pesos». Cada uno, en su propio renglón.",
+        "en": "After: \"Haircut: 180 pesos. Color: 650 pesos. Styling only: 300 pesos. Styling together with color: 250 pesos.\" Each one on its own line."
+      },
+      "attribution": {
+        "es": "Lista ilustrativa, inventada para este artículo",
+        "en": "Illustrative list, invented for this article"
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "que-poner",
+      "text": {
+        "es": "Qué poner junto a cada precio",
+        "en": "What to write next to each price"
+      }
+    },
+    {
+      "type": "list",
+      "style": "bullet",
+      "items": {
+        "es": [
+          "El nombre con el que lo pide la gente. Si lo llaman de dos formas, escribe las dos.",
+          "El precio con su moneda, y si ya lleva impuestos.",
+          "La unidad: por persona, por hora, por pieza, por noche.",
+          "Qué incluye y qué se cobra aparte, sobre todo lo que suele causar enojos al pagar.",
+          "Cuánto se tarda, si es lo siguiente que preguntan."
+        ],
+        "en": [
+          "The name people actually use for it. If they call it two different things, write both.",
+          "The price with its currency, and whether tax is already included.",
+          "The unit: per person, per hour, per piece, per night.",
+          "What it includes and what is charged separately, especially whatever tends to upset people when they pay.",
+          "How long it takes, if that's the next question."
+        ]
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "cuando-depende",
+      "text": {
+        "es": "Cuando el precio depende",
+        "en": "When the price depends"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Muchos trabajos no tienen un precio fijo. «Depende» a secas deja a quien llama sin nada. Escribe tres cosas:",
+        "en": "Many jobs don't have a fixed price. A bare \"it depends\" leaves the caller with nothing. Write down three things:"
+      }
+    },
+    {
+      "type": "list",
+      "style": "number",
+      "items": {
+        "es": [
+          "De qué depende: el tamaño, el modelo, la distancia.",
+          "Desde cuánto empieza, sólo si de verdad cobras eso alguna vez.",
+          "Qué dato hace falta para dar el precio, y quién lo da."
+        ],
+        "en": [
+          "What it depends on: size, model, distance.",
+          "What it starts at, only if you really do charge that sometimes.",
+          "What information is needed to give the price, and who gives it."
+        ]
+      }
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "text": {
+        "es": "Un precio «desde» que casi nadie paga trae llamadas, y también discusiones. Si lo normal es otra cifra, dila también.",
+        "en": "A \"starting at\" price that almost nobody pays brings calls, and arguments too. If the usual figure is different, say that one as well."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "lo-que-caduca",
+      "text": {
+        "es": "Lo que caduca",
+        "en": "What expires"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Las promociones son lo primero que se queda viejo. Ponlas en un apartado propio, con el día en que terminan y para quién son. Cuando acaben, bórralas: tachadas, alguien las leerá.",
+        "en": "Promotions are the first thing to go out of date. Put them in their own section, with the day they end and who they are for. When they're over, delete them. If you only cross them out, someone will still read them."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Escribe también lo que no haces. «No reparamos pantallas» ahorra una llamada larga y una visita en balde.",
+        "en": "Write down what you don't do, too. \"We don't repair screens\" saves a long call and a wasted trip."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "con-un-agente-de-voz",
+      "text": {
+        "es": "Si contesta un agente de voz",
+        "en": "If a voice agent answers"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "En Sonaneo, el agente de voz es un asistente de inteligencia artificial. Contesta con lo que tú escribes en tu panel, y ahí la forma de la lista importa todavía más.",
+        "en": "At Sonaneo, the voice agent is an artificial intelligence assistant. It answers with what you write in your dashboard, and there the shape of the list matters even more."
+      }
+    },
+    {
+      "type": "list",
+      "style": "bullet",
+      "items": {
+        "es": [
+          "Un renglón por servicio, como arriba. Con varios precios seguidos, puede dar el que no es.",
+          "Si un precio no está escrito, no lo sabe. Escribe también qué debe contestar en ese caso.",
+          "Cuando cambies un precio, cámbialo ese mismo día en tu panel."
+        ],
+        "en": [
+          "One line per service, as above. With several prices in a row, it may give the wrong one.",
+          "If a price isn't written down, it doesn't know it. Also write what it should answer in that case.",
+          "When you change a price, change it in your dashboard that same day."
+        ]
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Como cualquiera que contesta el teléfono, puede equivocarse. Por eso conviene probarlo antes y revisar de vez en cuando lo que contestó.",
+        "en": "Like anyone who answers the phone, it can make mistakes. That's why it's worth testing it first and checking its answers now and then."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "prueba",
+      "text": {
+        "es": "Pruébala en cinco minutos",
+        "en": "Test it in five minutes"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Dale la lista a alguien que no trabaje contigo y hazle cinco preguntas de las que te hacen a diario, sin dejar que te consulte. Donde dude, falta un renglón o sobra una abreviatura. Si tienes un agente de voz, llama tú y hazle las mismas cinco.",
+        "en": "Give the list to someone who doesn't work with you and ask five of the questions you get every day, without letting them check with you. Wherever they hesitate, a line is missing or an abbreviation is in the way. If you have a voice agent, call it yourself and ask the same five."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Este artículo se redactó con ayuda de inteligencia artificial y lo revisó el equipo de Sonaneo.",
+        "en": "This article was written with the help of artificial intelligence and reviewed by the Sonaneo team."
+      }
+    }
+  ],
+  "cta": {
+    "heading": {
+      "es": "Prueba Sonaneo",
+      "en": "Try Sonaneo"
+    },
+    "body": {
+      "es": "Escribe tus precios y pregúntaselos a tu agente antes de que atienda a tus clientes.",
+      "en": "Write your prices and ask your agent about them before it answers your customers."
+    },
+    "buttonLabel": {
+      "es": "Prueba Sonaneo",
+      "en": "Try Sonaneo"
+    },
+    "buttonHref": "/registro"
+  }
+}
