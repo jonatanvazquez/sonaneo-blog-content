@@ -1,6 +1,20 @@
 {
-  "generatedAt": "2026-12-29T16:40:39.164Z",
+  "generatedAt": "2026-12-30T18:23:45.844Z",
   "posts": [
+    {
+      "slug": "cambios-y-cancelaciones-por-telefono",
+      "category": "guias",
+      "title": {
+        "es": "Cambios y cancelaciones por teléfono: cómo atenderlos sin perder el lugar ni al cliente",
+        "en": "Changes and cancellations by phone: how to handle them without losing the slot or the customer"
+      },
+      "excerpt": {
+        "es": "Qué preguntar cuando alguien quiere mover o cancelar, qué dejar escrito y qué puede hacer un agente de voz con IA.",
+        "en": "What to ask when someone wants to move or cancel, what to write down, and what an AI voice agent can do."
+      },
+      "publishedAt": "2026-12-30",
+      "readingMinutes": 4
+    },
     {
       "slug": "lista-de-precios-por-telefono",
       "category": "guias",
