@@ -1,0 +1,274 @@
+{
+  "slug": "cambios-y-cancelaciones-por-telefono",
+  "category": "guias",
+  "title": {
+    "es": "Cambios y cancelaciones por teléfono: cómo atenderlos sin perder el lugar ni al cliente",
+    "en": "Changes and cancellations by phone: how to handle them without losing the slot or the customer"
+  },
+  "excerpt": {
+    "es": "Qué preguntar cuando alguien quiere mover o cancelar, qué dejar escrito y qué puede hacer un agente de voz con IA.",
+    "en": "What to ask when someone wants to move or cancel, what to write down, and what an AI voice agent can do."
+  },
+  "publishedAt": "2026-12-30",
+  "readingMinutes": 4,
+  "author": {
+    "name": "Equipo de Sonaneo"
+  },
+  "keywords": {
+    "es": [
+      "cancelaciones",
+      "cambiar una cita",
+      "reservaciones",
+      "atención telefónica",
+      "agente de voz"
+    ],
+    "en": [
+      "cancellations",
+      "reschedule an appointment",
+      "bookings",
+      "phone answering",
+      "voice agent"
+    ]
+  },
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Quien llama para cancelar te está haciendo un favor: podría no avisar y no llegar. Si la llamada es corta y amable, la próxima vez también avisará. Si le cuesta trabajo, quizá no.",
+        "en": "Someone who calls to cancel is doing you a favor. They could have said nothing and not shown up. If the call is short and friendly, they'll let you know next time too. If it's hard work, they may not."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Con el aviso a tiempo, ese lugar todavía se puede ofrecer a otra persona. Para eso hacen falta dos cosas: anotarlo bien y que alguien lo vea pronto.",
+        "en": "With enough notice, that slot can still be offered to someone else. That takes two things: writing it down properly, and someone seeing it soon."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "que-preguntar",
+      "text": {
+        "es": "Qué preguntar",
+        "en": "What to ask"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Bastan pocos datos, y siempre en el mismo orden:",
+        "en": "You only need a few details, always in the same order:"
+      }
+    },
+    {
+      "type": "list",
+      "style": "number",
+      "items": {
+        "es": [
+          "A nombre de quién está la cita o la reservación.",
+          "Qué día y a qué hora era.",
+          "Si quiere cambiarla o cancelarla.",
+          "Si la cambia, qué día y qué hora le quedan bien, y una segunda opción.",
+          "A qué número se le puede confirmar."
+        ],
+        "en": [
+          "Whose name the appointment or booking is under.",
+          "What day and time it was for.",
+          "Whether they want to move it or cancel it.",
+          "If they're moving it, what day and time suit them, and a second option.",
+          "What number to use to confirm."
+        ]
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "El motivo no hace falta. Si te lo cuentan, se escucha, pero no se pregunta ni se anota.",
+        "en": "You don't need the reason. If they tell you, listen, but don't ask for it or write it down."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "ofrece-el-cambio",
+      "text": {
+        "es": "Ofrece el cambio una sola vez",
+        "en": "Offer to move it, once"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Mucha gente dice «cancelar» cuando lo que no puede es ese día. Pregunta una vez si prefiere otra fecha. Si dice que no, se cancela y ya está: insistir sólo alarga la llamada.",
+        "en": "Many people say \"cancel\" when the problem is just that day. Ask once whether they'd like another date. If they say no, cancel it and leave it there. Pushing only makes the call longer."
+      }
+    },
+    {
+      "type": "quote",
+      "text": {
+        "es": "—Quiero cancelar lo del jueves. —Claro. ¿Prefiere que le busquemos otro día, o la cancelamos? —Mejor cancélela. —De acuerdo, tomo nota de la cancelación del jueves a las cinco. Gracias por avisar.",
+        "en": "\"I want to cancel Thursday.\" \"Of course. Would you like us to find another day, or shall we cancel it?\" \"Just cancel it.\" \"All right, I'm noting the cancellation for Thursday at five. Thanks for letting us know.\""
+      },
+      "attribution": {
+        "es": "Ejemplo ilustrativo, inventado para este artículo",
+        "en": "Illustrative example, invented for this article"
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "que-dejar-escrito",
+      "text": {
+        "es": "Qué dejar escrito antes",
+        "en": "What to write down beforehand"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "La mayoría de las dudas salen de reglas que nadie escribió. Ponlas en una hoja, con frases que se puedan leer en voz alta:",
+        "en": "Most of the confusion comes from rules nobody wrote down. Put them on one sheet, in sentences that can be read aloud:"
+      }
+    },
+    {
+      "type": "list",
+      "style": "bullet",
+      "items": {
+        "es": [
+          "Hasta cuándo se puede cambiar o cancelar.",
+          "Qué pasa si se avisa más tarde.",
+          "Qué pasa con el anticipo, si lo pides.",
+          "Cuántas veces se puede mover la misma cita.",
+          "Quién decide los casos que se salen de la regla."
+        ],
+        "en": [
+          "How late someone can change or cancel.",
+          "What happens if they tell you later than that.",
+          "What happens to the deposit, if you ask for one.",
+          "How many times the same appointment can be moved.",
+          "Who decides on cases that don't fit the rule."
+        ]
+      }
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "text": {
+        "es": "Di esas reglas al reservar, no cuando la persona llama para cancelar. Oírlas por primera vez en ese momento es lo que más molesta.",
+        "en": "Say those rules when the booking is made, not when the person calls to cancel. Hearing them for the first time at that point is what annoys people most."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "pedido-no-es-confirmado",
+      "text": {
+        "es": "Pedido no es confirmado",
+        "en": "Requested is not confirmed"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Un cambio tiene dos pasos: pedirlo y confirmarlo. Si quien contesta no puede ver la agenda, debe decirlo así, para que nadie llegue a una hora que no existe.",
+        "en": "A change has two steps: asking for it and confirming it. If the person answering can't see the schedule, they should say so, so nobody turns up at a time that doesn't exist."
+      }
+    },
+    {
+      "type": "quote",
+      "text": {
+        "es": "«Anoto que quiere pasarla al viernes por la mañana. Todavía no está confirmado: le avisamos en cuanto lo revisemos».",
+        "en": "\"I'm noting that you'd like to move it to Friday morning. It isn't confirmed yet. We'll let you know as soon as we've checked.\""
+      },
+      "attribution": {
+        "es": "Ejemplo ilustrativo, inventado para este artículo",
+        "en": "Illustrative example, invented for this article"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Mientras no confirmes el cambio, decide qué pasa con la cita original y díselo: si se le guarda o si ya queda libre.",
+        "en": "Until you confirm the change, decide what happens to the original appointment and tell them: whether it's being held or is already free."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "con-un-agente-de-voz",
+      "text": {
+        "es": "Si contesta un agente de voz",
+        "en": "If a voice agent answers"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "En Sonaneo, el agente de voz es un asistente de inteligencia artificial. Hoy no ve tu agenda, así que no cambia ni cancela nada por su cuenta. Lo que sí puede hacer:",
+        "en": "At Sonaneo, the voice agent is an artificial intelligence assistant. Today it can't see your schedule, so it doesn't change or cancel anything on its own. What it can do:"
+      }
+    },
+    {
+      "type": "list",
+      "style": "bullet",
+      "items": {
+        "es": [
+          "Explicar tus reglas de cambios y cancelaciones, si las escribiste en tu panel.",
+          "Tomar la solicitud: el nombre, el día que tenía y el que prefiere.",
+          "Dejártela resumida para que tú la confirmes."
+        ],
+        "en": [
+          "Explain your rules on changes and cancellations, if you've written them in your dashboard.",
+          "Take the request: the name, the day they had and the day they'd prefer.",
+          "Leave you a summary so you can confirm it."
+        ]
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Escribe también, en lo que sabe de tu negocio, que un cambio pedido no está confirmado hasta que tú lo confirmes. Como cualquiera que contesta el teléfono, tu agente puede equivocarse o dejar algo sin anotar: pruébalo en tu panel y mira qué contesta.",
+        "en": "In what it knows about your business, also write that a requested change isn't confirmed until you confirm it. Like anyone who answers the phone, your agent can make mistakes or miss something, so try it in your dashboard and see how it answers."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "dos-minutos-al-dia",
+      "text": {
+        "es": "Dos minutos, dos veces al día",
+        "en": "Two minutes, twice a day"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Una cancelación que nadie lee es un lugar vacío. Elige dos momentos fijos, por ejemplo al abrir y después de comer, para tres cosas: confirmar los cambios pedidos, liberar los lugares cancelados y ofrecerlos a quien te había pedido esa hora.",
+        "en": "A cancellation nobody reads is an empty slot. Pick two fixed times, for example when you open and after lunch, to do three things: confirm the changes people asked for, free up the canceled slots, and offer them to whoever had asked for that time."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Este artículo se redactó con ayuda de inteligencia artificial y lo revisó el equipo de Sonaneo.",
+        "en": "This article was written with the help of artificial intelligence and reviewed by the Sonaneo team."
+      }
+    }
+  ],
+  "cta": {
+    "heading": {
+      "es": "Prueba Sonaneo",
+      "en": "Try Sonaneo"
+    },
+    "body": {
+      "es": "Escribe tus reglas de cambios y cancelaciones, y pregúntaselas a tu agente antes de que atienda a tus clientes.",
+      "en": "Write your rules on changes and cancellations, and ask your agent about them before it answers your customers."
+    },
+    "buttonLabel": {
+      "es": "Prueba Sonaneo",
+      "en": "Try Sonaneo"
+    },
+    "buttonHref": "/registro"
+  }
+}
