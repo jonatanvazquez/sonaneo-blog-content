@@ -1,0 +1,277 @@
+{
+  "slug": "cotizacion-por-telefono",
+  "category": "guias",
+  "title": {
+    "es": "Cuando piden una cotización por teléfono: qué preguntar y cómo no dejarla en el aire",
+    "en": "When someone asks for a quote by phone: what to ask and how not to leave it hanging"
+  },
+  "excerpt": {
+    "es": "Pocas preguntas en buen orden, un siguiente paso con día y una lista de cotizaciones abiertas. Y qué puede hacer un agente de voz con IA.",
+    "en": "A few questions in the right order, a next step with a date, and a list of open quotes. Plus what an AI voice agent can do."
+  },
+  "publishedAt": "2026-12-31",
+  "readingMinutes": 4,
+  "author": {
+    "name": "Equipo de Sonaneo"
+  },
+  "keywords": {
+    "es": [
+      "cotización por teléfono",
+      "presupuesto",
+      "atención telefónica",
+      "seguimiento",
+      "agente de voz"
+    ],
+    "en": [
+      "phone quote",
+      "estimate",
+      "phone answering",
+      "follow-up",
+      "voice agent"
+    ]
+  },
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Pintar una casa, una mudanza, la limpieza de una oficina, la comida de un evento: hay trabajos que no tienen un precio de lista. Quien llama lo sabe, y aun así pregunta cuánto cuesta. Lo que quiere saber es si vale la pena seguir hablando contigo.",
+        "en": "Painting a house, a move, cleaning an office, catering an event: some jobs don't have a list price. The caller knows that and still asks how much it costs. What they want to know is whether it's worth talking to you further."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "En esa llamada no hace falta cerrar el precio. Hace falta juntar lo necesario para calcularlo y dejar claro qué sigue.",
+        "en": "You don't need to settle the price on that call. You need to gather what it takes to work it out and make clear what comes next."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "que-preguntar",
+      "text": {
+        "es": "Qué preguntar, en este orden",
+        "en": "What to ask, in this order"
+      }
+    },
+    {
+      "type": "list",
+      "style": "number",
+      "items": {
+        "es": [
+          "Qué necesita, con sus palabras. Déjale terminar antes de preguntar.",
+          "El tamaño: cuántos cuartos, cuántas personas, cuántas piezas. Lo que en tu trabajo mueva el precio.",
+          "En qué zona es.",
+          "Para cuándo lo quiere, y si esa fecha se puede mover.",
+          "A nombre de quién va la cotización y cómo prefiere recibirla."
+        ],
+        "en": [
+          "What they need, in their own words. Let them finish before you ask anything.",
+          "The size: how many rooms, how many people, how many pieces. Whatever moves the price in your line of work.",
+          "What area it's in.",
+          "When they want it, and whether that date can move.",
+          "Whose name the quote goes under and how they'd like to receive it."
+        ]
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Si una pregunta no cambia el precio ni la fecha, quítala. Con cinco basta para la primera llamada; lo demás se ve en la visita o por mensaje.",
+        "en": "If a question doesn't change the price or the date, drop it. Five are enough for the first call; the rest can wait for the visit or a message."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "y-mas-o-menos-cuanto",
+      "text": {
+        "es": "«¿Y más o menos cuánto?»",
+        "en": "\"Roughly how much?\""
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Te lo van a preguntar. Decide la respuesta antes de que suene el teléfono, y que sea la misma conteste quien conteste. Hay dos buenas:",
+        "en": "They will ask. Decide on the answer before the phone rings, and make it the same whoever picks up. There are two good ones:"
+      }
+    },
+    {
+      "type": "list",
+      "style": "bullet",
+      "items": {
+        "es": [
+          "Un rango que de verdad cobras, con lo que lo hace subir o bajar.",
+          "Que sin ver el trabajo no das cifras, y qué día la tendrá."
+        ],
+        "en": [
+          "A range you really do charge, with what pushes it up or down.",
+          "That you don't give figures without seeing the job, and what day they'll have one."
+        ]
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Lo que no funciona es una cifra dicha para salir del paso. Quien llama la recuerda, y la cotización de verdad empieza con una discusión.",
+        "en": "What doesn't work is a figure given just to get by. The caller remembers it, and the real quote starts with an argument."
+      }
+    },
+    {
+      "type": "quote",
+      "text": {
+        "es": "—Quiero pintar un departamento de dos recámaras. ¿Cuánto me sale? —Depende sobre todo de cómo estén las paredes. Para darle un precio que se sostenga, lo vemos primero. ¿En qué zona es y para cuándo lo quiere? —En el centro, para fin de mes. —Podemos ir el martes por la tarde, y el miércoles tiene la cotización.",
+        "en": "\"I want to paint a two-bedroom apartment. How much will it be?\" \"It mostly depends on the state of the walls. To give you a price that holds, we look at it first. What area is it in, and when do you want it done?\" \"Downtown, by the end of the month.\" \"We can come on Tuesday afternoon, and you'll have the quote on Wednesday.\""
+      },
+      "attribution": {
+        "es": "Ejemplo ilustrativo, inventado para este artículo",
+        "en": "Illustrative example, invented for this article"
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "un-siguiente-paso",
+      "text": {
+        "es": "Termina con un siguiente paso",
+        "en": "End with a next step"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "«Le avisamos» no es un siguiente paso. Uno bueno tiene tres partes: qué va a pasar, qué día y quién lo hace. Dilo antes de colgar y anótalo junto a los datos.",
+        "en": "\"We'll let you know\" isn't a next step. A good one has three parts: what's going to happen, what day, and who does it. Say it before you hang up and write it down with the details."
+      }
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "text": {
+        "es": "Promete el día que puedes cumplir en una semana mala, no en una buena. Una cotización que llega el jueves prometido vale más que una que iba a llegar el martes.",
+        "en": "Promise the day you can meet in a bad week, not a good one. A quote that arrives on the Thursday you promised is worth more than one that was supposed to arrive on Tuesday."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "que-lleva-la-cotizacion",
+      "text": {
+        "es": "Qué lleva la cotización",
+        "en": "What goes in the quote"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Mándala por escrito, aunque ya la hayas dicho por teléfono. Que se entienda sin tener que llamarte:",
+        "en": "Send it in writing, even if you already said it over the phone. It should make sense without having to call you:"
+      }
+    },
+    {
+      "type": "list",
+      "style": "bullet",
+      "items": {
+        "es": [
+          "Qué incluye y qué no.",
+          "El precio con su moneda, y si ya lleva impuestos.",
+          "Cuándo empiezas y cuánto tardas.",
+          "Hasta qué día vale ese precio.",
+          "Qué tiene que hacer la persona para decir que sí."
+        ],
+        "en": [
+          "What's included and what isn't.",
+          "The price with its currency, and whether tax is already in it.",
+          "When you start and how long it takes.",
+          "What day the price is good until.",
+          "What the person has to do to say yes."
+        ]
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "con-un-agente-de-voz",
+      "text": {
+        "es": "Si contesta un agente de voz",
+        "en": "If a voice agent answers"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "En Sonaneo, el agente de voz es un asistente de inteligencia artificial. No calcula cotizaciones ni ve tu agenda. Lo que sí puede hacer:",
+        "en": "At Sonaneo, the voice agent is an artificial intelligence assistant. It doesn't work out quotes and it can't see your schedule. What it can do:"
+      }
+    },
+    {
+      "type": "list",
+      "style": "bullet",
+      "items": {
+        "es": [
+          "Hacer las preguntas que tú le escribas en tu panel.",
+          "Explicar cómo trabajas: en qué zonas, qué haces y qué no.",
+          "Tomar la solicitud y dejártela resumida para que tú prepares la cotización."
+        ],
+        "en": [
+          "Ask the questions you write for it in your dashboard.",
+          "Explain how you work: which areas, what you do and what you don't.",
+          "Take the request and leave you a summary so you can prepare the quote."
+        ]
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Escríbele también qué debe contestar a «¿más o menos cuánto?», para que no quede a su criterio. Como cualquiera que contesta el teléfono, puede equivocarse o dejar algo sin preguntar: pruébalo tú antes, pidiéndole una cotización como si fueras cliente.",
+        "en": "Also write down what it should answer to \"roughly how much?\", so it isn't left to its own judgment. Like anyone who answers the phone, it can make mistakes or forget to ask something, so try it yourself first by asking for a quote as if you were a customer."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "cotizaciones-abiertas",
+      "text": {
+        "es": "Una lista de cotizaciones abiertas",
+        "en": "A list of open quotes"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Una cotización no se pierde sólo por el precio: también cuando nadie vuelve a preguntar. Ten una sola lista con cuatro columnas: quién, qué pidió, qué día se la mandaste y qué contestó.",
+        "en": "A quote isn't lost only on price: it's also lost when nobody asks again. Keep a single list with four columns: who, what they asked for, what day you sent it and what they answered."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Revísala un día fijo a la semana. A quien no ha contestado, pregúntale una vez si le quedó alguna duda. Si dice que no le interesa, márcala como cerrada y no insistas. Si te dice por qué, apúntalo: cuando la misma razón se repite, ya sabes qué cambiar.",
+        "en": "Go through it on a set day each week. If someone hasn't answered, ask once whether they have any questions. If they say they're not interested, mark it closed and don't push. If they tell you why, write it down: when the same reason keeps coming up, you know what to change."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Este artículo se redactó con ayuda de inteligencia artificial y lo revisó el equipo de Sonaneo.",
+        "en": "This article was written with the help of artificial intelligence and reviewed by the Sonaneo team."
+      }
+    }
+  ],
+  "cta": {
+    "heading": {
+      "es": "Prueba Sonaneo",
+      "en": "Try Sonaneo"
+    },
+    "body": {
+      "es": "Escribe las preguntas que haces antes de cotizar y pídele una cotización a tu agente antes de que atienda a tus clientes.",
+      "en": "Write down the questions you ask before quoting, and ask your agent for a quote before it answers your customers."
+    },
+    "buttonLabel": {
+      "es": "Prueba Sonaneo",
+      "en": "Try Sonaneo"
+    },
+    "buttonHref": "/registro"
+  }
+}

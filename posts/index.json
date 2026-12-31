@@ -1,6 +1,20 @@
 {
-  "generatedAt": "2026-12-30T19:26:42.733Z",
+  "generatedAt": "2026-12-31T20:24:17.930Z",
   "posts": [
+    {
+      "slug": "cotizacion-por-telefono",
+      "category": "guias",
+      "title": {
+        "es": "Cuando piden una cotización por teléfono: qué preguntar y cómo no dejarla en el aire",
+        "en": "When someone asks for a quote by phone: what to ask and how not to leave it hanging"
+      },
+      "excerpt": {
+        "es": "Pocas preguntas en buen orden, un siguiente paso con día y una lista de cotizaciones abiertas. Y qué puede hacer un agente de voz con IA.",
+        "en": "A few questions in the right order, a next step with a date, and a list of open quotes. Plus what an AI voice agent can do."
+      },
+      "publishedAt": "2026-12-31",
+      "readingMinutes": 4
+    },
     {
       "slug": "cambios-y-cancelaciones-por-telefono",
       "category": "guias",
