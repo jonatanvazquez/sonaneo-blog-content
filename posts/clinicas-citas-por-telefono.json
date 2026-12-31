@@ -10,6 +10,7 @@
     "en": "Which part of a practice's calls an AI voice agent can handle, what it never does and how it avoids asking for health data."
   },
   "publishedAt": "2026-12-17",
+  "updatedAt": "2026-12-31",
   "readingMinutes": 4,
   "author": {
     "name": "Equipo de Sonaneo"
@@ -39,8 +40,8 @@
     {
       "type": "paragraph",
       "text": {
-        "es": "En este artículo explicamos qué parte de esas llamadas puede atender un agente de voz con inteligencia artificial y, sobre todo, qué no hace. Hoy Sonaneo contesta en español las llamadas de WhatsApp de tu consultorio.",
-        "en": "In this article we explain which part of those calls an AI voice agent can handle and, above all, what it does not do. Today Sonaneo answers your practice's WhatsApp calls in Spanish."
+        "es": "En este artículo explicamos qué parte de esas llamadas puede atender un agente de voz con inteligencia artificial y, sobre todo, qué no hace. Sonaneo contesta en español las llamadas al número que compras en el panel. Ahora mismo no se pueden comprar números nuevos, y conectar el WhatsApp de tu consultorio todavía no está abierto a clientes.",
+        "en": "In this article we explain which part of those calls an AI voice agent can handle and, above all, what it does not do. Sonaneo answers, in Spanish, the calls to the number you buy in the dashboard. You can't buy new numbers right now, and connecting your practice's WhatsApp isn't open to customers yet."
       }
     },
     {
