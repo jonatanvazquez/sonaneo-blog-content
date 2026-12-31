@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T20:24:17.930Z",
+  "generatedAt": "2026-12-31T21:24:14.462Z",
   "posts": [
     {
       "slug": "cotizacion-por-telefono",
@@ -139,6 +139,7 @@
         "en": "Which part of a practice's calls an AI voice agent can handle, what it never does and how it avoids asking for health data."
       },
       "publishedAt": "2026-12-17",
+      "updatedAt": "2026-12-31",
       "readingMinutes": 4
     },
     {
@@ -182,6 +183,7 @@
         "en": "What people ask when they call to book, what information to have written down to answer, what should always stay with the front desk and what an AI voice agent can take on."
       },
       "publishedAt": "2026-12-12",
+      "updatedAt": "2026-12-31",
       "readingMinutes": 4
     },
     {
@@ -196,6 +198,7 @@
         "en": "What people calling a real estate agency ask almost every time, what information to have ready to answer, what to leave to your agents and what an AI voice agent can take on."
       },
       "publishedAt": "2026-12-11",
+      "updatedAt": "2026-12-31",
       "readingMinutes": 4
     },
     {
