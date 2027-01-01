@@ -1,0 +1,322 @@
+{
+  "slug": "anotar-datos-por-telefono",
+  "category": "guias",
+  "title": {
+    "es": "Cómo anotar bien por teléfono un nombre, un número, una fecha y una dirección",
+    "en": "How to take down a name, a number, a date and an address correctly over the phone"
+  },
+  "excerpt": {
+    "es": "Repetir en voz alta, deletrear, decir el día con su fecha y cerrar con un resumen. Una forma fija de anotar, conteste quien conteste.",
+    "en": "Reading back out loud, spelling, saying the day with its date, and closing with a summary. A set way of taking details, whoever answers."
+  },
+  "publishedAt": "2027-01-01",
+  "readingMinutes": 4,
+  "author": {
+    "name": "Equipo de Sonaneo"
+  },
+  "keywords": {
+    "es": [
+      "tomar datos por teléfono",
+      "recados",
+      "atención telefónica",
+      "confirmar dirección",
+      "agente de voz"
+    ],
+    "en": [
+      "taking details by phone",
+      "phone messages",
+      "phone answering",
+      "confirm address",
+      "voice agent"
+    ]
+  },
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Un pedido bien tomado no sirve de nada si la dirección quedó mal. Un recado completo tampoco, si al teléfono le falta una cifra. Casi siempre nos enteramos tarde: cuando el repartidor está en la calle equivocada o cuando devolvemos la llamada y contesta otra persona.",
+        "en": "A well-taken order is no use if the address is wrong. Neither is a complete message if the phone number is missing a digit. We usually find out too late: when the driver is on the wrong street, or when we call back and someone else answers."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Por teléfono no se ve lo que la otra persona escribe. Por eso conviene tener una forma fija de anotar, y una sola regla por encima de todas: lo que se anota, se repite en voz alta.",
+        "en": "On the phone you can't see what the other person is writing. That's why it helps to have a set way of taking things down, and one rule above all the others: whatever you write down, you say back out loud."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "repetir-no-preguntar",
+      "text": {
+        "es": "Repite el dato, no preguntes si está bien",
+        "en": "Say the detail back, don't ask if it's right"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "«¿Está bien así?» casi siempre recibe un sí, aunque nadie haya comprobado nada. Repetir el dato obliga a los dos a oírlo. Si hay un error, quien llama lo nota y te corrige.",
+        "en": "\"Is that right?\" almost always gets a yes, even when nobody has checked anything. Saying the detail back makes both of you hear it. If there's a mistake, the caller notices and corrects you."
+      }
+    },
+    {
+      "type": "quote",
+      "text": {
+        "es": "—Mi teléfono es 555 0142. —Le repito: cinco, cinco, cinco; cero, uno; cuatro, dos. —Sí, ése es.",
+        "en": "\"My number is 555 0142.\" \"Let me read that back: five, five, five; zero, one; four, two.\" \"Yes, that's it.\""
+      },
+      "attribution": {
+        "es": "Ejemplo ilustrativo, inventado para este artículo",
+        "en": "Illustrative example, invented for this article"
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "telefonos",
+      "text": {
+        "es": "Teléfonos y cantidades",
+        "en": "Phone numbers and amounts"
+      }
+    },
+    {
+      "type": "list",
+      "style": "bullet",
+      "items": {
+        "es": [
+          "Repite el teléfono cifra por cifra, en grupos cortos, con una pausa entre uno y otro.",
+          "Cuenta las cifras antes de colgar. Si falta una, lo sabes en ese momento.",
+          "Pregunta la lada o el código de país si la persona puede estar en otro lugar.",
+          "Con cantidades que se confunden al oído, como sesenta y setenta, di también las cifras: «sesenta, seis cero»."
+        ],
+        "en": [
+          "Read the phone number back digit by digit, in short groups, with a pause between them.",
+          "Count the digits before you hang up. If one is missing, you find out right then.",
+          "Ask for the area code or country code if the person could be somewhere else.",
+          "With amounts that are easy to mishear, like sixty and seventy, say the digits too: \"sixty, six zero\"."
+        ]
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "nombres-y-correos",
+      "text": {
+        "es": "Nombres y correos",
+        "en": "Names and email addresses"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "No adivines cómo se escribe un nombre. Pregunta «¿me lo deletrea?» y repite las letras. Para las que suenan parecido, apóyate en una palabra común: «B de barco, V de vaca».",
+        "en": "Don't guess how a name is spelled. Ask \"could you spell that for me?\" and repeat the letters. For the ones that sound alike, use a common word: \"B as in boat, V as in violin\"."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Un correo electrónico es lo más difícil de dictar. Pide primero lo que va antes de la arroba y después lo que va detrás, y pregunta si lleva puntos, guiones o números. Si el correo es imprescindible, propón que te lo manden por escrito: es más rápido que corregirlo después.",
+        "en": "An email address is the hardest thing to dictate. Ask first for what goes before the at sign and then for what goes after it, and ask whether it has dots, hyphens or numbers. If you can't do without the email, suggest they send it to you in writing: it's quicker than fixing it later."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "fechas-y-horas",
+      "text": {
+        "es": "Fechas y horas",
+        "en": "Dates and times"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "«El próximo viernes» puede ser pasado mañana para uno y la semana siguiente para otro. Di siempre el día de la semana junto con la fecha, y la hora con su parte del día.",
+        "en": "\"Next Friday\" can be two days away for one person and the following week for another. Always say the day of the week together with the date, and the time with its part of the day."
+      }
+    },
+    {
+      "type": "list",
+      "style": "bullet",
+      "items": {
+        "es": [
+          "En vez de «el viernes»: «el viernes 15 de enero».",
+          "En vez de «a las ocho»: «a las ocho de la noche».",
+          "Si la otra persona está en otra ciudad, aclara de qué lugar es la hora."
+        ],
+        "en": [
+          "Instead of \"on Friday\": \"on Friday, January 15\".",
+          "Instead of \"at eight\": \"at eight in the evening\".",
+          "If the other person is in another city, make clear which place the time refers to."
+        ]
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "direcciones",
+      "text": {
+        "es": "Direcciones",
+        "en": "Addresses"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Una dirección se anota siempre en el mismo orden, para que se note si falta algo:",
+        "en": "Always take an address down in the same order, so it's obvious when something is missing:"
+      }
+    },
+    {
+      "type": "list",
+      "style": "number",
+      "items": {
+        "es": [
+          "Calle y número.",
+          "Interior, piso o departamento. Pregúntalo aunque no lo mencionen.",
+          "Colonia o barrio, y ciudad.",
+          "Una referencia que se vea desde la calle.",
+          "A quién buscar al llegar."
+        ],
+        "en": [
+          "Street and number.",
+          "Unit, floor or apartment. Ask even if they don't mention it.",
+          "Neighborhood and city.",
+          "A landmark you can see from the street.",
+          "Who to ask for on arrival."
+        ]
+      }
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "text": {
+        "es": "Si tu zona tiene calles con nombres repetidos, pregunta siempre la colonia antes de dar la dirección por buena.",
+        "en": "If your area has streets that share a name, always ask for the neighborhood before you take the address as final."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "el-cierre",
+      "text": {
+        "es": "Veinte segundos antes de colgar",
+        "en": "Twenty seconds before you hang up"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Aunque hayas repetido cada dato por separado, haz un resumen al final: quién, qué, cuándo y dónde. Es el momento en que la gente se acuerda de lo que faltaba.",
+        "en": "Even if you've read back each detail separately, sum up at the end: who, what, when and where. That's when people remember what was missing."
+      }
+    },
+    {
+      "type": "quote",
+      "text": {
+        "es": "—Entonces: dos pasteles de chocolate, para el sábado 16 de enero a las cinco de la tarde, y pasa usted a recogerlos. ¿Me falta algo? —Sí, que uno lleve velas.",
+        "en": "\"So: two chocolate cakes, for Saturday, January 16 at five in the afternoon, and you'll pick them up. Am I missing anything?\" \"Yes, one of them needs candles.\""
+      },
+      "attribution": {
+        "es": "Ejemplo ilustrativo, inventado para este artículo",
+        "en": "Illustrative example, invented for this article"
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "solo-lo-necesario",
+      "text": {
+        "es": "Pide sólo lo que vas a usar",
+        "en": "Ask only for what you'll use"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Cada dato de más es otro que puede quedar mal y otro que tienes que cuidar. Si el cliente pasa a recoger, no necesitas su dirección. Si ya tienes su teléfono, quizá tampoco su correo. Y los números de tarjeta no se anotan en una libreta.",
+        "en": "Every extra detail is one more that can be wrong and one more you have to look after. If the customer is picking up, you don't need their address. If you already have their phone number, you may not need their email either. And card numbers don't get written down in a notebook."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "con-un-agente-de-voz",
+      "text": {
+        "es": "Si contesta un agente de voz",
+        "en": "If a voice agent answers"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "En Sonaneo, el agente de voz es un asistente de inteligencia artificial. También puede oír mal un apellido o una cifra, sobre todo con ruido o mala señal. Lo mismo que le pedirías a una persona de tu equipo, escríbeselo en sus instrucciones:",
+        "en": "At Sonaneo, the voice agent is an artificial intelligence assistant. It can mishear a last name or a digit too, especially with noise or a bad signal. Whatever you'd ask of someone on your team, write it in its instructions:"
+      }
+    },
+    {
+      "type": "list",
+      "style": "bullet",
+      "items": {
+        "es": [
+          "Qué datos tiene que pedir, y cuáles no.",
+          "Que repita el teléfono, la fecha y la dirección antes de despedirse.",
+          "Qué hacer si no entiende un dato después de dos intentos: por ejemplo, tomar el recado y decir que tu equipo lo confirma."
+        ],
+        "en": [
+          "Which details it has to ask for, and which it doesn't.",
+          "To read back the phone number, the date and the address before saying goodbye.",
+          "What to do if it can't make out a detail after two tries: for example, take a message and say your team will confirm it."
+        ]
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Después pruébalo: díctale un nombre poco común y una dirección con interior, y compara el resumen de la llamada con lo que dijiste. En lo que no te puedas permitir un error, confirma tú antes de actuar.",
+        "en": "Then try it out: dictate an unusual name and an address with a unit number, and compare the call summary with what you said. Where you can't afford a mistake, confirm it yourself before you act."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "para-empezar",
+      "text": {
+        "es": "Para empezar hoy",
+        "en": "To start today"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Escribe en una hoja los cuatro o cinco datos que más pides y el orden en que los pides. Ponla junto al teléfono. Durante una semana, marca cada vez que un dato salió mal y cuál fue. Ahí verás qué es lo que te conviene repetir con más calma.",
+        "en": "Write the four or five details you ask for most on a sheet of paper, in the order you ask for them. Put it next to the phone. For a week, make a mark every time a detail turns out wrong, and note which one. That will show you what's worth reading back more slowly."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "es": "Este artículo se redactó con ayuda de inteligencia artificial y lo revisó el equipo de Sonaneo.",
+        "en": "This article was written with the help of artificial intelligence and reviewed by the Sonaneo team."
+      }
+    }
+  ],
+  "cta": {
+    "heading": {
+      "es": "Prueba Sonaneo",
+      "en": "Try Sonaneo"
+    },
+    "body": {
+      "es": "Escríbele a tu agente qué datos tiene que pedir y repetir, y díctale los tuyos antes de que atienda a tus clientes.",
+      "en": "Tell your agent which details to ask for and read back, and dictate your own before it answers your customers."
+    },
+    "buttonLabel": {
+      "es": "Prueba Sonaneo",
+      "en": "Try Sonaneo"
+    },
+    "buttonHref": "/registro"
+  }
+}

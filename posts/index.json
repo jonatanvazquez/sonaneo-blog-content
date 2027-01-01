@@ -1,6 +1,20 @@
 {
-  "generatedAt": "2026-12-31T21:24:14.462Z",
+  "generatedAt": "2027-01-01T22:23:57.843Z",
   "posts": [
+    {
+      "slug": "anotar-datos-por-telefono",
+      "category": "guias",
+      "title": {
+        "es": "Cómo anotar bien por teléfono un nombre, un número, una fecha y una dirección",
+        "en": "How to take down a name, a number, a date and an address correctly over the phone"
+      },
+      "excerpt": {
+        "es": "Repetir en voz alta, deletrear, decir el día con su fecha y cerrar con un resumen. Una forma fija de anotar, conteste quien conteste.",
+        "en": "Reading back out loud, spelling, saying the day with its date, and closing with a summary. A set way of taking details, whoever answers."
+      },
+      "publishedAt": "2027-01-01",
+      "readingMinutes": 4
+    },
     {
       "slug": "cotizacion-por-telefono",
       "category": "guias",
