@@ -318,5 +318,6 @@
       "en": "Try Sonaneo"
     },
     "buttonHref": "/registro"
-  }
+  },
+  "related": ["blog:cotizacion-por-telefono", "blog:cambios-y-cancelaciones-por-telefono", "blog:instrucciones-del-agente", "doc:panel"]
 }

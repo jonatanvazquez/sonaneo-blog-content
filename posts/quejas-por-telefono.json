@@ -260,5 +260,6 @@
       "en": "Try Sonaneo"
     },
     "buttonHref": "/registro"
-  }
+  },
+  "related": ["blog:seguimiento-de-llamadas-pendientes", "blog:instrucciones-del-agente", "doc:panel"]
 }

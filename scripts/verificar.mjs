@@ -22,7 +22,7 @@ export const IDIOMAS = ["es", "en", "pt", "fr", "de", "it"]; // = LOCALES de src
 export const BLOG_RAW = "https://raw.githubusercontent.com/jonatanvazquez/sonaneo-blog-content/main";
 export const SITIO = "sonaneo.com";
 export const BYTES_MAX = 512 * 1024;
-export const LIMITES = { slug: 100, categoria: 40, titulo: 200, extracto: 600, alt: 300, texto: 6000, elemento: 1500, bloques: 300, elementos: 60, palabras: 30, palabra: 80, nombre: 120, enlace: 500, minutos: 240 };
+export const LIMITES = { slug: 100, categoria: 40, titulo: 200, extracto: 600, alt: 300, texto: 6000, elemento: 1500, bloques: 300, elementos: 60, palabras: 30, palabra: 80, nombre: 120, enlace: 500, minutos: 240, relacionados: 4 };
 export const SLUG_RE = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const FECHA_RE = /^\d{4}-\d{2}-\d{2}(?:T\d{2}:\d{2}(?::\d{2}(?:\.\d{1,3})?)?(?:Z|[+-]\d{2}:\d{2}))?$/;
 const CONTROL_RE = /[\u0000-\u0008\u000b\u000c\u000e-\u001f\u007f]/;
@@ -41,11 +41,17 @@ const LLAVE_RE = /(?:\b(?:sk|pk|rk)_(?:live|test)_|\bacct_[A-Za-z0-9]|\bxox[bp]-
 // §2.4: promesas que el producto no puede cumplir. En los idiomas del blog.
 const PROMESAS_RE = /(?:\b100\s?%|garantizad[oa]s?\b|\bsin (?:ning[uú]n )?errores?\b|sustituye a tu personal|reemplaza a tu personal|\bguarantee(?:d|s)?\b|\berror[- ]free\b|replaces? your staff|\bgarantid[oa]s?\b|\bsem erros?\b|\bgaranti(?:e|es)\b|\bsans erreurs?\b|\bgarantiert\b|\bfehlerfrei\b|\bgarantit[oa]\b|\bsenza errori\b)/i;
 
+// «Sigue leyendo» (`related`): las páginas de sonaneo-web con las que puede seguir un artículo (tests/blog-relacionados.test.ts de allí).
+export const RELACIONADOS = {
+  caso: ["centrales", "hoteles", "talleres", "clinicas", "inmobiliarias", "salientes", "numeroEeuu"],
+  doc: ["mcp", "panel", "soporte", "skill"],
+};
+
 const tipo = (v) => (Array.isArray(v) ? "array" : v === null ? "null" : typeof v);
 const esObjeto = (x) => tipo(x) === "object";
 
 /** Valida un post (objeto ya parseado). Devuelve la lista de errores (vacía = bien). `ficheroSlug`: nombre sin .json. */
-export function erroresPost(p, ficheroSlug, { hayImagen = () => true } = {}) {
+export function erroresPost(p, ficheroSlug, { hayImagen = () => true, hayPost = () => true } = {}) {
   const errores = [];
   const err = (ruta, m) => errores.push(`${ruta}: ${m}`);
   const textos = []; // [ruta, texto] para las reglas de la guía
@@ -162,6 +168,15 @@ export function erroresPost(p, ficheroSlug, { hayImagen = () => true } = {}) {
     opcional(v, "body", (w) => texto(w, "$.cta.body", LIMITES.texto));
     texto(v.buttonLabel, "$.cta.buttonLabel", LIMITES.nombre);
   });
+  opcional(p, "related", (v) => {
+    if (!Array.isArray(v) || v.length === 0 || v.length > LIMITES.relacionados) return err("$.related", `de 1 a ${LIMITES.relacionados}`);
+    if (new Set(v).size !== v.length) err("$.related", "repetido");
+    v.forEach((e, i) => {
+      const [, t, clave] = /^(caso|doc|blog):([A-Za-z0-9-]+)$/.exec(typeof e === "string" ? e : "") ?? [];
+      const bien = t === "blog" ? SLUG_RE.test(clave) && clave !== ficheroSlug && hayPost(clave) : t ? RELACIONADOS[t].includes(clave) : false;
+      if (!bien) err(`$.related[${i}]`, "no es una página nuestra que exista (caso:…, doc:… o blog:<otro artículo>)");
+    });
+  });
   // Guía §4: una traducción del título lleva también la del extracto (si no, la web la mezcla con el español).
   if (esObjeto(p.title) && esObjeto(p.excerpt)) for (const k of IDIOMAS) {
     if (k !== "es" && (k in p.title) !== (k in p.excerpt)) err("$", `«${k}» tiene que estar en title y en excerpt, o en ninguno`);
@@ -215,7 +230,7 @@ export function verificar(root) {
     let p;
     try { p = JSON.parse(readFileSync(ruta, "utf8")); } catch (e) { errores.push(`${f}: JSON inválido (${e.message})`); continue; }
     const hayImagen = (rel) => existsSync(join(root, rel)) && statSync(join(root, rel)).isFile();
-    for (const e of erroresPost(p, f.slice(0, -5), { hayImagen })) errores.push(`${f}: ${e}`);
+    for (const e of erroresPost(p, f.slice(0, -5), { hayImagen, hayPost: (x) => ficheros.includes(`${x}.json`) })) errores.push(`${f}: ${e}`);
     if (typeof p?.slug === "string") {
       if (vistos.has(p.slug)) errores.push(`${f}: slug repetido «${p.slug}»`);
       vistos.add(p.slug);

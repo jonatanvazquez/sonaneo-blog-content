@@ -206,5 +206,6 @@
       "en": "Try Sonaneo"
     },
     "buttonHref": "/registro"
-  }
+  },
+  "related": ["blog:telefono-en-dias-festivos", "blog:medir-llamadas-perdidas", "doc:panel", "blog:hotel-llamadas-de-reserva"]
 }

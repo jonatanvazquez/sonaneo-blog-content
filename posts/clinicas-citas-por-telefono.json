@@ -180,5 +180,6 @@
       "en": "Try Sonaneo"
     },
     "buttonHref": "/clinicas"
-  }
+  },
+  "related": ["caso:clinicas", "blog:cambios-y-cancelaciones-por-telefono", "blog:anotar-datos-por-telefono"]
 }

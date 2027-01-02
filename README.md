@@ -6,6 +6,7 @@ Mismo molde que `cabgo-blog-content`, con cuatro idiomas.
 ## Estructura
 - `posts/<slug>.json`: un post. Los textos van en nodos i18n `{ "es": …, "en": …, "pt": …, "fr": …, "de": …, "it": … }`; `es` es obligatorio y los idiomas que falten caen a `es`.
   Campos mínimos: `slug` (= nombre del fichero, kebab-case), `category`, `title` (i18n), `excerpt` (i18n), `publishedAt` (ISO), `readingMinutes`.
+  `related` (opcional, de 1 a 4): páginas con las que sigue el artículo, `caso:<clave>`, `doc:<slug>` o `blog:<slug>`; el título lo pone la web.
 - `posts/index.json`: índice para el listado y el sitemap. Se regenera con `npm run build-index` (nunca a mano).
 - `images/`: imágenes de los posts.
 

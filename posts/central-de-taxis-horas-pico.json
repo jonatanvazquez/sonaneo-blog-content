@@ -215,5 +215,6 @@
       "en": "Try Sonaneo"
     },
     "buttonHref": "/registro"
-  }
+  },
+  "related": ["caso:centrales", "blog:medir-llamadas-perdidas", "blog:llamadas-fuera-de-horario"]
 }

@@ -252,5 +252,6 @@
       "en": "Try Sonaneo"
     },
     "buttonHref": "/registro"
-  }
+  },
+  "related": ["blog:cotizacion-por-telefono", "blog:instrucciones-del-agente", "doc:panel", "blog:restaurante-pedidos-y-reservas"]
 }

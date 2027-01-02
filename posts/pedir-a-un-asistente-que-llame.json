@@ -240,5 +240,6 @@
       "en": "Try Sonaneo"
     },
     "buttonHref": "/registro"
-  }
+  },
+  "related": ["caso:salientes", "doc:mcp", "blog:instrucciones-del-agente"]
 }

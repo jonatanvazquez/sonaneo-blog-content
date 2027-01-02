@@ -234,5 +234,6 @@
       "en": "Try Sonaneo"
     },
     "buttonHref": "/registro"
-  }
+  },
+  "related": ["doc:panel", "blog:lista-de-precios-por-telefono", "blog:anotar-datos-por-telefono", "blog:pedir-a-un-asistente-que-llame"]
 }
