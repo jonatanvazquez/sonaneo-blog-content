@@ -215,5 +215,6 @@
       "en": "Try Sonaneo"
     },
     "buttonHref": "/talleres"
-  }
+  },
+  "related": ["caso:talleres", "blog:cotizacion-por-telefono", "blog:anotar-datos-por-telefono"]
 }

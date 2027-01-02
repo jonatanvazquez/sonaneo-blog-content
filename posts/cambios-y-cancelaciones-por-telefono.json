@@ -270,5 +270,6 @@
       "en": "Try Sonaneo"
     },
     "buttonHref": "/registro"
-  }
+  },
+  "related": ["caso:clinicas", "blog:clinicas-citas-por-telefono", "blog:anotar-datos-por-telefono"]
 }

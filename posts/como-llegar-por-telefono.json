@@ -250,5 +250,6 @@
       "en": "Try Sonaneo"
     },
     "buttonHref": "/registro"
-  }
+  },
+  "related": ["blog:anotar-datos-por-telefono", "blog:telefono-en-dias-festivos", "caso:hoteles", "blog:inmobiliaria-preguntas-frecuentes"]
 }

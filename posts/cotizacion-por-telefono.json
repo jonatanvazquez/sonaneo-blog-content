@@ -273,5 +273,6 @@
       "en": "Try Sonaneo"
     },
     "buttonHref": "/registro"
-  }
+  },
+  "related": ["blog:lista-de-precios-por-telefono", "blog:seguimiento-de-llamadas-pendientes", "caso:talleres", "blog:taller-primera-llamada"]
 }

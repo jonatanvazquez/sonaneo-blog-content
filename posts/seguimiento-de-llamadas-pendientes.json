@@ -224,5 +224,6 @@
       "en": "Try Sonaneo"
     },
     "buttonHref": "/registro"
-  }
+  },
+  "related": ["blog:medir-llamadas-perdidas", "blog:anotar-datos-por-telefono", "doc:panel", "blog:quejas-por-telefono"]
 }

@@ -220,5 +220,6 @@
       "en": "Try Sonaneo"
     },
     "buttonHref": "/hoteles"
-  }
+  },
+  "related": ["caso:hoteles", "blog:cambios-y-cancelaciones-por-telefono", "blog:como-llegar-por-telefono"]
 }

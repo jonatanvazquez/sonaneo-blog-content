@@ -111,3 +111,12 @@ test("un texto largo sin @ se revisa rápido (seg-20261207-192)", () => {
   assert.equal(/[A-Za-z0-9._%+-]{1,64}@[A-Za-z0-9.-]{1,253}\.[A-Za-z]{2,}/.test(largo), false);
   assert.ok(Date.now() - t1 < 200, `tardó ${Date.now() - t1} ms`);
 });
+
+test("sigue leyendo: sólo páginas nuestras que existen, hasta cuatro y sin repetir", () => {
+  assert.deepEqual(errs({ ...base(), related: ["caso:hoteles", "doc:panel", "blog:otro"] }), []);
+  for (const mal of [["https://ejemplo.com"], ["/es/hoteles"], ["caso:nada"], ["doc:cuenta"], ["blog:atender-llamadas-de-noche"], ["blog:../x"], [3], [], "caso:hoteles", ["doc:mcp", "doc:mcp"], Array(5).fill("caso:hoteles")]) {
+    assert.match(errs({ ...base(), related: mal }).join(), /related/, JSON.stringify(mal));
+  }
+  const p = { ...base(), related: ["blog:no-esta"] };
+  assert.match(erroresPost(p, p.slug, { hayPost: () => false }).join(), /related/);
+});

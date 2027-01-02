@@ -254,5 +254,6 @@
       "en": "Try Sonaneo"
     },
     "buttonHref": "/registro"
-  }
+  },
+  "related": ["blog:llamadas-fuera-de-horario", "blog:instrucciones-del-agente", "doc:panel"]
 }

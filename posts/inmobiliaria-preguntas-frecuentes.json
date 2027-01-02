@@ -218,5 +218,6 @@
       "en": "Try Sonaneo"
     },
     "buttonHref": "/inmobiliarias"
-  }
+  },
+  "related": ["caso:inmobiliarias", "blog:anotar-datos-por-telefono", "blog:seguimiento-de-llamadas-pendientes"]
 }

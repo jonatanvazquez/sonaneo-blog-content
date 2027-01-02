@@ -247,5 +247,6 @@
       "en": "Try Sonaneo"
     },
     "buttonHref": "/registro"
-  }
+  },
+  "related": ["blog:lista-de-precios-por-telefono", "blog:anotar-datos-por-telefono", "blog:cambios-y-cancelaciones-por-telefono"]
 }
